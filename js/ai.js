@@ -74,7 +74,36 @@
       keyUrl: 'https://api.chatanywhere.tech/v1/oauth/free/render',
       hint: 'GitHub 登录领取免费 Key，国内访问较快',
     },
+    custom: {
+      name: '自定义（OpenAI 兼容）',
+      baseUrl: '',
+      defaultModel: '',
+      keyUrl: '',
+      requiresBaseUrl: true,
+      requiresModel: true,
+      hint: '适用于 OpenAI、Groq、Together、Perplexity、本地 Ollama 或中转站等兼容 OpenAI Chat Completions 接口的服务；请填写控制台给出的 Base URL 和服务商要求的模型 ID。',
+    },
   };
+
+  /** 规范化 OpenAI 兼容服务的 Base URL（去掉末尾斜杠和误填的 /chat/completions） */
+  function normalizeBaseUrl(raw) {
+    let url = String(raw || '').trim();
+    if (!url) return '';
+    if (!/^https?:\/\//i.test(url)) url = `https://${url}`;
+    let parsed;
+    try {
+      parsed = new URL(url);
+    } catch {
+      throw new Error('Base URL 格式不正确');
+    }
+    if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
+      throw new Error('Base URL 只支持 http/https');
+    }
+    url = url.replace(/\/+$/, '');
+    url = url.replace(/\/chat\/completions$/i, '');
+    url = url.replace(/\/+$/, '');
+    return url;
+  }
 
   function b64Encode(buf) {
     const bytes = new Uint8Array(buf);
@@ -120,7 +149,8 @@
       const hasKey =
         Boolean(data?.keyEnc) || String(data?.apiKey || '').trim().length > 0;
       const hasModel = String(data?.model || '').trim().length > 0;
-      return !hasKey && !hasModel;
+      const hasBaseUrl = String(data?.baseUrl || '').trim().length > 0;
+      return !hasKey && !hasModel && !hasBaseUrl;
     } catch {
       return false;
     }
@@ -177,6 +207,7 @@
       return {
         provider: 'gemini',
         model: '',
+        baseUrl: '',
         apiKey: '',
         keyStored: false,
         keyEncrypted: false,
@@ -185,6 +216,7 @@
     }
     const provider = PROVIDERS[data.provider] ? data.provider : 'gemini';
     const model = String(data.model || '');
+    const baseUrl = String(data.baseUrl || '');
     const keyEncrypted = Boolean(data.keyEnc);
     const plainKey = String(data.apiKey || '');
     const keyStored = keyEncrypted || plainKey.length > 0;
@@ -192,6 +224,7 @@
     return {
       provider,
       model,
+      baseUrl,
       apiKey: keyEncrypted ? '' : plainKey,
       keyStored,
       keyEncrypted,
@@ -227,24 +260,36 @@
     const provider = PROVIDERS[settings.provider] ? settings.provider : 'gemini';
     const model = (settings.model || '').trim();
     const apiKey = (settings.apiKey || '').trim();
+    const baseUrl =
+      provider === 'custom' ? normalizeBaseUrl(settings.baseUrl || '') : '';
+    if (provider === 'custom') {
+      if (!baseUrl) throw new Error('请填写自定义服务商的 Base URL');
+      if (!model) throw new Error('请填写自定义服务商的模型名称');
+    }
     const encryptPassphrase = (settings.encryptPassphrase || '').trim();
     const existing = readRawSettings();
 
     if (apiKey && encryptPassphrase) {
       const keyEnc = await encryptApiKey(apiKey, encryptPassphrase);
-      writeRawSettings({ provider, model, keyEnc, savedAt: Date.now() });
+      writeRawSettings({ provider, model, baseUrl, keyEnc, savedAt: Date.now() });
       unlockedApiKey = apiKey;
       return;
     }
 
     if (apiKey) {
-      writeRawSettings({ provider, model, apiKey, savedAt: Date.now() });
+      writeRawSettings({ provider, model, baseUrl, apiKey, savedAt: Date.now() });
       unlockedApiKey = apiKey;
       return;
     }
 
     if (existing?.keyEnc) {
-      writeRawSettings({ provider, model, keyEnc: existing.keyEnc, savedAt: existing.savedAt || Date.now() });
+      writeRawSettings({
+        provider,
+        model,
+        baseUrl,
+        keyEnc: existing.keyEnc,
+        savedAt: existing.savedAt || Date.now(),
+      });
       return;
     }
 
@@ -252,6 +297,7 @@
       writeRawSettings({
         provider,
         model,
+        baseUrl,
         apiKey: existing.apiKey,
         savedAt: existing.savedAt || Date.now(),
       });
@@ -259,7 +305,7 @@
       return;
     }
 
-    writeRawSettings({ provider, model, apiKey: '', savedAt: 0 });
+    writeRawSettings({ provider, model, baseUrl, apiKey: '', savedAt: 0 });
     unlockedApiKey = '';
   }
 
@@ -426,6 +472,7 @@
         volcengine: '火山引擎配额或 RPM 限制，请稍后重试',
         github: 'GitHub Models 免费 RPM 较低，请等 1 分钟再试',
         chatanywhere: 'ChatAnywhere 免费 Key 每日次数有限；若要用站点默认 AI，请在设置里清除自带 Key',
+        custom: '自定义服务商请求过快或余额不足，请检查服务商配额后重试',
       };
       const hint = tips[providerId] || '请稍后再试';
       const extra = detail ? `（${String(detail).slice(0, 160)}）` : '';
@@ -649,7 +696,10 @@
     if (apiKey) {
       const provider = getProviderInfo(settings.provider);
       return {
-        baseUrl: provider.baseUrl,
+        baseUrl:
+          settings.provider === 'custom'
+            ? normalizeBaseUrl(settings.baseUrl || '')
+            : provider.baseUrl,
         apiKey,
         model: getActiveModel(settings),
         provider: settings.provider,
@@ -675,7 +725,10 @@
     const settings = loadSettings();
     const ownCtx = getApiKey()
       ? {
-          baseUrl: getProviderInfo(settings.provider).baseUrl,
+          baseUrl:
+            settings.provider === 'custom'
+              ? normalizeBaseUrl(settings.baseUrl || '')
+              : getProviderInfo(settings.provider).baseUrl,
           apiKey: getApiKey(),
           model: getActiveModel(settings),
           provider: settings.provider,
@@ -1022,6 +1075,7 @@
     getAiSourceLabel,
     getProviderInfo,
     getActiveModel,
+    normalizeBaseUrl,
     formatAiHtml,
     formatScoreNumber,
     needsAiScore,

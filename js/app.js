@@ -3346,9 +3346,29 @@
     if (!window.QuizAI) return;
     const providerId = $('ai-provider').value;
     const info = QuizAI.getProviderInfo(providerId);
+    const isCustom = Boolean(info.requiresBaseUrl);
     $('ai-provider-hint').textContent = info.hint;
-    $('ai-key-link').href = info.keyUrl;
-    $('ai-default-model').textContent = `默认模型：${info.defaultModel}`;
+    const keyLink = $('ai-key-link');
+    if (info.keyUrl) {
+      keyLink.href = info.keyUrl;
+      keyLink.classList.remove('hidden');
+    } else {
+      keyLink.removeAttribute('href');
+      keyLink.classList.add('hidden');
+    }
+    const customBlock = $('ai-custom-block');
+    if (customBlock) customBlock.classList.toggle('hidden', !isCustom);
+    const modelLabel = document.querySelector('label[for="ai-model"]');
+    if (modelLabel) modelLabel.textContent = isCustom ? '模型（必填）' : '模型（可选）';
+    const modelInput = $('ai-model');
+    if (modelInput) {
+      modelInput.placeholder = isCustom ? '填写服务商提供的模型 ID（必填）' : '留空则使用默认模型';
+    }
+    $('ai-default-model').textContent = info.defaultModel
+      ? `默认模型：${info.defaultModel}`
+      : isCustom
+        ? '请填写服务商提供的模型名称；不同服务商的模型 ID 不同'
+        : '';
   }
 
   function updateAiSourceHint() {
@@ -3407,6 +3427,7 @@
     const s = QuizAI.loadSettings();
     populateProviderSelect();
     $('ai-provider').value = s.provider;
+    $('ai-base-url').value = s.baseUrl || '';
     $('ai-api-key').value = '';
     $('ai-model').value = s.model;
     $('ai-encrypt-passphrase').value = '';
@@ -3441,15 +3462,17 @@
     try {
       await QuizAI.saveSettings({
         provider: $('ai-provider').value,
+        baseUrl: $('ai-base-url').value,
         apiKey: $('ai-api-key').value,
         model: $('ai-model').value,
         encryptPassphrase: $('ai-encrypt-passphrase').value,
       });
+      const s = QuizAI.loadSettings();
+      $('ai-base-url').value = s.baseUrl || '';
       $('ai-encrypt-passphrase').value = '';
       $('ai-api-key').value = '';
       updateKeyCryptoUi();
       updateAiSourceHint();
-      const s = QuizAI.loadSettings();
       if (s.keyEncrypted) {
         setSettingsStatus('已保存到本机浏览器（Key 已加密）。刷新后需重新解锁', 'ok');
       } else if (s.keyStored) {
@@ -3492,6 +3515,7 @@
     }
 
     $('ai-api-key').value = '';
+    $('ai-base-url').value = '';
     $('ai-model').value = '';
     $('ai-encrypt-passphrase').value = '';
     $('ai-unlock-passphrase').value = '';
@@ -3554,6 +3578,7 @@
     try {
       await QuizAI.saveSettings({
         provider: $('ai-provider').value,
+        baseUrl: $('ai-base-url').value,
         apiKey: $('ai-api-key').value,
         model: $('ai-model').value,
         encryptPassphrase: $('ai-encrypt-passphrase').value,
