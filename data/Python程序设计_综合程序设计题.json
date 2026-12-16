@@ -1,0 +1,47 @@
+{
+  "title": "综合程序设计题",
+  "exported_at": "20261216",
+  "category": "python",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "问答题",
+      "title": "综合题一　列表与统计（覆盖项目二、三、四）\n（1）阅读以下程序，回答问题：\nnums = [3, 1, 4, 1, 5, 9, 2, 6]\ns = 0\nfor x in nums:\n    if x % 2 == 1:\n        s += x\nprint(s)\n(1) 该程序的功能是（   ）\nA. 求所有元素之和\nB. 求所有奇数元素之和\nC. 求所有偶数元素之和\nD. 求元素个数\n(2) 程序最终输出的结果是____。\n（2）补全以下代码，统计列表 nums 中大于5的元素个数（在____处填空）：\ncnt = 0\nfor x in nums:\n    if ____:\n        cnt += 1\nprint(cnt)\n（3）下列代码想输出列表中每个元素的平方，其中有一处错误，请指出并改正：\nfor x in nums:\n    print(x ** 2)\n    break\n（4）编写程序：输入一个整数 n，用 for 循环计算 1+2+…+n 的和并输出（要求使用 range()）。",
+      "options": [],
+      "correct_answer": "【1】B（求所有奇数元素之和）\n\n【2】19\n\n【3】x > 5\n\n【4】错误是循环里的 break，让循环只执行一次就退出。改正：删掉 break。\n\n【5】n = int(input())\ns = 0\nfor i in range(1, n + 1):\n    s += i\nprint(s)",
+      "full_score": 0
+    },
+    {
+      "sort": 2,
+      "type": "问答题",
+      "title": "综合题二　字符串与字典（覆盖项目四）\n（1）阅读以下程序，回答问题：\ns = 'Python Programming'\nprint(s.lower())\nprint(s.split())\nprint(len(s))\n(1) 第一行 print 输出的结果是____。\n(2) 第二行 print 输出的结果是____。\n(3) s 是不可变对象，下列说法正确的是（   ）\nA. s.lower() 会修改 s\nB. s.lower() 返回新字符串\nC. s 不能被重新赋新值\nD. 字符串不能分隔\n（2）补全代码：把列表 keys=['a','b','c'] 和 values=[1,2,3] 合并成字典 d（填空）：\nd = dict(____(keys, values))\n（3）下列代码试图统计字符串中每个字符的出现次数，有一处错误，请指出并改正：\ns = 'abca'\nd = {}\nfor ch in s:\n    d[ch] = 1\n（4）编写程序：输入一个字符串，统计其中字母和数字的个数（分别计数）并输出。",
+      "options": [],
+      "correct_answer": "【1】python programming\n\n【2】['Python', 'Programming']\n\n【3】B（s.lower() 返回新字符串）\n\n【4】zip\n\n【5】错误是每次都写 d[ch] = 1，不能累计次数。改正：d[ch] = d.get(ch, 0) + 1。\n\n【6】s = input()\nletters = 0\ndigits = 0\nfor ch in s:\n    if ch.isalpha():\n        letters += 1\n    elif ch.isdigit():\n        digits += 1\nprint(letters, digits)",
+      "full_score": 0
+    },
+    {
+      "sort": 3,
+      "type": "问答题",
+      "title": "综合题三　函数与递归（覆盖项目五）\n（1）阅读以下函数，回答问题：\ndef f(n):\n    if n <= 1:\n        return 1\n    return n * f(n - 1)\nprint(f(5))\n(1) 该函数实现的功能是（   ）\nA. 求n的平方\nB. 求n的阶乘\nC. 求斐波那契数\nD. 求n之和\n(2) print(f(5)) 的输出结果是____。\n(3) 该递归函数的终止条件是____。\n（2）补全函数，使其返回列表中的最大值（填空）：\ndef mymax(lst):\n    m = lst[0]\n    for x in lst:\n        if ____:\n            m = x\n    return m\n（3）下列函数想要计算两数之和，有一处错误，请指出并改正：\ndef add(a, b=):\n    return a + b\n（4）编写函数 is_prime(n)，判断一个正整数是否为素数（只能被1和自身整除），是则返回 True，否则返回 False。",
+      "options": [],
+      "correct_answer": "【1】B（求n的阶乘）\n\n【2】120\n\n【3】n <= 1\n\n【4】x > m\n\n【5】错误是默认参数 b 没有写默认值。改正：def add(a, b):，或给 b 默认值，如 def add(a, b=0):。\n\n【6】def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, n):\n        if n % i == 0:\n            return False\n    return True",
+      "full_score": 0
+    },
+    {
+      "sort": 4,
+      "type": "问答题",
+      "title": "综合题四　文件与异常（覆盖项目七、八）\n（1）阅读以下程序，回答问题：\ntry:\n    with open('data.txt', 'r', encoding='utf-8') as f:\n        content = f.read()\nexcept FileNotFoundError:\n    print('文件不存在')\nelse:\n    print(content)\n(1) 若 data.txt 不存在，程序会输出（   ）\nA. 文件内容\nB. 文件不存在\nC. 报错终止\nD. 什么也不输出\n(2) with 语句的作用是离开代码块时自动____文件。\n(3) 以 'r' 模式打开文件时，下列说法错误的是（   ）\nA. 文件须已存在\nB. 指针在文件开头\nC. 只读不能写\nD. 会自动创建不存在的文件\n（2）补全代码，把字符串写入文件（每行一条，需手动加换行符）：\nlines = ['a', 'b', 'c']\nwith open('out.txt', 'w', encoding='utf-8') as f:\n    for line in lines:\n        f.write(____)\n（3）下列异常处理代码有一处错误，请指出并改正：\ntry:\n    x = 1 / 0\nexcept:\n    print('出错了')\nelif:\n    print('结束')\n（4）编写程序：输入两个整数并做除法，用 try-except 捕获除数为0（ZeroDivisionError）和输入非整数（ValueError）的情况，给出友好提示。",
+      "options": [],
+      "correct_answer": "【1】B（文件不存在）\n\n【2】关闭\n\n【3】D（会自动创建不存在的文件）\n\n【4】line + '\\n'\n\n【5】错误是 try-except 结构中没有 elif。改正：把 elif: 改成 else:。\n\n【6】try:\n    a = int(input())\n    b = int(input())\n    print(a / b)\nexcept ZeroDivisionError:\n    print('除数不能为0')\nexcept ValueError:\n    print('请输入整数')",
+      "full_score": 0
+    },
+    {
+      "sort": 5,
+      "type": "问答题",
+      "title": "综合题五　数据可视化综合（覆盖项目十二）\n（1）阅读以下程序，回答问题：\nimport matplotlib.pyplot as plt\nplt.rcParams['font.sans-serif'] = ['Microsoft YaHei']\nplt.rcParams['axes.unicode_minus'] = False\nx = [1, 2, 3, 4]\ny = [2, 4, 6, 8]\nplt.plot(x, y, marker='o')\nplt.title('示例')\nplt.xlabel('x')\nplt.ylabel('y')\nplt.show()\n(1) 该程序绘制的图表类型是（   ）\nA. 柱状图\nB. 折线图\nC. 饼图\nD. 散点图\n(2) 设置 axes.unicode_minus=False 的作用是解决____的显示问题。\n(3) 设置 font.sans-serif 为 'Microsoft YaHei' 是为了正常显示____。\n（2）补全代码：绘制柱状图（填空）：\nimport matplotlib.pyplot as plt\nx = ['A', 'B', 'C']\ny = [3, 7, 5]\nplt.____(x, y)\nplt.show()\n（3）下列代码想在图形保存后再显示，但顺序有误，请指出并改正：\nplt.savefig('out.png')\nplt.plot(x, y)\nplt.show()\n（4）编写程序：用 pandas 读取 'data.csv'，取其 '得分' 列绘制直方图，添加标题后显示（写出主要代码即可）。",
+      "options": [],
+      "correct_answer": "【1】B（折线图）\n\n【2】负号\n\n【3】中文\n\n【4】plt.bar(x, y)\n\n【5】错误是 savefig 放在 plot 前面，保存的是空白图。正确顺序：\nplt.plot(x, y)\nplt.savefig('out.png')\nplt.show()\n\n【6】import pandas as pd\nimport matplotlib.pyplot as plt\n\nplt.rcParams['font.sans-serif'] = ['Microsoft YaHei']\nplt.rcParams['axes.unicode_minus'] = False\n\ndf = pd.read_csv('data.csv')\ndf['得分'].hist()\nplt.title('得分分布')\nplt.show()",
+      "full_score": 0
+    }
+  ]
+}

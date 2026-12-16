@@ -1,0 +1,657 @@
+{
+  "title": "单项选择题（四）",
+  "exported_at": "20261216",
+  "category": "python",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "单选题",
+      "title": "常用作程序入口判断的语句是（ ）",
+      "options": [
+        "if __name__ == '__main__':",
+        "if name == main:",
+        "if __main__:",
+        "if main():"
+      ],
+      "correct_answer": "A. if __name__ == '__main__':",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "单选题",
+      "title": "函数 __defaults__ 属性返回的是（ ）",
+      "options": [
+        "默认值组成的元组",
+        "函数名",
+        "参数个数",
+        "返回值为None"
+      ],
+      "correct_answer": "A. 默认值组成的元组",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "单选题",
+      "title": "下列不是 Python 标准库的是（ ）",
+      "options": [
+        "turtle",
+        "math",
+        "os",
+        "numpy"
+      ],
+      "correct_answer": "D. numpy",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "单选题",
+      "title": "包含多个模块、带 __init__.py 的目录是（ ）",
+      "options": [
+        "模块",
+        "包",
+        "类",
+        "函数"
+      ],
+      "correct_answer": "B. 包",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "单选题",
+      "title": "turtle 库主要用于（ ）",
+      "options": [
+        "网络爬虫",
+        "绘图",
+        "数据库",
+        "加密"
+      ],
+      "correct_answer": "B. 绘图",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "单选题",
+      "title": "关于默认参数使用可变对象（如列表）作为默认值，正确的是（ ）",
+      "options": [
+        "推荐这样做",
+        "应避免，因为只在定义时初始化一次",
+        "会自动复制",
+        "一定会报错"
+      ],
+      "correct_answer": "B. 应避免，因为只在定义时初始化一次",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "单选题",
+      "title": "调用 fun(a=1, b=2) 这种按参数名传值的方式称为（ ）",
+      "options": [
+        "位置参数",
+        "关键字参数",
+        "默认参数",
+        "可变参数"
+      ],
+      "correct_answer": "B. 关键字参数",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "单选题",
+      "title": "面向对象程序设计的三大基本特征是（ ）",
+      "options": [
+        "封装、继承、多态",
+        "顺序、分支、循环",
+        "输入、处理、输出",
+        "抽象、模块、函数"
+      ],
+      "correct_answer": "A. 封装、继承、多态",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "单选题",
+      "title": "定义类使用的关键字是（ ）",
+      "options": [
+        "class",
+        "def",
+        "object",
+        "type"
+      ],
+      "correct_answer": "A. class",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "单选题",
+      "title": "类与对象的关系是（ ）",
+      "options": [
+        "对象是类的实例",
+        "类是对象的实例",
+        "二者无关",
+        "类就是对象"
+      ],
+      "correct_answer": "A. 对象是类的实例",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "单选题",
+      "title": "实例方法的第一个参数通常命名为（ ）",
+      "options": [
+        "this",
+        "self",
+        "me",
+        "cls"
+      ],
+      "correct_answer": "B. self",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "单选题",
+      "title": "创建对象时自动调用的构造方法是（ ）",
+      "options": [
+        "__del__",
+        "__init__",
+        "__str__",
+        "__call__"
+      ],
+      "correct_answer": "B. __init__",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "单选题",
+      "title": "类方法使用哪个装饰器（ ）",
+      "options": [
+        "@staticmethod",
+        "@classmethod",
+        "@property",
+        "@method"
+      ],
+      "correct_answer": "B. @classmethod",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "单选题",
+      "title": "文本文件可看作是由（ ）组成的序列",
+      "options": [
+        "字符",
+        "字节",
+        "二进制位",
+        "记录"
+      ],
+      "correct_answer": "A. 字符",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "单选题",
+      "title": "打开文件使用的内置函数是（ ）",
+      "options": [
+        "open()",
+        "file()",
+        "read()",
+        "fopen()"
+      ],
+      "correct_answer": "A. open()",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "单选题",
+      "title": "以只读方式打开文本文件的模式是（ ）",
+      "options": [
+        "'w'",
+        "'r'",
+        "'a'",
+        "'rb'"
+      ],
+      "correct_answer": "B. 'r'",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "单选题",
+      "title": "以只写方式打开，若文件存在会（ ）",
+      "options": [
+        "追加内容",
+        "覆盖原有内容",
+        "报错",
+        "只读"
+      ],
+      "correct_answer": "B. 覆盖原有内容",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "单选题",
+      "title": "以追加方式打开文件的模式是（ ）",
+      "options": [
+        "'r'",
+        "'w'",
+        "'a'",
+        "'x'"
+      ],
+      "correct_answer": "C. 'a'",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "单选题",
+      "title": "要读取二进制文件，打开模式应包含（ ）",
+      "options": [
+        "'t'",
+        "'b'",
+        "'r'",
+        "'w'"
+      ],
+      "correct_answer": "B. 'b'",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "单选题",
+      "title": "写入字符串但不自动添加换行符的方法是（ ）",
+      "options": [
+        "write()",
+        "writeln()",
+        "print()",
+        "writelines()"
+      ],
+      "correct_answer": "A. write()",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "单选题",
+      "title": "读取整个文件内容的方法是（ ）",
+      "options": [
+        "read()",
+        "readline()",
+        "readlines()",
+        "get()"
+      ],
+      "correct_answer": "A. read()",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "单选题",
+      "title": "读取一行内容的方法是（ ）",
+      "options": [
+        "read()",
+        "readline()",
+        "readlines()",
+        "line()"
+      ],
+      "correct_answer": "B. readline()",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "单选题",
+      "title": "读取所有行返回列表的方法是（ ）",
+      "options": [
+        "read()",
+        "readline()",
+        "readlines()",
+        "alllines()"
+      ],
+      "correct_answer": "C. readlines()",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "单选题",
+      "title": "返回文件指针当前位置的方法是（ ）",
+      "options": [
+        "seek()",
+        "tell()",
+        "position()",
+        "loc()"
+      ],
+      "correct_answer": "B. tell()",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "单选题",
+      "title": "移动文件指针的方法是（ ）",
+      "options": [
+        "tell()",
+        "seek()",
+        "move()",
+        "goto()"
+      ],
+      "correct_answer": "B. seek()",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "单选题",
+      "title": "seek() 中 from 参数为 2 表示（ ）",
+      "options": [
+        "文件开头",
+        "当前位置",
+        "文件末尾",
+        "随机"
+      ],
+      "correct_answer": "C. 文件末尾",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "单选题",
+      "title": "关于 with 语句打开文件的优点，正确的是（ ）",
+      "options": [
+        "速度更快",
+        "能自动关闭文件",
+        "能加密文件",
+        "能增大文件"
+      ],
+      "correct_answer": "B. 能自动关闭文件",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "单选题",
+      "title": "第三方中文分词库 jieba 中，用于分词的函数是（ ）",
+      "options": [
+        "cut()",
+        "lcut()",
+        "split()",
+        "seg()"
+      ],
+      "correct_answer": "A. cut()",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "单选题",
+      "title": "os 模块中用于重命名文件的函数是（ ）",
+      "options": [
+        "remove()",
+        "rename()",
+        "mkdir()",
+        "listdir()"
+      ],
+      "correct_answer": "B. rename()",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "单选题",
+      "title": "os.path 模块中判断路径是否存在的函数是（ ）",
+      "options": [
+        "getsize()",
+        "exists()",
+        "split()",
+        "abspath()"
+      ],
+      "correct_answer": "B. exists()",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "单选题",
+      "title": "shutil 模块中递归复制目录的函数是（ ）",
+      "options": [
+        "copy()",
+        "copyfile()",
+        "copytree()",
+        "move()"
+      ],
+      "correct_answer": "C. copytree()",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "单选题",
+      "title": "Python中的错误通常分为（ ）",
+      "options": [
+        "语法错误和异常",
+        "硬错误和软错误",
+        "编译错误和运行错误",
+        "逻辑错误和语法错误"
+      ],
+      "correct_answer": "A. 语法错误和异常",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "单选题",
+      "title": "异常按照来源可分为（ ）",
+      "options": [
+        "内置异常和用户自定义异常",
+        "大异常和小异常",
+        "系统异常和程序异常",
+        "一般异常和严重异常"
+      ],
+      "correct_answer": "A. 内置异常和用户自定义异常",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "单选题",
+      "title": "除数为0时抛出的异常是（ ）",
+      "options": [
+        "ValueError",
+        "ZeroDivisionError",
+        "TypeError",
+        "NameError"
+      ],
+      "correct_answer": "B. ZeroDivisionError",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "单选题",
+      "title": "访问未定义变量时抛出的异常是（ ）",
+      "options": [
+        "NameError",
+        "KeyError",
+        "IndexError",
+        "AttributeError"
+      ],
+      "correct_answer": "A. NameError",
+      "full_score": 1
+    },
+    {
+      "sort": 36,
+      "type": "单选题",
+      "title": "访问列表越界索引时抛出的异常是（ ）",
+      "options": [
+        "KeyError",
+        "IndexError",
+        "TypeError",
+        "ValueError"
+      ],
+      "correct_answer": "B. IndexError",
+      "full_score": 1
+    },
+    {
+      "sort": 37,
+      "type": "单选题",
+      "title": "访问字典不存在的键时抛出的异常是（ ）",
+      "options": [
+        "IndexError",
+        "KeyError",
+        "ValueError",
+        "TypeError"
+      ],
+      "correct_answer": "B. KeyError",
+      "full_score": 1
+    },
+    {
+      "sort": 38,
+      "type": "单选题",
+      "title": "不同类型数据相加（如 1+'a'）抛出的异常是（ ）",
+      "options": [
+        "TypeError",
+        "ValueError",
+        "NameError",
+        "KeyError"
+      ],
+      "correct_answer": "A. TypeError",
+      "full_score": 1
+    },
+    {
+      "sort": 39,
+      "type": "单选题",
+      "title": "捕获异常使用的语句结构是（ ）",
+      "options": [
+        "if-else",
+        "try-except",
+        "for-else",
+        "while-else"
+      ],
+      "correct_answer": "B. try-except",
+      "full_score": 1
+    },
+    {
+      "sort": 40,
+      "type": "单选题",
+      "title": "在 try-except 中，无论是否发生异常都会执行的子句是（ ）",
+      "options": [
+        "else",
+        "finally",
+        "except",
+        "catch"
+      ],
+      "correct_answer": "B. finally",
+      "full_score": 1
+    },
+    {
+      "sort": 41,
+      "type": "单选题",
+      "title": "try 中未发生异常时会执行的子句是（ ）",
+      "options": [
+        "finally",
+        "else",
+        "except",
+        "raise"
+      ],
+      "correct_answer": "B. else",
+      "full_score": 1
+    },
+    {
+      "sort": 42,
+      "type": "单选题",
+      "title": "主动抛出异常使用的语句是（ ）",
+      "options": [
+        "throw",
+        "raise",
+        "assert",
+        "except"
+      ],
+      "correct_answer": "B. raise",
+      "full_score": 1
+    },
+    {
+      "sort": 43,
+      "type": "单选题",
+      "title": "表达式为假时触发 AssertionError 的语句是（ ）",
+      "options": [
+        "raise",
+        "assert",
+        "try",
+        "finally"
+      ],
+      "correct_answer": "B. assert",
+      "full_score": 1
+    },
+    {
+      "sort": 44,
+      "type": "单选题",
+      "title": "Python中常用的基础绘图库是（ ）",
+      "options": [
+        "matplotlib",
+        "requests",
+        "jieba",
+        "os"
+      ],
+      "correct_answer": "A. matplotlib",
+      "full_score": 1
+    },
+    {
+      "sort": 45,
+      "type": "单选题",
+      "title": "matplotlib 中绘制折线图的方法是（ ）",
+      "options": [
+        "plt.bar()",
+        "plt.plot()",
+        "plt.pie()",
+        "plt.scatter()"
+      ],
+      "correct_answer": "B. plt.plot()",
+      "full_score": 1
+    },
+    {
+      "sort": 46,
+      "type": "单选题",
+      "title": "用于绘制柱状图的方法是（ ）",
+      "options": [
+        "plt.plot()",
+        "plt.bar()",
+        "plt.show()",
+        "plt.title()"
+      ],
+      "correct_answer": "B. plt.bar()",
+      "full_score": 1
+    },
+    {
+      "sort": 47,
+      "type": "单选题",
+      "title": "用于显示图形的函数是（ ）",
+      "options": [
+        "plt.plot()",
+        "plt.show()",
+        "plt.savefig()",
+        "plt.title()"
+      ],
+      "correct_answer": "B. plt.show()",
+      "full_score": 1
+    },
+    {
+      "sort": 48,
+      "type": "单选题",
+      "title": "设置中文显示时，解决负号显示问题的配置是（ ）",
+      "options": [
+        "font.sans-serif",
+        "axes.unicode_minus=False",
+        "figure.figsize",
+        "axes.grid"
+      ],
+      "correct_answer": "B. axes.unicode_minus=False",
+      "full_score": 1
+    },
+    {
+      "sort": 49,
+      "type": "单选题",
+      "title": "数据可视化中，观察两个变量相关关系通常选用（ ）",
+      "options": [
+        "折线图",
+        "散点图",
+        "饼图",
+        "柱状图"
+      ],
+      "correct_answer": "B. 散点图",
+      "full_score": 1
+    },
+    {
+      "sort": 50,
+      "type": "单选题",
+      "title": "表示各部分占比，且类别较少时通常选用（ ）",
+      "options": [
+        "折线图",
+        "饼图",
+        "散点图",
+        "直方图"
+      ],
+      "correct_answer": "B. 饼图",
+      "full_score": 1
+    }
+  ]
+}

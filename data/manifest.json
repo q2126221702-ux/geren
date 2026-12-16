@@ -1,0 +1,112 @@
+{
+  "quizzes": [
+    {
+      "id": "py_exam",
+      "title": "Python程序设计综合试卷",
+      "file": "Python程序设计综合试卷_A.json",
+      "count": 103,
+      "category": "python",
+      "kind": "exam_pack",
+      "variants": [
+        "Python程序设计综合试卷_A.json",
+        "Python程序设计综合试卷_B.json",
+        "Python程序设计综合试卷_C.json",
+        "Python程序设计综合试卷_D.json",
+        "Python程序设计综合试卷_E.json"
+      ]
+    },
+    {
+      "id": "py_single_1",
+      "title": "单项选择题（一）",
+      "file": "Python程序设计_单项选择题_1.json",
+      "count": 50,
+      "category": "python"
+    },
+    {
+      "id": "py_single_2",
+      "title": "单项选择题（二）",
+      "file": "Python程序设计_单项选择题_2.json",
+      "count": 50,
+      "category": "python"
+    },
+    {
+      "id": "py_single_3",
+      "title": "单项选择题（三）",
+      "file": "Python程序设计_单项选择题_3.json",
+      "count": 50,
+      "category": "python"
+    },
+    {
+      "id": "py_single_4",
+      "title": "单项选择题（四）",
+      "file": "Python程序设计_单项选择题_4.json",
+      "count": 50,
+      "category": "python"
+    },
+    {
+      "id": "py_multi_1",
+      "title": "多项选择题（一）",
+      "file": "Python程序设计_多项选择题_1.json",
+      "count": 50,
+      "category": "python"
+    },
+    {
+      "id": "py_multi_2",
+      "title": "多项选择题（二）",
+      "file": "Python程序设计_多项选择题_2.json",
+      "count": 50,
+      "category": "python"
+    },
+    {
+      "id": "py_judge_1",
+      "title": "判断题（一）",
+      "file": "Python程序设计_判断题_1.json",
+      "count": 50,
+      "category": "python"
+    },
+    {
+      "id": "py_judge_2",
+      "title": "判断题（二）",
+      "file": "Python程序设计_判断题_2.json",
+      "count": 50,
+      "category": "python"
+    },
+    {
+      "id": "py_fill_1",
+      "title": "填空题（一）",
+      "file": "Python程序设计_填空题_1.json",
+      "count": 50,
+      "category": "python"
+    },
+    {
+      "id": "py_fill_2",
+      "title": "填空题（二）",
+      "file": "Python程序设计_填空题_2.json",
+      "count": 50,
+      "category": "python"
+    },
+    {
+      "id": "py_short",
+      "title": "简答题",
+      "file": "Python程序设计_简答题.json",
+      "count": 10,
+      "category": "python"
+    },
+    {
+      "id": "py_comprehensive",
+      "title": "综合程序设计题",
+      "file": "Python程序设计_综合程序设计题.json",
+      "count": 5,
+      "category": "python"
+    }
+  ],
+  "categories": [
+    {
+      "id": "python",
+      "name": "Python程序设计",
+      "hint": "五套综合试卷 · 分题型练习",
+      "badge": "Python",
+      "accent": "emerald"
+    }
+  ]
+}

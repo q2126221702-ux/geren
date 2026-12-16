@@ -1,0 +1,507 @@
+{
+  "title": "填空题（二）",
+  "exported_at": "20261216",
+  "category": "python",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "填空题(客观)",
+      "title": "把序列元素展开追加到列表的方法是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "extend()",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "填空题(客观)",
+      "title": "在列表指定位置插入元素的方法是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "insert()",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "填空题(客观)",
+      "title": "删除列表第一个匹配元素的方法是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "remove()",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "填空题(客观)",
+      "title": "对列表原地升序排序的方法是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "sort()",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "填空题(客观)",
+      "title": "字典的键必须是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "不可变类型（可哈希）",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "填空题(客观)",
+      "title": "创建空集合只能使用____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "set()",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "填空题(客观)",
+      "title": "返回字典所有键值对的视图方法是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "items()",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "填空题(客观)",
+      "title": "元组是____，一旦创建不能修改。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "不可变序列",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "填空题(客观)",
+      "title": "集合运算中，符号&表示____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "交集",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "填空题(客观)",
+      "title": "定义函数使用的关键字是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "def",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "填空题(客观)",
+      "title": "函数没有 return 语句时，默认返回____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "None",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "填空题(客观)",
+      "title": "return 多个值时，实际以____形式保存。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "元组",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "填空题(客观)",
+      "title": "默认值参数必须位于形参列表的____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "右端",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "填空题(客观)",
+      "title": "接收任意多个位置参数用____（如 *args）。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "*",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "填空题(客观)",
+      "title": "在函数内修改全局变量需用关键字____声明。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "global",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "填空题(客观)",
+      "title": "在嵌套函数中修改外层非全局变量用关键字____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "nonlocal",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "填空题(客观)",
+      "title": "函数直接或间接调用自身称为____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "递归",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "填空题(客观)",
+      "title": "函数内再定义另一个函数称为____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "嵌套定义",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "填空题(客观)",
+      "title": "import math 后，调用平方根函数应写____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "math.sqrt()",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "填空题(客观)",
+      "title": "from math import sqrt 后，可直接写____调用平方根。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "sqrt()",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "填空题(客观)",
+      "title": "常用程序入口判断语句是 ____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "if __name__ == '__main__':",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "填空题(客观)",
+      "title": "包含 __init__.py 文件的目录称为____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "包",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "填空题(客观)",
+      "title": "turtle 是Python的____（用途绘图）。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "绘图库",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "填空题(客观)",
+      "title": "按参数名传值的参数称为____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "关键字参数",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "填空题(客观)",
+      "title": "定义类使用的关键字是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "class",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "填空题(客观)",
+      "title": "实例方法的第一个参数通常命名为____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "self",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "填空题(客观)",
+      "title": "类是对象的抽象，对象是类的____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "实例",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "填空题(客观)",
+      "title": "打开文件使用的内置函数是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "open()",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "填空题(客观)",
+      "title": "以只写方式打开文件（会覆盖原内容）的模式字符是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "w",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "填空题(客观)",
+      "title": "以追加方式打开文件的模式字符是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "a",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "填空题(客观)",
+      "title": "写入字符串的方法是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "write()",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "填空题(客观)",
+      "title": "读取整个文件内容的方法是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "read()",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "填空题(客观)",
+      "title": "读取所有行并返回列表的方法是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "readlines()",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "填空题(客观)",
+      "title": "返回文件指针当前位置的方法是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "tell()",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "填空题(客观)",
+      "title": "能自动关闭文件的语句是____语句。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "with",
+      "full_score": 1
+    },
+    {
+      "sort": 36,
+      "type": "填空题(客观)",
+      "title": "第三方中文分词库 jieba 中，lcut() 返回的是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "列表",
+      "full_score": 1
+    },
+    {
+      "sort": 37,
+      "type": "填空题(客观)",
+      "title": "Python错误通常分为____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "语法错误和异常",
+      "full_score": 1
+    },
+    {
+      "sort": 38,
+      "type": "填空题(客观)",
+      "title": "异常按来源分为____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "内置异常和自定义异常",
+      "full_score": 1
+    },
+    {
+      "sort": 39,
+      "type": "填空题(客观)",
+      "title": "访问未定义变量时抛出____异常。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "NameError",
+      "full_score": 1
+    },
+    {
+      "sort": 40,
+      "type": "填空题(客观)",
+      "title": "访问列表越界索引时抛出____异常。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "IndexError",
+      "full_score": 1
+    },
+    {
+      "sort": 41,
+      "type": "填空题(客观)",
+      "title": "捕获异常使用的语句结构是 ____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "try-except",
+      "full_score": 1
+    },
+    {
+      "sort": 42,
+      "type": "填空题(客观)",
+      "title": "无论是否发生异常都会执行的子句是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "finally",
+      "full_score": 1
+    },
+    {
+      "sort": 43,
+      "type": "填空题(客观)",
+      "title": "主动抛出异常使用的语句是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "raise",
+      "full_score": 1
+    },
+    {
+      "sort": 44,
+      "type": "填空题(客观)",
+      "title": "表达式为假时触发 AssertionError 的语句是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "assert",
+      "full_score": 1
+    },
+    {
+      "sort": 45,
+      "type": "填空题(客观)",
+      "title": "matplotlib 中绘制折线图使用____函数。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "plt.plot()",
+      "full_score": 1
+    },
+    {
+      "sort": 46,
+      "type": "填空题(客观)",
+      "title": "matplotlib 中绘制柱状图使用____函数。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "plt.bar()",
+      "full_score": 1
+    },
+    {
+      "sort": 47,
+      "type": "填空题(客观)",
+      "title": "设置中文显示时，可配置____参数为中文字体。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "font.sans-serif",
+      "full_score": 1
+    },
+    {
+      "sort": 48,
+      "type": "填空题(客观)",
+      "title": "配置 axes.unicode_minus=False 是为了解决____显示问题。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "负号",
+      "full_score": 1
+    },
+    {
+      "sort": 49,
+      "type": "填空题(客观)",
+      "title": "展示各部分占比、类别较少时通常选用____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "饼图",
+      "full_score": 1
+    },
+    {
+      "sort": 50,
+      "type": "填空题(客观)",
+      "title": "seaborn 中绘制热力图使用____函数。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "heatmap()",
+      "full_score": 1
+    }
+  ]
+}

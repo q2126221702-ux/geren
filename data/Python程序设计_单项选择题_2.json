@@ -1,0 +1,657 @@
+{
+  "title": "单项选择题（二）",
+  "exported_at": "20261216",
+  "category": "python",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "单选题",
+      "title": "print('a', 'b', 1) 输出时各值之间默认用（ ）分隔",
+      "options": [
+        "逗号",
+        "空格",
+        "制表符",
+        "换行"
+      ],
+      "correct_answer": "B. 空格",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "单选题",
+      "title": "Python程序的三种基本结构是（ ）",
+      "options": [
+        "顺序、分支、循环",
+        "输入、处理、输出",
+        "if、for、while",
+        "开始、判断、结束"
+      ],
+      "correct_answer": "A. 顺序、分支、循环",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "单选题",
+      "title": "流程图菱形框通常表示（ ）",
+      "options": [
+        "开始/结束",
+        "判断",
+        "处理",
+        "输入输出"
+      ],
+      "correct_answer": "B. 判断",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "单选题",
+      "title": "if 语句判断条件为 True 时（ ）",
+      "options": [
+        "执行其语句块",
+        "跳过语句块",
+        "程序报错",
+        "结束程序"
+      ],
+      "correct_answer": "A. 执行其语句块",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "单选题",
+      "title": "关于 if-else 语句，下列说法正确的是（ ）",
+      "options": [
+        "条件为假时执行 else 语句块",
+        "条件为真时执行 else 语句块",
+        "两个语句块都会执行",
+        "else 可以单独使用"
+      ],
+      "correct_answer": "A. 条件为假时执行 else 语句块",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "单选题",
+      "title": "if-elif-else 语句中，当某个 elif 条件成立时（ ）",
+      "options": [
+        "继续执行后续所有 elif",
+        "执行对应语句块后跳出整个结构",
+        "一定执行 else",
+        "报错"
+      ],
+      "correct_answer": "B. 执行对应语句块后跳出整个结构",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "单选题",
+      "title": "elif 是哪两个单词的缩写（ ）",
+      "options": [
+        "else if",
+        "end if",
+        "each if",
+        "exit if"
+      ],
+      "correct_answer": "A. else if",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "单选题",
+      "title": "在 if-elif-else 结构中，else 块（ ）",
+      "options": [
+        "必须有",
+        "可以省略",
+        "必须放在最前",
+        "可以有多个"
+      ],
+      "correct_answer": "B. 可以省略",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "单选题",
+      "title": "关于嵌套 if 语句，下列说法正确的是（ ）",
+      "options": [
+        "不需要注意缩进",
+        "要注意逐层缩进，同级缩进相同",
+        "只能嵌套一层",
+        "不能与else搭配"
+      ],
+      "correct_answer": "B. 要注意逐层缩进，同级缩进相同",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "单选题",
+      "title": "while 循环的执行特点是（ ）",
+      "options": [
+        "先执行后判断",
+        "先判断后执行",
+        "只执行一次",
+        "无条件执行"
+      ],
+      "correct_answer": "B. 先判断后执行",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "单选题",
+      "title": "while 循环初始条件就不满足时，循环体（ ）",
+      "options": [
+        "执行一次",
+        "一次也不执行",
+        "执行无限次",
+        "报错"
+      ],
+      "correct_answer": "B. 一次也不执行",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "单选题",
+      "title": "while 循环中若循环体没有改变循环条件的语句，会导致（ ）",
+      "options": [
+        "正常结束",
+        "死循环",
+        "语法错误",
+        "自动退出"
+      ],
+      "correct_answer": "B. 死循环",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "单选题",
+      "title": "range(5) 产生的序列是（ ）",
+      "options": [
+        "1,2,3,4,5",
+        "0,1,2,3,4",
+        "0,1,2,3,4,5",
+        "1,2,3,4"
+      ],
+      "correct_answer": "B. 0,1,2,3,4",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "单选题",
+      "title": "range(2, 10, 3) 产生的序列是（ ）",
+      "options": [
+        "2,5,8",
+        "2,4,6,8",
+        "2,5,8,11",
+        "3,6,9"
+      ],
+      "correct_answer": "A. 2,5,8",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "单选题",
+      "title": "range() 函数的三个参数含义是（ ）",
+      "options": [
+        "start, stop, step",
+        "stop, start, step",
+        "start, end, length",
+        "begin, end, count"
+      ],
+      "correct_answer": "A. start, stop, step",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "单选题",
+      "title": "for 循环通常用于（ ）",
+      "options": [
+        "遍历序列或可迭代对象",
+        "只做条件判断",
+        "定义函数",
+        "处理异常"
+      ],
+      "correct_answer": "A. 遍历序列或可迭代对象",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "单选题",
+      "title": "执行 for x in 'python': 循环变量 x 依次取（ ）",
+      "options": [
+        "字符 'p','y','t','h','o','n'",
+        "整数 0~5",
+        "整个字符串",
+        "报错"
+      ],
+      "correct_answer": "A. 字符 'p','y','t','h','o','n'",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "单选题",
+      "title": "关于循环嵌套，下列说法正确的是（ ）",
+      "options": [
+        "各循环可以交叉",
+        "内循环必须完整包含在外循环中",
+        "不能while与for混用",
+        "只能嵌套一层"
+      ],
+      "correct_answer": "B. 内循环必须完整包含在外循环中",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "单选题",
+      "title": "break 语句的作用是（ ）",
+      "options": [
+        "结束本次循环，进入下一次",
+        "跳出并终止整个循环",
+        "结束程序",
+        "跳过本次判断"
+      ],
+      "correct_answer": "B. 跳出并终止整个循环",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "单选题",
+      "title": "continue 语句的作用是（ ）",
+      "options": [
+        "跳出整个循环",
+        "结束本次循环，进入下一次",
+        "终止程序",
+        "重新开始判断条件但不执行循环体"
+      ],
+      "correct_answer": "B. 结束本次循环，进入下一次",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "单选题",
+      "title": "下列程序中，print(total) 的输出是（ ）\ntotal=0\nfor i in range(10):\n    if i==6: continue\n    total+=i\nprint(total)",
+      "options": [
+        "45",
+        "39",
+        "49",
+        "15"
+      ],
+      "correct_answer": "B. 39",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "单选题",
+      "title": "在 while not a: 中，not a 等价于（ ）",
+      "options": [
+        "a==1",
+        "a!=1",
+        "a==0",
+        "a!=0"
+      ],
+      "correct_answer": "C. a==0",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "单选题",
+      "title": "执行 k=10; while k: k=k-1 循环体执行次数为（ ）",
+      "options": [
+        "10次",
+        "9次",
+        "1次",
+        "无限次"
+      ],
+      "correct_answer": "A. 10次",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "单选题",
+      "title": "下列语句中不能作为 for a in ____: 序列的是（ ）",
+      "options": [
+        "range(0,10)",
+        "'hello'",
+        "(1,2,3)",
+        "整数100"
+      ],
+      "correct_answer": "D. 整数100",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "单选题",
+      "title": "循环结构中 else 子句的执行时机是（ ）",
+      "options": [
+        "循环正常结束后（未被break中断）",
+        "循环开始时",
+        "每次循环都执行",
+        "break后执行"
+      ],
+      "correct_answer": "A. 循环正常结束后（未被break中断）",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "单选题",
+      "title": "下列关于 break 与 continue 的说法，正确的是（ ）",
+      "options": [
+        "两者作用完全相同",
+        "break跳出整个循环，continue结束本次循环",
+        "continue跳出整个循环",
+        "break结束本次循环"
+      ],
+      "correct_answer": "B. break跳出整个循环，continue结束本次循环",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "单选题",
+      "title": "要输出 1 到 100 的累加和，最合适的循环是（ ）",
+      "options": [
+        "for i in range(1,101)",
+        "for i in range(1,100)",
+        "for i in range(100)",
+        "while False"
+      ],
+      "correct_answer": "A. for i in range(1,101)",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "单选题",
+      "title": "执行 s=0\nfor i in range(1,5):\n    s+=i\n后 s 的值是（ ）",
+      "options": [
+        "10",
+        "15",
+        "14",
+        "9"
+      ],
+      "correct_answer": "A. 10",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "单选题",
+      "title": "分支结构中，条件表达式的结果通常是（ ）",
+      "options": [
+        "整数",
+        "布尔值",
+        "字符串",
+        "列表"
+      ],
+      "correct_answer": "B. 布尔值",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "单选题",
+      "title": "下列都是序列类型的是（ ）",
+      "options": [
+        "字符串、列表、元组",
+        "字典、集合、列表",
+        "整数、字符串、列表",
+        "集合、元组、字典"
+      ],
+      "correct_answer": "A. 字符串、列表、元组",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "单选题",
+      "title": "序列的正索引从（ ）开始",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "不确定"
+      ],
+      "correct_answer": "A. 0",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "单选题",
+      "title": "字符串 'Python' 中，索引 -1 对应的字符是（ ）",
+      "options": [
+        "'P'",
+        "'n'",
+        "'o'",
+        "'y'"
+      ],
+      "correct_answer": "B. 'n'",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "单选题",
+      "title": "执行 'Python'[0] 的结果是（ ）",
+      "options": [
+        "'P'",
+        "'y'",
+        "'t'",
+        "'o'"
+      ],
+      "correct_answer": "A. 'P'",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "单选题",
+      "title": "分片 s[start:end] 中，取出的元素（ ）",
+      "options": [
+        "包含end位置",
+        "不包含end位置",
+        "包含end后一位",
+        "从第end开始"
+      ],
+      "correct_answer": "B. 不包含end位置",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "单选题",
+      "title": "分片中步长 step 的默认值为（ ）",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ],
+      "correct_answer": "B. 1",
+      "full_score": 1
+    },
+    {
+      "sort": 36,
+      "type": "单选题",
+      "title": "要将字符串 s 反转，正确的分片写法是（ ）",
+      "options": [
+        "s[::]",
+        "s[::-1]",
+        "s[1::]",
+        "s[:0:-1]"
+      ],
+      "correct_answer": "B. s[::-1]",
+      "full_score": 1
+    },
+    {
+      "sort": 37,
+      "type": "单选题",
+      "title": "下列序列相乘的写法，结果正确的是（ ）",
+      "options": [
+        "[1,2]*2 得到 [1,2,1,2]",
+        "[1,2]*2 得到 [2,4]",
+        "'ab'*2 报错",
+        "(1,2)*2 报错"
+      ],
+      "correct_answer": "A. [1,2]*2 得到 [1,2,1,2]",
+      "full_score": 1
+    },
+    {
+      "sort": 38,
+      "type": "单选题",
+      "title": "只有类型（ ）的序列才能相加连接",
+      "options": [
+        "相同",
+        "不同",
+        "任意",
+        "数字"
+      ],
+      "correct_answer": "A. 相同",
+      "full_score": 1
+    },
+    {
+      "sort": 39,
+      "type": "单选题",
+      "title": "index() 方法在元素不存在时会（ ）",
+      "options": [
+        "返回-1",
+        "返回None",
+        "抛出异常",
+        "返回0"
+      ],
+      "correct_answer": "C. 抛出异常",
+      "full_score": 1
+    },
+    {
+      "sort": 40,
+      "type": "单选题",
+      "title": "count() 方法的作用是（ ）",
+      "options": [
+        "返回元素出现次数",
+        "返回元素位置",
+        "统计长度",
+        "删除元素"
+      ],
+      "correct_answer": "A. 返回元素出现次数",
+      "full_score": 1
+    },
+    {
+      "sort": 41,
+      "type": "单选题",
+      "title": "字符串 format() 方法中，槽 {} 默认的编号规则是（ ）",
+      "options": [
+        "从1开始",
+        "从0开始或按出现顺序",
+        "随机",
+        "按字母"
+      ],
+      "correct_answer": "B. 从0开始或按出现顺序",
+      "full_score": 1
+    },
+    {
+      "sort": 42,
+      "type": "单选题",
+      "title": "格式化 '{:0>5d}'.format(42) 的结果是（ ）",
+      "options": [
+        "'00042'",
+        "'42000'",
+        "'42.00'",
+        "'  42'"
+      ],
+      "correct_answer": "A. '00042'",
+      "full_score": 1
+    },
+    {
+      "sort": 43,
+      "type": "单选题",
+      "title": "% 格式化中，格式字符 f 表示（ ）",
+      "options": [
+        "整数",
+        "浮点数",
+        "字符",
+        "字符串"
+      ],
+      "correct_answer": "B. 浮点数",
+      "full_score": 1
+    },
+    {
+      "sort": 44,
+      "type": "单选题",
+      "title": "关于字符串方法（如 replace、strip），下列说法正确的是（ ）",
+      "options": [
+        "会修改原字符串",
+        "返回新字符串，原串不变",
+        "返回None",
+        "返回布尔值"
+      ],
+      "correct_answer": "B. 返回新字符串，原串不变",
+      "full_score": 1
+    },
+    {
+      "sort": 45,
+      "type": "单选题",
+      "title": "'hello'.find('l') 的结果是（ ）",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "-1"
+      ],
+      "correct_answer": "B. 2",
+      "full_score": 1
+    },
+    {
+      "sort": 46,
+      "type": "单选题",
+      "title": "'hello'.find('z') 的结果是（ ）",
+      "options": [
+        "0",
+        "-1",
+        "None",
+        "报错"
+      ],
+      "correct_answer": "B. -1",
+      "full_score": 1
+    },
+    {
+      "sort": 47,
+      "type": "单选题",
+      "title": "'-'.join('Python') 的结果是（ ）",
+      "options": [
+        "'Python'",
+        "'P-y-t-h-o-n'",
+        "报错",
+        "['P','y',...]"
+      ],
+      "correct_answer": "B. 'P-y-t-h-o-n'",
+      "full_score": 1
+    },
+    {
+      "sort": 48,
+      "type": "单选题",
+      "title": "'a,b,c'.split(',') 的结果是（ ）",
+      "options": [
+        "['a','b','c']",
+        "'a','b','c'",
+        "('a','b','c')",
+        "{'a','b','c'}"
+      ],
+      "correct_answer": "A. ['a','b','c']",
+      "full_score": 1
+    },
+    {
+      "sort": 49,
+      "type": "单选题",
+      "title": "'  hi  '.strip() 的结果是（ ）",
+      "options": [
+        "'  hi  '",
+        "'hi'",
+        "'  hi'",
+        "'hi  '"
+      ],
+      "correct_answer": "B. 'hi'",
+      "full_score": 1
+    },
+    {
+      "sort": 50,
+      "type": "单选题",
+      "title": "'AbC'.lower() 的结果是（ ）",
+      "options": [
+        "'ABC'",
+        "'abc'",
+        "'AbC'",
+        "'aBc'"
+      ],
+      "correct_answer": "B. 'abc'",
+      "full_score": 1
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "title": "填空题（一）",
+  "exported_at": "20261216",
+  "category": "python",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "填空题(客观)",
+      "title": "Python源程序文件的扩展名是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": ".py",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "填空题(客观)",
+      "title": "Python中单行注释以符号____开头。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "#",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "填空题(客观)",
+      "title": "在多行字符串中，可以用三个连续的____作为多行注释。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "单引号'''或双引号",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "填空题(客观)",
+      "title": "Python语句行尾使用续行符____表示下一行仍属当前语句。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "\\",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "填空题(客观)",
+      "title": "在Python中，用____关键字可以查看所有关键字列表。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "keyword",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "填空题(客观)",
+      "title": "每个以 .py 为扩展名的文件都可以看作一个____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "模块",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "填空题(客观)",
+      "title": "Python中推荐的缩进量是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "4个空格",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "填空题(客观)",
+      "title": "Python中变量名首字符必须是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "字母或下划线",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "填空题(客观)",
+      "title": "Python的三种数字类型是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "整型、浮点型和复数",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "填空题(客观)",
+      "title": "十六进制整数以前缀____开头。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "0x",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "填空题(客观)",
+      "title": "Python布尔类型的两个值是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "True和False",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "填空题(客观)",
+      "title": "转义字符____表示换行。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "\\n",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "填空题(客观)",
+      "title": "在字符串引号前加字母____可表示原始字符串。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "r",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "填空题(客观)",
+      "title": "表达式 3 // 4 的结果是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "填空题(客观)",
+      "title": "表达式 2 ** 3 的结果是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "8",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "填空题(客观)",
+      "title": "表达式 7 % 3 的结果是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "填空题(客观)",
+      "title": "表达式 ~10 的结果是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "-11",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "填空题(客观)",
+      "title": "表达式 3 and 5 的结果是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "5",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "填空题(客观)",
+      "title": "判断元素是否在序列中的成员运算符是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "in",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "填空题(客观)",
+      "title": "Python小整数对象池的范围是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "[-5,256]",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "填空题(客观)",
+      "title": "要把字符串 '12' 转为整数，应使用函数____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "int()",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "填空题(客观)",
+      "title": "print() 函数多个参数默认以____分隔。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "空格",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "填空题(客观)",
+      "title": "表达式 int(1.35) 的结果是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "填空题(客观)",
+      "title": "赋值语句 a, b = 1, 2 执行后，b 的值是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "2",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "填空题(客观)",
+      "title": "表达式 'a' < 'b' 的结果是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "True",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "填空题(客观)",
+      "title": "程序的三种基本结构是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "顺序结构、分支结构和循环结构",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "填空题(客观)",
+      "title": "if 语句中，elif 是____的缩写。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "else if",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "填空题(客观)",
+      "title": "if-else 语句中，当条件为False时执行 ____ 语句块。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "else",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "填空题(客观)",
+      "title": "while 循环若条件初始就不满足，循环体执行____次。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "填空题(客观)",
+      "title": "循环体中若缺少改变循环条件的语句，会形成____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "死循环",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "填空题(客观)",
+      "title": "range(2,10,3) 产生的序列是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "2,5,8",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "填空题(客观)",
+      "title": "range() 函数的三个参数分别是 ____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "start、stop 和step",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "填空题(客观)",
+      "title": "跳出并终止整个循环使用____语句。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "break",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "填空题(客观)",
+      "title": "结束本次循环、进入下一次循环使用____语句。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "continue",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "填空题(客观)",
+      "title": "循环结构中，循环正常结束（未被break中断）后才执行的子句是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "else",
+      "full_score": 1
+    },
+    {
+      "sort": 36,
+      "type": "填空题(客观)",
+      "title": "表达式 not 0 的结果是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "True",
+      "full_score": 1
+    },
+    {
+      "sort": 37,
+      "type": "填空题(客观)",
+      "title": "执行 for i in range(1,5) 时，变量 i 的最大取值是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "4",
+      "full_score": 1
+    },
+    {
+      "sort": 38,
+      "type": "填空题(客观)",
+      "title": "break 语句通常与____语句配合使用以实现条件跳出。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "if",
+      "full_score": 1
+    },
+    {
+      "sort": 39,
+      "type": "填空题(客观)",
+      "title": "分支语句可分为简单____、if-else、if-elif-else和嵌套if语句。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "if",
+      "full_score": 1
+    },
+    {
+      "sort": 40,
+      "type": "填空题(客观)",
+      "title": "当 if 后条件表达式结果为 ____ 时，执行其后面的语句块。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "True",
+      "full_score": 1
+    },
+    {
+      "sort": 41,
+      "type": "填空题(客观)",
+      "title": "序列的正索引从____开始。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 42,
+      "type": "填空题(客观)",
+      "title": "序列 'Python' 中索引 -1 对应的字符是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "n",
+      "full_score": 1
+    },
+    {
+      "sort": 43,
+      "type": "填空题(客观)",
+      "title": "分片中的步长 step 默认值为____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 44,
+      "type": "填空题(客观)",
+      "title": "要将字符串 s 反转，可写分片表达式____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "s[::-1]",
+      "full_score": 1
+    },
+    {
+      "sort": 45,
+      "type": "填空题(客观)",
+      "title": "index() 方法找不到元素时会抛出____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "异常",
+      "full_score": 1
+    },
+    {
+      "sort": 46,
+      "type": "填空题(客观)",
+      "title": "统计元素出现次数的方法是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "count()",
+      "full_score": 1
+    },
+    {
+      "sort": 47,
+      "type": "填空题(客观)",
+      "title": "字符串方法 ____ 会返回新字符串，而不修改原字符串。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "replace()",
+      "full_score": 1
+    },
+    {
+      "sort": 48,
+      "type": "填空题(客观)",
+      "title": "'hello'.find('l') 的结果是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "2",
+      "full_score": 1
+    },
+    {
+      "sort": 49,
+      "type": "填空题(客观)",
+      "title": "'-'.join('abc') 的结果是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "a-b-c",
+      "full_score": 1
+    },
+    {
+      "sort": 50,
+      "type": "填空题(客观)",
+      "title": "'a,b,c'.split(',') 的结果是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "['a','b','c']",
+      "full_score": 1
+    }
+  ]
+}

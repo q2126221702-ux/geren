@@ -1,0 +1,1234 @@
+{
+  "title": "Python程序设计综合试卷",
+  "exported_at": "20261216",
+  "category": "python",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "单选题",
+      "title": "Python中用于表示多行注释的是（ ）",
+      "options": [
+        "// ... //",
+        "/* ... */",
+        "三引号 ''' 或 \"\"\"",
+        "-- ... --"
+      ],
+      "correct_answer": "C. 三引号 ''' 或 \"\"\"",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "单选题",
+      "title": "Python程序开发的一般流程是（ ）",
+      "options": [
+        "编写程序→需求分析→运行程序→算法设计",
+        "需求分析→算法设计→编写程序→运行程序→编写程序文档",
+        "运行程序→编写程序→算法设计→需求分析",
+        "算法设计→需求分析→编写文档→运行程序"
+      ],
+      "correct_answer": "B. 需求分析→算法设计→编写程序→运行程序→编写程序文档",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "单选题",
+      "title": "Python中每个 .py 文件都可以看作（ ）",
+      "options": [
+        "一个类",
+        "一个模块",
+        "一个函数",
+        "一个包"
+      ],
+      "correct_answer": "B. 一个模块",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "单选题",
+      "title": "下列关于注释的说法，正确的是（ ）",
+      "options": [
+        "注释会被解释器执行",
+        "注释用于说明代码，不参与执行",
+        "注释必须写在行首",
+        "注释不能写中文"
+      ],
+      "correct_answer": "B. 注释用于说明代码，不参与执行",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "单选题",
+      "title": "下列是合法浮点数字面量的是（ ）",
+      "options": [
+        "1.3e-3",
+        "e3",
+        "1e",
+        ".e3"
+      ],
+      "correct_answer": "A. 1.3e-3",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "单选题",
+      "title": "表达式 3 // 4 的结果是（ ）",
+      "options": [
+        "0",
+        "0.75",
+        "1",
+        "报错"
+      ],
+      "correct_answer": "A. 0",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "单选题",
+      "title": "设 a=5，执行 a *= 2 - 1 后，a 的值为（ ）",
+      "options": [
+        "9",
+        "11",
+        "5",
+        "10"
+      ],
+      "correct_answer": "C. 5",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "单选题",
+      "title": "下列对象中布尔值为 False 的是（ ）",
+      "options": [
+        "0",
+        "1",
+        "'a'",
+        "[1]"
+      ],
+      "correct_answer": "A. 0",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "单选题",
+      "title": "表达式 ~10 的结果是（ ）",
+      "options": [
+        "-10",
+        "-11",
+        "11",
+        "10"
+      ],
+      "correct_answer": "B. -11",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "单选题",
+      "title": "input() 函数返回的数据类型是（ ）",
+      "options": [
+        "int",
+        "str",
+        "float",
+        "视输入而定"
+      ],
+      "correct_answer": "B. str",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "单选题",
+      "title": "if 语句判断条件为 True 时（ ）",
+      "options": [
+        "执行其语句块",
+        "跳过语句块",
+        "程序报错",
+        "结束程序"
+      ],
+      "correct_answer": "A. 执行其语句块",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "单选题",
+      "title": "关于嵌套 if 语句，下列说法正确的是（ ）",
+      "options": [
+        "不需要注意缩进",
+        "要注意逐层缩进，同级缩进相同",
+        "只能嵌套一层",
+        "不能与else搭配"
+      ],
+      "correct_answer": "B. 要注意逐层缩进，同级缩进相同",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "单选题",
+      "title": "range(2, 10, 3) 产生的序列是（ ）",
+      "options": [
+        "2,5,8",
+        "2,4,6,8",
+        "2,5,8,11",
+        "3,6,9"
+      ],
+      "correct_answer": "A. 2,5,8",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "单选题",
+      "title": "break 语句的作用是（ ）",
+      "options": [
+        "结束本次循环，进入下一次",
+        "跳出并终止整个循环",
+        "结束程序",
+        "跳过本次判断"
+      ],
+      "correct_answer": "B. 跳出并终止整个循环",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "单选题",
+      "title": "下列语句中不能作为 for a in ____: 序列的是（ ）",
+      "options": [
+        "range(0,10)",
+        "'hello'",
+        "(1,2,3)",
+        "整数100"
+      ],
+      "correct_answer": "D. 整数100",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "单选题",
+      "title": "分支结构中，条件表达式的结果通常是（ ）",
+      "options": [
+        "整数",
+        "布尔值",
+        "字符串",
+        "列表"
+      ],
+      "correct_answer": "B. 布尔值",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "单选题",
+      "title": "分片 s[start:end] 中，取出的元素（ ）",
+      "options": [
+        "包含end位置",
+        "不包含end位置",
+        "包含end后一位",
+        "从第end开始"
+      ],
+      "correct_answer": "B. 不包含end位置",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "单选题",
+      "title": "index() 方法在元素不存在时会（ ）",
+      "options": [
+        "返回-1",
+        "返回None",
+        "抛出异常",
+        "返回0"
+      ],
+      "correct_answer": "C. 抛出异常",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "单选题",
+      "title": "关于字符串方法（如 replace、strip），下列说法正确的是（ ）",
+      "options": [
+        "会修改原字符串",
+        "返回新字符串，原串不变",
+        "返回None",
+        "返回布尔值"
+      ],
+      "correct_answer": "B. 返回新字符串，原串不变",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "单选题",
+      "title": "'  hi  '.strip() 的结果是（ ）",
+      "options": [
+        "'  hi  '",
+        "'hi'",
+        "'  hi'",
+        "'hi  '"
+      ],
+      "correct_answer": "B. 'hi'",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "单选题",
+      "title": "要在列表末尾添加一个元素整体，应使用（ ）",
+      "options": [
+        "extend()",
+        "append()",
+        "insert()",
+        "+"
+      ],
+      "correct_answer": "B. append()",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "单选题",
+      "title": "列表 pop() 方法默认的删除位置是（ ）",
+      "options": [
+        "第一个",
+        "最后一个",
+        "随机",
+        "索引0"
+      ],
+      "correct_answer": "B. 最后一个",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "单选题",
+      "title": "关于字典的键，下列说法正确的是（ ）",
+      "options": [
+        "键可以是列表",
+        "键必须是不可变类型",
+        "键可以重复且都保留",
+        "键只能是字符串"
+      ],
+      "correct_answer": "B. 键必须是不可变类型",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "单选题",
+      "title": "字典中一次性加入另一个字典键值对的方法是（ ）",
+      "options": [
+        "update()",
+        "add()",
+        "append()",
+        "extend()"
+      ],
+      "correct_answer": "A. update()",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "单选题",
+      "title": "集合 set() 最主要的特点是（ ）",
+      "options": [
+        "有序且不重复",
+        "无序且元素不重复",
+        "有序且可重复",
+        "键值映射"
+      ],
+      "correct_answer": "B. 无序且元素不重复",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "单选题",
+      "title": "函数定义时即使没有参数，也（ ）",
+      "options": [
+        "可以省略圆括号",
+        "必须保留空圆括号",
+        "必须写None",
+        "必须写pass"
+      ],
+      "correct_answer": "B. 必须保留空圆括号",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "单选题",
+      "title": "关于参数传递，不可变类型作为形参时（ ）",
+      "options": [
+        "函数内修改会影响实参",
+        "函数内修改不影响实参",
+        "一定报错",
+        "自动变可变"
+      ],
+      "correct_answer": "B. 函数内修改不影响实参",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "单选题",
+      "title": "global 声明变量时（ ）",
+      "options": [
+        "必须同时赋值",
+        "不能同时赋值",
+        "必须写在函数末尾",
+        "可以写在任意位置"
+      ],
+      "correct_answer": "A. 必须同时赋值",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "单选题",
+      "title": "函数体内再定义一个函数，称为（ ）",
+      "options": [
+        "递归",
+        "嵌套定义",
+        "重载",
+        "覆盖"
+      ],
+      "correct_answer": "B. 嵌套定义",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "单选题",
+      "title": "导入模块全部内容的写法是（ ）",
+      "options": [
+        "import 模块名",
+        "from 模块名 import *",
+        "import *",
+        "from 模块名 import"
+      ],
+      "correct_answer": "B. from 模块名 import *",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "单选题",
+      "title": "包含多个模块、带 __init__.py 的目录是（ ）",
+      "options": [
+        "模块",
+        "包",
+        "类",
+        "函数"
+      ],
+      "correct_answer": "B. 包",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "单选题",
+      "title": "定义类使用的关键字是（ ）",
+      "options": [
+        "class",
+        "def",
+        "object",
+        "type"
+      ],
+      "correct_answer": "A. class",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "单选题",
+      "title": "文本文件可看作是由（ ）组成的序列",
+      "options": [
+        "字符",
+        "字节",
+        "二进制位",
+        "记录"
+      ],
+      "correct_answer": "A. 字符",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "单选题",
+      "title": "要读取二进制文件，打开模式应包含（ ）",
+      "options": [
+        "'t'",
+        "'b'",
+        "'r'",
+        "'w'"
+      ],
+      "correct_answer": "B. 'b'",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "单选题",
+      "title": "返回文件指针当前位置的方法是（ ）",
+      "options": [
+        "seek()",
+        "tell()",
+        "position()",
+        "loc()"
+      ],
+      "correct_answer": "B. tell()",
+      "full_score": 1
+    },
+    {
+      "sort": 36,
+      "type": "单选题",
+      "title": "os 模块中用于重命名文件的函数是（ ）",
+      "options": [
+        "remove()",
+        "rename()",
+        "mkdir()",
+        "listdir()"
+      ],
+      "correct_answer": "B. rename()",
+      "full_score": 1
+    },
+    {
+      "sort": 37,
+      "type": "单选题",
+      "title": "除数为0时抛出的异常是（ ）",
+      "options": [
+        "ValueError",
+        "ZeroDivisionError",
+        "TypeError",
+        "NameError"
+      ],
+      "correct_answer": "B. ZeroDivisionError",
+      "full_score": 1
+    },
+    {
+      "sort": 38,
+      "type": "单选题",
+      "title": "捕获异常使用的语句结构是（ ）",
+      "options": [
+        "if-else",
+        "try-except",
+        "for-else",
+        "while-else"
+      ],
+      "correct_answer": "B. try-except",
+      "full_score": 1
+    },
+    {
+      "sort": 39,
+      "type": "单选题",
+      "title": "Python中常用的基础绘图库是（ ）",
+      "options": [
+        "matplotlib",
+        "requests",
+        "jieba",
+        "os"
+      ],
+      "correct_answer": "A. matplotlib",
+      "full_score": 1
+    },
+    {
+      "sort": 40,
+      "type": "单选题",
+      "title": "数据可视化中，观察两个变量相关关系通常选用（ ）",
+      "options": [
+        "折线图",
+        "散点图",
+        "饼图",
+        "柱状图"
+      ],
+      "correct_answer": "B. 散点图",
+      "full_score": 1
+    },
+    {
+      "sort": 41,
+      "type": "多选题",
+      "title": "下列可作为Python注释的有（ ）",
+      "options": [
+        "# 单行注释",
+        "'''多行注释'''",
+        "\"\"\"多行注释\"\"\"",
+        "// 注释"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 42,
+      "type": "多选题",
+      "title": "下列转义字符与其含义对应正确的有（ ）",
+      "options": [
+        "\\n 换行",
+        "\\t 水平制表",
+        "\\b 退格",
+        "\\z 制表"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 43,
+      "type": "多选题",
+      "title": "关于逻辑运算，下列说法正确的有（ ）",
+      "options": [
+        "and 具有短路特性",
+        "or 具有短路特性",
+        "not 返回布尔值",
+        "and 一定返回布尔值"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 44,
+      "type": "多选题",
+      "title": "下列运算符中，返回值一定是布尔值的有（ ）",
+      "options": [
+        "==",
+        "!=",
+        "not",
+        "and"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 45,
+      "type": "多选题",
+      "title": "下列赋值方式合法的有（ ）",
+      "options": [
+        "a=b=c=1",
+        "a,b=1,2",
+        "a+=1",
+        "1=a"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 46,
+      "type": "多选题",
+      "title": "关于while循环，下列说法正确的有（ ）",
+      "options": [
+        "先判断后执行",
+        "初始条件为假则一次不执行",
+        "循环体应改变条件",
+        "至少执行一次"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 47,
+      "type": "多选题",
+      "title": "关于循环嵌套，下列说法正确的有（ ）",
+      "options": [
+        "while与for可互相嵌套",
+        "内循环须完整包含",
+        "不允许交叉",
+        "只能嵌套两层"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 48,
+      "type": "多选题",
+      "title": "下列属于序列类型的有（ ）",
+      "options": [
+        "字符串",
+        "列表",
+        "元组",
+        "字典"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 49,
+      "type": "多选题",
+      "title": "关于列表，下列说法正确的有（ ）",
+      "options": [
+        "元素类型可不同",
+        "长度可变",
+        "有序",
+        "元素不可修改"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 50,
+      "type": "多选题",
+      "title": "下列可创建字典的有（ ）",
+      "options": [
+        "{}",
+        "dict()",
+        "dict.fromkeys(seq)",
+        "{1:2}"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 51,
+      "type": "多选题",
+      "title": "关于集合，下列说法正确的有（ ）",
+      "options": [
+        "元素不重复",
+        "无序",
+        "空集合用set()",
+        "{}是空集合"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 52,
+      "type": "多选题",
+      "title": "关于函数，下列说法正确的有（ ）",
+      "options": [
+        "用def定义",
+        "调用时才执行",
+        "可提高代码复用",
+        "定义时必须带参数"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 53,
+      "type": "多选题",
+      "title": "关于可变参数，下列说法正确的有（ ）",
+      "options": [
+        "*args接收元组",
+        "**kwargs接收字典",
+        "*args可接收多个位置参数",
+        "**kwargs接收位置参数"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 54,
+      "type": "多选题",
+      "title": "关于lambda匿名函数，下列说法正确的有（ ）",
+      "options": [
+        "用lambda定义",
+        "通常返回一个表达式",
+        "可作sort的key",
+        "必须有函数名"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 55,
+      "type": "多选题",
+      "title": "面向对象的基本特征包括（ ）",
+      "options": [
+        "封装",
+        "继承",
+        "多态",
+        "过程"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 56,
+      "type": "多选题",
+      "title": "下列以二进制方式打开的模式有（ ）",
+      "options": [
+        "rb",
+        "wb",
+        "ab",
+        "rt"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 57,
+      "type": "多选题",
+      "title": "关于write()与writelines()，下列说法正确的有（ ）",
+      "options": [
+        "write写字符串",
+        "writelines写字符串序列",
+        "都不自动加换行",
+        "都会自动加换行"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 58,
+      "type": "多选题",
+      "title": "下列异常与其原因对应正确的有（ ）",
+      "options": [
+        "ZeroDivisionError 除数为0",
+        "NameError 未定义变量",
+        "KeyError 键不存在",
+        "IndexError 键不存在"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 59,
+      "type": "多选题",
+      "title": "自定义异常类通常需要（ ）",
+      "options": [
+        "继承Exception",
+        "可定义__init__",
+        "可定义__str__",
+        "必须继承int"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 60,
+      "type": "多选题",
+      "title": "配置中文显示时常涉及（ ）",
+      "options": [
+        "font.sans-serif设为中文字体",
+        "axes.unicode_minus=False",
+        "解决负号显示",
+        "必须安装matplotlib"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 61,
+      "type": "判断题",
+      "title": "Python中Tab和空格可以随意混用缩进。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 62,
+      "type": "判断题",
+      "title": "Python变量必须先声明类型才能使用。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 63,
+      "type": "判断题",
+      "title": "表达式 2**3**2 的结果是 64。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 64,
+      "type": "判断题",
+      "title": "id() 函数返回对象的内存地址。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 65,
+      "type": "判断题",
+      "title": "复数型数据的虚部用 j 表示。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 66,
+      "type": "判断题",
+      "title": "if-elif-else 中只允许有一个 else。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 67,
+      "type": "判断题",
+      "title": "range() 的 step 参数默认为 1。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 68,
+      "type": "判断题",
+      "title": "条件表达式的结果通常是布尔值。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 69,
+      "type": "判断题",
+      "title": "index() 找不到元素时返回 -1。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 70,
+      "type": "判断题",
+      "title": "isalnum() 判断字符串是否只含字母和数字。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 71,
+      "type": "判断题",
+      "title": "sorted() 会修改原列表。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 72,
+      "type": "判断题",
+      "title": "定义函数使用关键字 def。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 73,
+      "type": "判断题",
+      "title": "*args 接收多个位置参数并保存为元组。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 74,
+      "type": "判断题",
+      "title": "函数内可以再定义函数。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 75,
+      "type": "判断题",
+      "title": "定义类使用关键字 class。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 76,
+      "type": "判断题",
+      "title": "'a' 模式打开文件，指针位于文件末尾。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 77,
+      "type": "判断题",
+      "title": "读写文件时推荐使用 with 语句。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 78,
+      "type": "判断题",
+      "title": "try-except 用于捕获并处理异常。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 79,
+      "type": "判断题",
+      "title": "matplotlib 是Python常用的绘图库。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 80,
+      "type": "判断题",
+      "title": "观察时间变化趋势通常用折线图。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 81,
+      "type": "问答题",
+      "title": "说明 break 与 continue 的区别。",
+      "options": [],
+      "correct_answer": "break 跳出并终止整个循环；continue 只结束本次循环，接着进入下一次循环。",
+      "full_score": 0
+    },
+    {
+      "sort": 82,
+      "type": "问答题",
+      "title": "简述 with 语句读写文件的优点及基本格式。",
+      "options": [],
+      "correct_answer": "优点是离开代码块后自动关闭文件，不用手动 close()。基本格式：with open('文件名','r',encoding='utf-8') as f: 之后缩进写读写代码。",
+      "full_score": 0
+    },
+    {
+      "sort": 83,
+      "type": "填空题(客观)",
+      "title": "Python语句行尾使用续行符____表示下一行仍属当前语句。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "\\",
+      "full_score": 1
+    },
+    {
+      "sort": 84,
+      "type": "填空题(客观)",
+      "title": "Python的三种数字类型是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "整型、浮点型和复数",
+      "full_score": 1
+    },
+    {
+      "sort": 85,
+      "type": "填空题(客观)",
+      "title": "表达式 3 // 4 的结果是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 86,
+      "type": "填空题(客观)",
+      "title": "判断元素是否在序列中的成员运算符是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "in",
+      "full_score": 1
+    },
+    {
+      "sort": 87,
+      "type": "填空题(客观)",
+      "title": "赋值语句 a, b = 1, 2 执行后，b 的值是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "2",
+      "full_score": 1
+    },
+    {
+      "sort": 88,
+      "type": "填空题(客观)",
+      "title": "while 循环若条件初始就不满足，循环体执行____次。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 89,
+      "type": "填空题(客观)",
+      "title": "结束本次循环、进入下一次循环使用____语句。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "continue",
+      "full_score": 1
+    },
+    {
+      "sort": 90,
+      "type": "填空题(客观)",
+      "title": "分支语句可分为简单____、if-else、if-elif-else和嵌套if语句。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "if",
+      "full_score": 1
+    },
+    {
+      "sort": 91,
+      "type": "填空题(客观)",
+      "title": "要将字符串 s 反转，可写分片表达式____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "s[::-1]",
+      "full_score": 1
+    },
+    {
+      "sort": 92,
+      "type": "填空题(客观)",
+      "title": "'-'.join('abc') 的结果是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "a-b-c",
+      "full_score": 1
+    },
+    {
+      "sort": 93,
+      "type": "填空题(客观)",
+      "title": "对列表原地升序排序的方法是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "sort()",
+      "full_score": 1
+    },
+    {
+      "sort": 94,
+      "type": "填空题(客观)",
+      "title": "集合运算中，符号&表示____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "交集",
+      "full_score": 1
+    },
+    {
+      "sort": 95,
+      "type": "填空题(客观)",
+      "title": "接收任意多个位置参数用____（如 *args）。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "*",
+      "full_score": 1
+    },
+    {
+      "sort": 96,
+      "type": "填空题(客观)",
+      "title": "import math 后，调用平方根函数应写____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "math.sqrt()",
+      "full_score": 1
+    },
+    {
+      "sort": 97,
+      "type": "填空题(客观)",
+      "title": "按参数名传值的参数称为____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "关键字参数",
+      "full_score": 1
+    },
+    {
+      "sort": 98,
+      "type": "填空题(客观)",
+      "title": "以只写方式打开文件（会覆盖原内容）的模式字符是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "w",
+      "full_score": 1
+    },
+    {
+      "sort": 99,
+      "type": "填空题(客观)",
+      "title": "返回文件指针当前位置的方法是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "tell()",
+      "full_score": 1
+    },
+    {
+      "sort": 100,
+      "type": "填空题(客观)",
+      "title": "访问未定义变量时抛出____异常。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "NameError",
+      "full_score": 1
+    },
+    {
+      "sort": 101,
+      "type": "填空题(客观)",
+      "title": "表达式为假时触发 AssertionError 的语句是____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "assert",
+      "full_score": 1
+    },
+    {
+      "sort": 102,
+      "type": "填空题(客观)",
+      "title": "展示各部分占比、类别较少时通常选用____。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "饼图",
+      "full_score": 1
+    },
+    {
+      "sort": 103,
+      "type": "问答题",
+      "title": "综合题四　文件与异常（覆盖项目七、八）\n（1）阅读以下程序，回答问题：\ntry:\n    with open('data.txt', 'r', encoding='utf-8') as f:\n        content = f.read()\nexcept FileNotFoundError:\n    print('文件不存在')\nelse:\n    print(content)\n(1) 若 data.txt 不存在，程序会输出（   ）\nA. 文件内容\nB. 文件不存在\nC. 报错终止\nD. 什么也不输出\n(2) with 语句的作用是离开代码块时自动____文件。\n(3) 以 'r' 模式打开文件时，下列说法错误的是（   ）\nA. 文件须已存在\nB. 指针在文件开头\nC. 只读不能写\nD. 会自动创建不存在的文件\n（2）补全代码，把字符串写入文件（每行一条，需手动加换行符）：\nlines = ['a', 'b', 'c']\nwith open('out.txt', 'w', encoding='utf-8') as f:\n    for line in lines:\n        f.write(____)\n（3）下列异常处理代码有一处错误，请指出并改正：\ntry:\n    x = 1 / 0\nexcept:\n    print('出错了')\nelif:\n    print('结束')\n（4）编写程序：输入两个整数并做除法，用 try-except 捕获除数为0（ZeroDivisionError）和输入非整数（ValueError）的情况，给出友好提示。",
+      "options": [],
+      "correct_answer": "【1】B（文件不存在）\n\n【2】关闭\n\n【3】D（会自动创建不存在的文件）\n\n【4】line + '\\n'\n\n【5】错误是 try-except 结构中没有 elif。改正：把 elif: 改成 else:。\n\n【6】try:\n    a = int(input())\n    b = int(input())\n    print(a / b)\nexcept ZeroDivisionError:\n    print('除数不能为0')\nexcept ValueError:\n    print('请输入整数')",
+      "full_score": 0
+    }
+  ],
+  "meta": {
+    "exam_variant": "D"
+  }
+}

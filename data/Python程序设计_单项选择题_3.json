@@ -1,0 +1,657 @@
+{
+  "title": "单项选择题（三）",
+  "exported_at": "20261216",
+  "category": "python",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "单选题",
+      "title": "'abc123'.isalnum() 的结果是（ ）",
+      "options": [
+        "True",
+        "False",
+        "报错",
+        "None"
+      ],
+      "correct_answer": "A. True",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "单选题",
+      "title": "关于列表，下列说法错误的是（ ）",
+      "options": [
+        "列表元素类型可以不同",
+        "列表长度可变",
+        "列表是有序的",
+        "列表元素不能修改"
+      ],
+      "correct_answer": "D. 列表元素不能修改",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "单选题",
+      "title": "执行 x=[1,2]; b=x; b.append(3) 后，x 的值是（ ）",
+      "options": [
+        "[1,2]",
+        "[1,2,3]",
+        "[3]",
+        "报错"
+      ],
+      "correct_answer": "B. [1,2,3]",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "单选题",
+      "title": "要在列表末尾添加一个元素整体，应使用（ ）",
+      "options": [
+        "extend()",
+        "append()",
+        "insert()",
+        "+"
+      ],
+      "correct_answer": "B. append()",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "单选题",
+      "title": "要在列表末尾追加序列中的多个元素，应使用（ ）",
+      "options": [
+        "append()",
+        "extend()",
+        "insert()",
+        "clear()"
+      ],
+      "correct_answer": "B. extend()",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "单选题",
+      "title": "x=[1,2]; x.append([3,4]) 后 x 是（ ）",
+      "options": [
+        "[1,2,3,4]",
+        "[1,2,[3,4]]",
+        "报错",
+        "[3,4]"
+      ],
+      "correct_answer": "B. [1,2,[3,4]]",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "单选题",
+      "title": "x=[1,2]; x.extend([3,4]) 后 x 是（ ）",
+      "options": [
+        "[1,2,3,4]",
+        "[1,2,[3,4]]",
+        "报错",
+        "[1,2]"
+      ],
+      "correct_answer": "A. [1,2,3,4]",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "单选题",
+      "title": "在列表指定索引位置插入元素的方法（ ）",
+      "options": [
+        "append()",
+        "insert()",
+        "extend()",
+        "pop()"
+      ],
+      "correct_answer": "B. insert()",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "单选题",
+      "title": "列表 pop() 方法默认的删除位置是（ ）",
+      "options": [
+        "第一个",
+        "最后一个",
+        "随机",
+        "索引0"
+      ],
+      "correct_answer": "B. 最后一个",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "单选题",
+      "title": "列表 remove(x) 方法的作用是（ ）",
+      "options": [
+        "按下标删除",
+        "删除第一个匹配的x",
+        "删除所有x",
+        "清空列表"
+      ],
+      "correct_answer": "B. 删除第一个匹配的x",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "单选题",
+      "title": "关于 list.sort() 与 sorted()，正确的是（ ）",
+      "options": [
+        "都修改原列表",
+        "sort原地排序，sorted返回新列表",
+        "sorted原地排序",
+        "都不排序"
+      ],
+      "correct_answer": "B. sort原地排序，sorted返回新列表",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "单选题",
+      "title": "执行 x=[3,1,2]; x.sort() 后 x 是（ ）",
+      "options": [
+        "[3,1,2]",
+        "[1,2,3]",
+        "[3,2,1]",
+        "报错"
+      ],
+      "correct_answer": "B. [1,2,3]",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "单选题",
+      "title": "执行 x=[3,1,2]; y=sorted(x) 后（ ）",
+      "options": [
+        "x变为[1,2,3]",
+        "y为[1,2,3]且x不变",
+        "y为None",
+        "报错"
+      ],
+      "correct_answer": "B. y为[1,2,3]且x不变",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "单选题",
+      "title": "关于字典的键，下列说法正确的是（ ）",
+      "options": [
+        "键可以是列表",
+        "键必须是不可变类型",
+        "键可以重复且都保留",
+        "键只能是字符串"
+      ],
+      "correct_answer": "B. 键必须是不可变类型",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "单选题",
+      "title": "下列不能作为字典键的是（ ）",
+      "options": [
+        "整数",
+        "字符串",
+        "元组",
+        "列表"
+      ],
+      "correct_answer": "D. 列表",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "单选题",
+      "title": "创建空集合的正确写法是（ ）",
+      "options": [
+        "s = {}",
+        "s = set()",
+        "s = []",
+        "s = ()"
+      ],
+      "correct_answer": "B. s = set()",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "单选题",
+      "title": "字典中取值时，键不存在会抛异常的是（ ）",
+      "options": [
+        "get()",
+        "dict[key]",
+        "values()",
+        "items()"
+      ],
+      "correct_answer": "B. dict[key]",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "单选题",
+      "title": "字典 get('k', 0) 在键不存在时返回（ ）",
+      "options": [
+        "None",
+        "0",
+        "报错",
+        "空字符串"
+      ],
+      "correct_answer": "B. 0",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "单选题",
+      "title": "字典中一次性加入另一个字典键值对的方法是（ ）",
+      "options": [
+        "update()",
+        "add()",
+        "append()",
+        "extend()"
+      ],
+      "correct_answer": "A. update()",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "单选题",
+      "title": "返回字典所有键值对视图的方法是（ ）",
+      "options": [
+        "keys()",
+        "values()",
+        "items()",
+        "get()"
+      ],
+      "correct_answer": "C. items()",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "单选题",
+      "title": "关于字典复制， shallow copy 使用（ ）",
+      "options": [
+        "=",
+        "copy()",
+        "deepcopy()",
+        "list()"
+      ],
+      "correct_answer": "B. copy()",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "单选题",
+      "title": "元组是（ ）",
+      "options": [
+        "可变序列",
+        "不可变序列",
+        "无序集合",
+        "映射类型"
+      ],
+      "correct_answer": "B. 不可变序列",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "单选题",
+      "title": "单元素元组 (1) 与 (1,) 中，真正的元组是（ ）",
+      "options": [
+        "(1)",
+        "(1,)",
+        "两者都是",
+        "两者都不是"
+      ],
+      "correct_answer": "B. (1,)",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "单选题",
+      "title": "集合 set() 最主要的特点是（ ）",
+      "options": [
+        "有序且不重复",
+        "无序且元素不重复",
+        "有序且可重复",
+        "键值映射"
+      ],
+      "correct_answer": "B. 无序且元素不重复",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "单选题",
+      "title": "集合运算中，求交集使用的运算符是（ ）",
+      "options": [
+        "|",
+        "&",
+        "-",
+        "^"
+      ],
+      "correct_answer": "B. &",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "单选题",
+      "title": "集合的 discard(x) 与 remove(x) 的区别是（ ）",
+      "options": [
+        "无区别",
+        "discard 元素不存在不报错，remove 报错",
+        "remove不报错",
+        "discard返回元素"
+      ],
+      "correct_answer": "B. discard 元素不存在不报错，remove 报错",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "单选题",
+      "title": "执行 x = {i for i in 'abcdedcba'}; len(x) 的结果是（ ）",
+      "options": [
+        "9",
+        "5",
+        "4",
+        "0"
+      ],
+      "correct_answer": "B. 5",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "单选题",
+      "title": "定义函数使用的关键字是（ ）",
+      "options": [
+        "function",
+        "def",
+        "func",
+        "define"
+      ],
+      "correct_answer": "B. def",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "单选题",
+      "title": "函数定义时即使没有参数，也（ ）",
+      "options": [
+        "可以省略圆括号",
+        "必须保留空圆括号",
+        "必须写None",
+        "必须写pass"
+      ],
+      "correct_answer": "B. 必须保留空圆括号",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "单选题",
+      "title": "函数只有在（ ）时才执行",
+      "options": [
+        "定义",
+        "被调用",
+        "保存文件",
+        "导入模块"
+      ],
+      "correct_answer": "B. 被调用",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "单选题",
+      "title": "函数没有 return 语句时，默认返回（ ）",
+      "options": [
+        "0",
+        "None",
+        "False",
+        "空字符串"
+      ],
+      "correct_answer": "B. None",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "单选题",
+      "title": "函数 return 多个值时，实际保存形式是（ ）",
+      "options": [
+        "列表",
+        "元组",
+        "字典",
+        "集合"
+      ],
+      "correct_answer": "B. 元组",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "单选题",
+      "title": "定义时括号内的参数称为（ ）",
+      "options": [
+        "实参",
+        "形参",
+        "变量",
+        "常量"
+      ],
+      "correct_answer": "B. 形参",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "单选题",
+      "title": "关于参数传递，不可变类型作为形参时（ ）",
+      "options": [
+        "函数内修改会影响实参",
+        "函数内修改不影响实参",
+        "一定报错",
+        "自动变可变"
+      ],
+      "correct_answer": "B. 函数内修改不影响实参",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "单选题",
+      "title": "关于默认参数，下列说法正确的是（ ）",
+      "options": [
+        "可放在任意位置",
+        "必须位于形参列表最右端",
+        "不能有多个",
+        "定义时必须传值"
+      ],
+      "correct_answer": "B. 必须位于形参列表最右端",
+      "full_score": 1
+    },
+    {
+      "sort": 36,
+      "type": "单选题",
+      "title": "接收任意多个位置参数，形参前应加（ ）",
+      "options": [
+        "*",
+        "**",
+        "&",
+        "@"
+      ],
+      "correct_answer": "B. **",
+      "full_score": 1
+    },
+    {
+      "sort": 37,
+      "type": "单选题",
+      "title": "接收任意多个关键字参数，形参前应加（ ）",
+      "options": [
+        "*",
+        "**",
+        "&",
+        "@"
+      ],
+      "correct_answer": "A. *",
+      "full_score": 1
+    },
+    {
+      "sort": 38,
+      "type": "单选题",
+      "title": "在函数内修改全局变量，需要使用关键字（ ）",
+      "options": [
+        "global",
+        "nonlocal",
+        "static",
+        "extern"
+      ],
+      "correct_answer": "B. nonlocal",
+      "full_score": 1
+    },
+    {
+      "sort": 39,
+      "type": "单选题",
+      "title": "global 声明变量时（ ）",
+      "options": [
+        "必须同时赋值",
+        "不能同时赋值",
+        "必须写在函数末尾",
+        "可以写在任意位置"
+      ],
+      "correct_answer": "A. 必须同时赋值",
+      "full_score": 1
+    },
+    {
+      "sort": 40,
+      "type": "单选题",
+      "title": "在嵌套函数中修改外层非全局变量，使用（ ）",
+      "options": [
+        "global",
+        "nonlocal",
+        "static",
+        "return"
+      ],
+      "correct_answer": "B. nonlocal",
+      "full_score": 1
+    },
+    {
+      "sort": 41,
+      "type": "单选题",
+      "title": "函数内定义的变量默认是（ ）",
+      "options": [
+        "全局变量",
+        "局部变量",
+        "静态变量",
+        "常量"
+      ],
+      "correct_answer": "B. 局部变量",
+      "full_score": 1
+    },
+    {
+      "sort": 42,
+      "type": "单选题",
+      "title": "定义匿名函数的关键字是（ ）",
+      "options": [
+        "def",
+        "lambda",
+        "func",
+        "anon"
+      ],
+      "correct_answer": "B. lambda",
+      "full_score": 1
+    },
+    {
+      "sort": 43,
+      "type": "单选题",
+      "title": "匿名函数 lambda x: x*2 调用时传入3，结果是（ ）",
+      "options": [
+        "3",
+        "6",
+        "x*2",
+        "报错"
+      ],
+      "correct_answer": "B. 6",
+      "full_score": 1
+    },
+    {
+      "sort": 44,
+      "type": "单选题",
+      "title": "函数体内再定义一个函数，称为（ ）",
+      "options": [
+        "递归",
+        "嵌套定义",
+        "重载",
+        "覆盖"
+      ],
+      "correct_answer": "B. 嵌套定义",
+      "full_score": 1
+    },
+    {
+      "sort": 45,
+      "type": "单选题",
+      "title": "函数直接或间接调用自身称为（ ）",
+      "options": [
+        "嵌套",
+        "递归",
+        "迭代",
+        "回调"
+      ],
+      "correct_answer": "B. 递归",
+      "full_score": 1
+    },
+    {
+      "sort": 46,
+      "type": "单选题",
+      "title": "关于递归，下列说法正确的是（ ）",
+      "options": [
+        "不需要终止条件",
+        "必须有终止条件否则无限递归",
+        "只能调用一次",
+        "不能有参数"
+      ],
+      "correct_answer": "B. 必须有终止条件否则无限递归",
+      "full_score": 1
+    },
+    {
+      "sort": 47,
+      "type": "单选题",
+      "title": "import 模块后，调用模块中函数的方式是（ ）",
+      "options": [
+        "直接写函数名",
+        "模块名.函数名",
+        "函数名.模块名",
+        "用$符号"
+      ],
+      "correct_answer": "B. 模块名.函数名",
+      "full_score": 1
+    },
+    {
+      "sort": 48,
+      "type": "单选题",
+      "title": "from math import sqrt 后，调用平方根函数的方式是（ ）",
+      "options": [
+        "math.sqrt(4)",
+        "sqrt(4)",
+        "import.sqrt(4)",
+        "from.sqrt(4)"
+      ],
+      "correct_answer": "B. sqrt(4)",
+      "full_score": 1
+    },
+    {
+      "sort": 49,
+      "type": "单选题",
+      "title": "导入模块全部内容的写法是（ ）",
+      "options": [
+        "import 模块名",
+        "from 模块名 import *",
+        "import *",
+        "from 模块名 import"
+      ],
+      "correct_answer": "B. from 模块名 import *",
+      "full_score": 1
+    },
+    {
+      "sort": 50,
+      "type": "单选题",
+      "title": "当模块被直接运行时，__name__ 的值是（ ）",
+      "options": [
+        "'__main__'",
+        "模块文件名",
+        "'main'",
+        "None"
+      ],
+      "correct_answer": "A. '__main__'",
+      "full_score": 1
+    }
+  ]
+}

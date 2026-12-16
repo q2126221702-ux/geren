@@ -136,12 +136,32 @@
   function fillInputPlaceholder(q) {
     if (q.fill_hint) return q.fill_hint;
     if (q.memory?.fill_hint) return q.memory.fill_hint;
+    if (isMultiBlankFillQuestion(q)) return '每空填一个答案，简称即可';
     if (q.memory?.pattern === 'phrase_cloze') return '只填空格处缺失的英文（一个词）';
     const lang = q.memory?.lang;
     if (lang === 'pos') return '填中文词性，如：名词、动词、形容词（也可填 n. / v. / adj.）';
     if (lang === 'en') return '填英文单词，小写即可；短语按原样填写';
     if (lang === 'zh') return '填中文释义，关键词即可';
     return '请输入答案';
+  }
+
+  function updateResultDisplay(resultSnapshot) {
+    if (!resultSnapshot) return;
+    $('result-score').textContent = resultSnapshot.score;
+    $('result-total').textContent = resultSnapshot.total;
+    if (resultSnapshot.rateText) {
+      $('result-rate').textContent = resultSnapshot.rateText;
+    }
+    const badge = $('result-rate-badge');
+    if (badge) {
+      const rate = Number(resultSnapshot.rate) || 0;
+      badge.textContent = `${rate}%`;
+      badge.className = 'result-rate-ring';
+      if (rate >= 90) badge.classList.add('rate-excellent');
+      else if (rate >= 70) badge.classList.add('rate-good');
+      else if (rate >= 60) badge.classList.add('rate-fair');
+      else badge.classList.add('rate-low');
+    }
   }
 
   function formatAiScoreBadge(idx) {
@@ -571,6 +591,7 @@
     renderAnswerCard();
     updateProgress();
     if (isMobileQuiz()) scrollToQuestionArea();
+    scheduleSaveContinue();
   }
 
   function resetReviewUI() {
@@ -723,6 +744,147 @@
     return q.type.includes('填空');
   }
 
+  const FILL_BLANK_SEP = '\u001e';
+
+  function getFillBlankCount(title) {
+    const matches = String(title || '').match(/_{2,}/g);
+    return matches ? matches.length : 0;
+  }
+
+  function isMultiBlankFillQuestion(q) {
+    return isFillQuestion(q) && getFillBlankCount(q.title) >= 2 && !isPhraseClozeQuestion(q) && !q.memory;
+  }
+
+  function parseMultiBlankStored(val, count) {
+    const raw = String(val || '');
+    let parts = raw.includes(FILL_BLANK_SEP)
+      ? raw.split(FILL_BLANK_SEP)
+      : raw.split(/[；;]/);
+    parts = parts.map((p) => String(p || '').trim());
+    while (parts.length < count) parts.push('');
+    return parts.slice(0, count);
+  }
+
+  function serializeMultiBlankParts(parts) {
+    return parts.map((p) => String(p || '').trim()).join(FILL_BLANK_SEP);
+  }
+
+  function matchFillPart(expected, user) {
+    if (!expected || !user) return false;
+    if (user === expected) return true;
+    if (user.includes(expected)) return true;
+    if (expected.startsWith(user) && user.length >= 2) return true;
+    return expected.includes(user) && user.length >= 2;
+  }
+
+  function collectFillExpectedParts(q) {
+    const ca = String(q.correct_answer || '');
+    if (q.memory?.lang === 'en') {
+      const normalizeEn = (s) =>
+        String(s || '')
+          .trim()
+          .toLowerCase()
+          .replace(/\s+/g, ' ')
+          .replace(/\.{3,}/g, '...');
+      return ca.split(/[；;]/).map(normalizeEn).filter(Boolean);
+    }
+    return ca
+      .split(/[；;]/)
+      .map((p) => simplifyAnswer(p))
+      .filter(Boolean);
+  }
+
+  function parseFillUserParts(q, userAnswer) {
+    const blankCount = getFillBlankCount(q.title);
+    const raw = String(userAnswer || '');
+    if (blankCount > 1 && raw.includes(FILL_BLANK_SEP)) {
+      return parseMultiBlankStored(raw, blankCount).map((p) => simplifyAnswer(p));
+    }
+    if (blankCount > 1 && /[；;]/.test(raw)) {
+      return raw
+        .split(/[；;]/)
+        .map((p) => simplifyAnswer(p))
+        .filter(Boolean);
+    }
+    const single = simplifyAnswer(raw);
+    return single ? [single] : [];
+  }
+
+  function gradeFillQuestion(q, userAnswer) {
+    const maxScore = Number(q.full_score) || 1;
+    const userNorm = normalizeText(userAnswer);
+    if (!userNorm) {
+      return { correct: false, partial: false, score: 0, maxScore };
+    }
+
+    const lang = q.memory?.lang;
+    if (lang === 'en') {
+      const normalizeEn = (s) =>
+        String(s || '')
+          .trim()
+          .toLowerCase()
+          .replace(/\s+/g, ' ')
+          .replace(/\.{3,}/g, '...');
+      const user = normalizeEn(userAnswer);
+      const answers = String(q.correct_answer)
+        .split(/[；;]/)
+        .map(normalizeEn)
+        .filter(Boolean);
+      const ok = answers.some((a) => user === a);
+      return { correct: ok, partial: false, score: ok ? maxScore : 0, maxScore };
+    }
+
+    if (lang === 'pos') {
+      const ok = matchPosAnswer(userAnswer, q.correct_answer);
+      return { correct: ok, partial: false, score: ok ? maxScore : 0, maxScore };
+    }
+
+    const blankCount = getFillBlankCount(q.title);
+    const expectedParts = collectFillExpectedParts(q);
+    if (blankCount > 1 && expectedParts.length > 1) {
+      const userParts = parseFillUserParts(q, userAnswer);
+      let matched = 0;
+      for (let i = 0; i < expectedParts.length; i++) {
+        if (matchFillPart(expectedParts[i], userParts[i] || '')) matched += 1;
+      }
+      const total = expectedParts.length;
+      if (matched === 0) return { correct: false, partial: false, score: 0, maxScore };
+      if (matched === total) return { correct: true, partial: false, score: maxScore, maxScore };
+      const raw = (maxScore * matched) / total;
+      const score = Number.isInteger(raw) ? raw : Math.round(raw * 10) / 10;
+      return { correct: false, partial: true, score, maxScore };
+    }
+
+    const ok = matchZhFillAnswer(q, userAnswer);
+    return { correct: ok, partial: false, score: ok ? maxScore : 0, maxScore };
+  }
+
+  function renderMultiBlankFillBody(q, idx, val, disabled) {
+    const count = getFillBlankCount(q.title);
+    const parts = parseMultiBlankStored(val, count);
+    let blankIdx = 0;
+    const titleHtml = escapeHtml(decodeHtml(q.title)).replace(/_{2,}/g, () => {
+      const i = blankIdx;
+      const v = parts[i] || '';
+      blankIdx += 1;
+      return `<input type="text" class="fill-inline-input" data-blank="${i}" value="${escapeAttr(v)}" placeholder="空${i + 1}" ${disabled} />`;
+    });
+    return `<p class="text-lg font-medium mb-4 leading-relaxed fill-multi-blank">${titleHtml}</p>`;
+  }
+
+  function bindMultiBlankFillInputs(container, idx, count) {
+    const inputs = container.querySelectorAll('.fill-inline-input');
+    inputs.forEach((input) => {
+      input.addEventListener('input', () => {
+        const parts = Array.from(inputs).map((el) => el.value);
+        state.answers[idx] = serializeMultiBlankParts(parts);
+        renderAnswerCard();
+        updateProgress();
+        scheduleSaveContinue();
+      });
+    });
+  }
+
   function isEssayQuestion(q) {
     return q.type === '问答题';
   }
@@ -732,10 +894,17 @@
   }
 
   function isAnswered(index) {
+    const q = state.quiz?.questions[index];
     const val = state.answers[index];
     if (val === undefined || val === null) return false;
     if (Array.isArray(val)) return val.length > 0;
-    return String(val).trim() !== '';
+    const s = String(val).trim();
+    if (!s) return false;
+    if (q && isMultiBlankFillQuestion(q)) {
+      const parts = parseMultiBlankStored(s, getFillBlankCount(q.title));
+      return parts.every((p) => String(p).trim() !== '');
+    }
+    return true;
   }
 
   function letterToIndex(letter) {
@@ -846,35 +1015,7 @@
     }
 
     if (isFillQuestion(q)) {
-      const userNorm = normalizeText(userAnswer);
-      if (!userNorm) {
-        return { correct: false, score: 0, maxScore };
-      }
-
-      const lang = q.memory?.lang;
-      if (lang === 'en') {
-        const normalizeEn = (s) =>
-          String(s || '')
-            .trim()
-            .toLowerCase()
-            .replace(/\s+/g, ' ')
-            .replace(/\.{3,}/g, '...');
-        const user = normalizeEn(userAnswer);
-        const answers = String(q.correct_answer)
-          .split(/[；;]/)
-          .map(normalizeEn)
-          .filter(Boolean);
-        const ok = answers.some((a) => user === a);
-        return { correct: ok, score: ok ? maxScore : 0, maxScore };
-      }
-
-      if (lang === 'pos') {
-        const ok = matchPosAnswer(userAnswer, q.correct_answer);
-        return { correct: ok, score: ok ? maxScore : 0, maxScore };
-      }
-
-      const ok = matchZhFillAnswer(q, userAnswer);
-      return { correct: ok, score: ok ? maxScore : 0, maxScore };
+      return gradeFillQuestion(q, userAnswer);
     }
 
     return { correct: false, score: 0, maxScore };
@@ -998,6 +1139,7 @@
     fc.index = Math.max(0, Math.min(total - 1, fc.index + delta));
     fc.flipped = false;
     renderFlashcardFaces();
+    scheduleSaveContinue();
   }
 
   function markFlashcardKnown(known) {
@@ -1018,13 +1160,15 @@
       fc.flipped = false;
       renderFlashcardFaces();
     }
+    scheduleSaveContinue();
   }
 
-  function startFlashcard(file, preloaded) {
+  function startFlashcard(file, preloaded, entry) {
     const load = preloaded ? Promise.resolve(preloaded) : loadQuiz(file).then(() => state.quiz);
     load
       .then((deck) => {
         if (!isFlashcardDeck(deck)) throw new Error('不是单词速记卡组');
+        state.currentManifestEntry = entry || manifestEntryByIdFromFile(file);
         state.flashcard.deck = deck;
         state.flashcard.shuffle = false;
         state.flashcard.queue = [];
@@ -1032,12 +1176,16 @@
         resetFlashcardOrder();
         showPage('flashcard');
         renderFlashcardFaces();
+        scheduleSaveContinue();
       })
       .catch((err) => alert(err.message));
   }
 
   function bindFlashcardEvents() {
-    $('btn-flashcard-back')?.addEventListener('click', () => showPage('home'));
+    $('btn-flashcard-back')?.addEventListener('click', () => {
+      saveContinueFromActiveSession();
+      showPage('home');
+    });
     $('btn-fc-flip')?.addEventListener('click', flipFlashcard);
     $('btn-fc-prev')?.addEventListener('click', () => moveFlashcard(-1));
     $('btn-fc-next')?.addEventListener('click', () => moveFlashcard(1));
@@ -1049,6 +1197,7 @@
       state.flashcard.shuffle = e.target.checked;
       resetFlashcardOrder();
       renderFlashcardFaces();
+      scheduleSaveContinue();
     });
 
     if (!window.__flashcardKeyBound) {
@@ -1143,8 +1292,8 @@
 
     const container = $('exam-pick-buttons');
     const randomBtnClass = allDrawn
-      ? 'exam-pick-btn col-span-2 w-full text-left rounded-lg shadow-sm border-2 border-amber-500 bg-gradient-to-r from-amber-100 to-amber-50 px-5 py-4 hover:border-amber-600 hover:shadow transition ring-2 ring-amber-300/60'
-      : 'exam-pick-btn col-span-2 w-full text-left rounded-lg shadow-sm border-2 border-amber-300 bg-gradient-to-r from-amber-50 to-white px-5 py-4 hover:border-amber-400 hover:shadow transition';
+      ? 'exam-pick-btn quiz-card is-exam col-span-2 w-full text-left px-4 py-3.5 ring-2 ring-amber-300/60'
+      : 'exam-pick-btn quiz-card is-exam col-span-2 w-full text-left px-4 py-3.5';
     let html = `
       <button
         type="button"
@@ -1167,7 +1316,7 @@
         <button
           type="button"
           data-file="${escapeAttr(file)}"
-          class="exam-pick-btn w-full text-left rounded-lg shadow-sm border px-5 py-4 hover:shadow transition ${wasRandom ? 'border-emerald-300 bg-emerald-50/40 hover:border-emerald-400' : 'border-gray-200 bg-white hover:border-primary'}"
+          class="exam-pick-btn quiz-card w-full text-left px-4 py-3.5 ${wasRandom ? 'is-done' : ''}"
         >
           <div class="flex items-center justify-between gap-3">
             <span class="font-medium text-gray-800">试卷 ${escapeHtml(variant)}</span>
@@ -1193,6 +1342,7 @@
   }
 
   function returnFromQuizPage() {
+    saveContinueFromActiveSession();
     const entry = state.currentManifestEntry;
     if (entry?.kind === 'exam_pack') {
       showExamPicker(entry);
@@ -1204,7 +1354,7 @@
   function quizTitleWithVariant(baseTitle, file) {
     const variant = state.quiz?.meta?.exam_variant;
     if (variant) return `${baseTitle} · 试卷${variant}`;
-    const m = String(file || '').match(/_([A-E])\.json$/i);
+    const m = String(file || '').match(/_([A-Z])\.json$/i);
     return m ? `${baseTitle} · 试卷${m[1].toUpperCase()}` : baseTitle;
   }
 
@@ -1213,18 +1363,328 @@
     new Set(['profinet', 'opc', 'modbus', 'serial', 'comprehensive', 'exam100']);
 
   function getQuizCategory(entry) {
-    if (window.QuizMeta) return QuizMeta.getQuizCategory(entry.id);
-    return INDUSTRIAL_QUIZ_IDS.has(entry.id) ? 'industrial' : 'english';
+    if (window.QuizMeta) return QuizMeta.getQuizCategory(entry);
+    return INDUSTRIAL_QUIZ_IDS.has(entry?.id) ? 'industrial' : 'english';
+  }
+
+  /** 当前 manifest 实际用到的分类（含 name/hint/accent，见 quiz-meta.js） */
+  function homeCategories() {
+    if (window.QuizMeta) return QuizMeta.getCategories(state.manifest);
+    return [
+      { id: 'industrial', name: '工业以太网', hint: '', badge: '工业', accent: 'blue' },
+      { id: 'english', name: '英语', hint: '', badge: '英语', accent: 'violet' },
+    ];
+  }
+
+  function categoryMetaOf(categoryId) {
+    const cats = homeCategories();
+    return cats.find((c) => c.id === categoryId) || cats[0];
+  }
+
+  const CATEGORY_BADGE_CLS = {
+    blue: 'bg-blue-100 text-blue-700',
+    violet: 'bg-violet-100 text-violet-700',
+    emerald: 'bg-emerald-100 text-emerald-700',
+    amber: 'bg-amber-100 text-amber-800',
+    rose: 'bg-rose-100 text-rose-700',
+    sky: 'bg-sky-100 text-sky-700',
+    teal: 'bg-teal-100 text-teal-700',
+    slate: 'bg-slate-100 text-slate-700',
+  };
+
+  function renderHomeSubtitle() {
+    const el = $('home-subtitle');
+    if (!el) return;
+    const cats = homeCategories();
+    const names = cats.map((c) => c.name).join(' · ');
+    el.textContent = cats.length > 1 ? `${names} 共 ${cats.length} 类题库` : names;
+  }
+
+  function renderCategoryTabs() {
+    const wrap = $('home-category-tabs');
+    if (!wrap) return;
+    const cats = homeCategories();
+    wrap.innerHTML = cats
+      .map(
+        (c) => `
+        <button type="button" data-home-category="${escapeAttr(c.id)}" data-accent="${escapeAttr(c.accent || 'blue')}"
+          class="home-category-tab${c.id === state.homeCategory ? ' active' : ''}">
+          <p class="text-base font-semibold text-gray-800">${escapeHtml(c.name)}</p>
+          <p class="text-xs text-gray-500 mt-1">${escapeHtml(c.hint || '')}</p>
+        </button>`
+      )
+      .join('');
+    wrap.querySelectorAll('[data-home-category]').forEach((btn) => {
+      btn.addEventListener('click', () => setHomeCategory(btn.dataset.homeCategory));
+    });
   }
 
   function setHomeCategory(category) {
-    if (category !== 'industrial' && category !== 'english') return;
+    if (!homeCategories().some((c) => c.id === category)) return;
     state.homeCategory = category;
     localStorage.setItem('quiz-home-category', category);
-    document.querySelectorAll('[data-home-category]').forEach((btn) => {
-      btn.classList.toggle('active', btn.dataset.homeCategory === category);
-    });
+    renderCategoryTabs();
     renderQuizList();
+  }
+
+  const HOME_PROGRESS_KEY = 'quiz-home-progress-v1';
+  let continueSaveTimer = null;
+
+  function loadHomeProgress() {
+    try {
+      const raw = localStorage.getItem(HOME_PROGRESS_KEY);
+      if (!raw) return { version: 1, continue: null, lastScores: {} };
+      const data = JSON.parse(raw);
+      return {
+        version: 1,
+        continue: data.continue || null,
+        lastScores: data.lastScores || {},
+      };
+    } catch {
+      return { version: 1, continue: null, lastScores: {} };
+    }
+  }
+
+  function writeHomeProgress(data) {
+    localStorage.setItem(
+      HOME_PROGRESS_KEY,
+      JSON.stringify({ version: 1, continue: data.continue || null, lastScores: data.lastScores || {} })
+    );
+  }
+
+  function formatHomeWhen(iso) {
+    if (!iso) return '';
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return '';
+    const now = new Date();
+    const sameDay =
+      d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth() && d.getDate() === now.getDate();
+    if (sameDay) return '今天';
+    const y = new Date(now);
+    y.setDate(y.getDate() - 1);
+    const yesterday =
+      d.getFullYear() === y.getFullYear() && d.getMonth() === y.getMonth() && d.getDate() === y.getDate();
+    if (yesterday) return '昨天';
+    return `${d.getMonth() + 1}/${d.getDate()}`;
+  }
+
+  function getLastScoreRecord(quizId) {
+    return loadHomeProgress().lastScores[quizId] || null;
+  }
+
+  function recordLastScoreOnSubmit() {
+    if (state.wrongBookDrill || state.wrongDrillMode || !state.lastResult) return;
+    const entry = state.currentManifestEntry;
+    if (!entry || !state.currentQuizFile) return;
+    const store = loadHomeProgress();
+    store.lastScores[entry.id] = {
+      score: state.lastResult.score,
+      total: state.lastResult.total,
+      rate: state.lastResult.rate,
+      at: new Date().toISOString(),
+      title: quizTitleWithVariant(state.quiz?.title || entry.title, state.currentQuizFile),
+      file: state.currentQuizFile,
+    };
+    store.continue = null;
+    writeHomeProgress(store);
+  }
+
+  function buildContinueSnapshot() {
+    if (state.wrongBookDrill || state.wrongDrillMode) return null;
+
+    if (pages.flashcard && !pages.flashcard.classList.contains('hidden') && state.flashcard.deck) {
+      const fcEntry = state.currentManifestEntry;
+      if (!fcEntry || fcEntry.kind !== 'flashcard') return null;
+      const fc = state.flashcard;
+      const total = fc.deck.cards?.length || 0;
+      if (!total) return null;
+      const progressed = fc.index > 0 || fc.known.size > 0 || fc.queue.length > 0;
+      if (!progressed) return null;
+      return {
+        kind: 'flashcard',
+        quizId: fcEntry.id,
+        file: fcEntry.file,
+        title: fc.deck.title || fcEntry.title,
+        category: getQuizCategory(fcEntry),
+        flashcardIndex: fc.index,
+        flashcardKnown: [...fc.known],
+        flashcardQueue: fc.queue.slice(),
+        flashcardShuffle: fc.shuffle,
+        flashcardOrder: fc.order.slice(),
+        progressText: `第 ${fc.index + 1}/${total} 张 · 已掌握 ${fc.known.size}`,
+        updatedAt: new Date().toISOString(),
+      };
+    }
+
+    if (!pages.quiz || pages.quiz.classList.contains('hidden') || !state.quiz || state.submitted) return null;
+    const entry = state.currentManifestEntry;
+    if (!entry) return null;
+    const answered = countAnswered();
+    const total = state.quiz.questions.length;
+    if (answered === 0 && state.currentIndex === 0) return null;
+    return {
+      kind: 'quiz',
+      quizId: entry.id,
+      file: state.currentQuizFile || entry.file,
+      title: quizTitleWithVariant(state.quiz.title, state.currentQuizFile || entry.file),
+      category: getQuizCategory(entry),
+      currentIndex: state.currentIndex,
+      answers: { ...state.answers },
+      answered,
+      total,
+      progressText: `已答 ${answered}/${total} 题 · 第 ${state.currentIndex + 1} 题`,
+      updatedAt: new Date().toISOString(),
+    };
+  }
+
+  function saveContinueFromActiveSession() {
+    const snapshot = buildContinueSnapshot();
+    const store = loadHomeProgress();
+    store.continue = snapshot;
+    writeHomeProgress(store);
+  }
+
+  function scheduleSaveContinue() {
+    clearTimeout(continueSaveTimer);
+    continueSaveTimer = setTimeout(saveContinueFromActiveSession, 250);
+  }
+
+  function getRecentScoreForCategory(category) {
+    const scores = loadHomeProgress().lastScores;
+    let best = null;
+    Object.entries(scores).forEach(([quizId, rec]) => {
+      const entry = manifestEntryById(quizId);
+      if (!entry || getQuizCategory(entry) !== category) return;
+      if (!best || rec.at > best.at) best = { ...rec, quizId, entry };
+    });
+    return best;
+  }
+
+  function getWrongBookCountForCategory(category) {
+    if (!window.QuizWrongBook) return 0;
+    return QuizWrongBook.getAll().filter((it) => it.category === category).length;
+  }
+
+  function quizTypeMeta(entry) {
+    if (entry.kind === 'flashcard') return { label: '速记', cls: 'bg-violet-100 text-violet-700' };
+    if (entry.kind === 'exam_pack') return { label: '试卷', cls: 'bg-amber-100 text-amber-800' };
+    if (entry.id.includes('grammar')) return { label: '语法', cls: 'bg-sky-100 text-sky-700' };
+    if (entry.id.endsWith('_iwords')) return { label: '词汇', cls: 'bg-emerald-100 text-emerald-700' };
+    if (entry.file.includes('翻译')) return { label: '翻译', cls: 'bg-indigo-100 text-indigo-700' };
+    const cat = categoryMetaOf(getQuizCategory(entry));
+    if (cat) return { label: cat.badge || cat.name, cls: CATEGORY_BADGE_CLS[cat.accent] || 'bg-gray-100 text-gray-600' };
+    return { label: '练习', cls: 'bg-gray-100 text-gray-600' };
+  }
+
+  function renderHomeQuickActions() {
+    const wrap = $('home-quick-actions');
+    if (!wrap) return;
+
+    const category = state.homeCategory;
+    const progress = loadHomeProgress();
+    const cont = progress.continue && progress.continue.category === category ? progress.continue : null;
+    const wrongCount = getWrongBookCountForCategory(category);
+    const recent = !cont ? getRecentScoreForCategory(category) : null;
+
+    let continueHtml = '';
+    if (cont) {
+      continueHtml = `
+        <button type="button" id="btn-home-continue" class="home-action-card continue-card">
+          <div class="flex items-start justify-between gap-3">
+            <div class="min-w-0">
+              <p class="home-action-label text-blue-600">继续学习</p>
+              <p class="font-semibold text-gray-900 mt-1 truncate">${escapeHtml(cont.title)}</p>
+              <p class="text-sm text-gray-500 mt-1">${escapeHtml(cont.progressText || '')}</p>
+            </div>
+            <span class="shrink-0 text-sm font-medium text-primary mt-5">继续 →</span>
+          </div>
+        </button>`;
+    } else if (recent) {
+      continueHtml = `
+        <button type="button" id="btn-home-continue" class="home-action-card continue-card" data-quiz-id="${escapeAttr(recent.quizId)}" data-file="${escapeAttr(recent.file)}" data-mode="retry">
+          <div class="flex items-start justify-between gap-3">
+            <div class="min-w-0">
+              <p class="home-action-label text-blue-600">上次练习</p>
+              <p class="font-semibold text-gray-900 mt-1 truncate">${escapeHtml(recent.title)}</p>
+              <p class="text-sm text-gray-500 mt-1">${escapeHtml(recent.score)}/${escapeHtml(recent.total)} 分 · ${escapeHtml(formatHomeWhen(recent.at))}</p>
+            </div>
+            <span class="shrink-0 text-sm font-medium text-primary mt-5">再做 →</span>
+          </div>
+        </button>`;
+    }
+
+    const wrongLabel = categoryMetaOf(category).name;
+    const wrongHtml =
+      wrongCount > 0
+        ? `
+        <button type="button" id="btn-home-wrong-book" class="home-action-card wrong-card">
+          <div class="flex items-start justify-between gap-3">
+            <div class="min-w-0">
+              <p class="home-action-label text-amber-700">错题待巩固</p>
+              <p class="font-semibold text-gray-900 mt-1">${wrongLabel} ${wrongCount} 题</p>
+              <p class="text-sm text-gray-500 mt-1">本机保存 · 随时专项练习</p>
+            </div>
+            <span class="shrink-0 text-sm font-medium text-amber-700 mt-5">打开 →</span>
+          </div>
+        </button>`
+        : '';
+
+    wrap.innerHTML = continueHtml + wrongHtml;
+    wrap.classList.toggle('hidden', !continueHtml && !wrongHtml);
+
+    $('btn-home-continue')?.addEventListener('click', (e) => {
+      const btn = e.currentTarget;
+      if (btn.dataset.mode === 'retry') {
+        const entry = manifestEntryById(btn.dataset.quizId);
+        if (entry?.kind === 'exam_pack') showExamPicker(entry);
+        else startQuiz(btn.dataset.file, entry);
+        return;
+      }
+      resumeContinueLearning();
+    });
+    $('btn-home-wrong-book')?.addEventListener('click', () => openWrongBookPage({ category }));
+  }
+
+  function resumeContinueLearning() {
+    const cont = loadHomeProgress().continue;
+    if (!cont) return;
+    if (homeCategories().some((c) => c.id === cont.category)) {
+      state.homeCategory = cont.category;
+      localStorage.setItem('quiz-home-category', cont.category);
+    }
+    if (cont.kind === 'flashcard') {
+      const entry = manifestEntryById(cont.quizId);
+      loadQuiz(cont.file)
+        .then((deck) => {
+          if (!isFlashcardDeck(deck)) throw new Error('不是单词速记卡组');
+          state.flashcard.deck = deck;
+          state.flashcard.shuffle = Boolean(cont.flashcardShuffle);
+          state.flashcard.order =
+            cont.flashcardOrder?.length === deck.cards.length
+              ? cont.flashcardOrder.slice()
+              : Array.from({ length: deck.cards.length }, (_, i) => i);
+          state.flashcard.index = Math.min(cont.flashcardIndex || 0, state.flashcard.order.length - 1);
+          state.flashcard.known = new Set(cont.flashcardKnown || []);
+          state.flashcard.queue = (cont.flashcardQueue || []).slice();
+          state.flashcard.flipped = false;
+          showPage('flashcard');
+          renderFlashcardFaces();
+        })
+        .catch((err) => alert(err.message));
+      return;
+    }
+    const entry = manifestEntryById(cont.quizId) || manifestEntryByIdFromFile(cont.file);
+    loadQuiz(cont.file)
+      .then(() => {
+        state.currentQuizFile = cont.file;
+        state.currentManifestEntry = entry;
+        beginQuizSession(cont.title, {
+          restore: true,
+          currentIndex: cont.currentIndex || 0,
+          answers: cont.answers || {},
+        });
+      })
+      .catch((err) => alert(err.message));
   }
 
   function recordIndustrialSessionDone() {
@@ -1239,13 +1699,13 @@
     return n > 0 && n < industrial.length;
   }
 
-  function renderIndustrialHomeList(industrial) {
-    if (!shouldSplitIndustrialDone(industrial)) {
-      return `<div class="space-y-3">${industrial.map((q) => renderQuizItem(q)).join('')}</div>`;
+  function renderFlatHomeList(items) {
+    if (!shouldSplitIndustrialDone(items)) {
+      return `<div class="space-y-3">${items.map((q) => renderQuizItem(q)).join('')}</div>`;
     }
     const doneSet = state.sessionDoneIndustrial;
-    const todo = industrial.filter((q) => !doneSet.has(q.id));
-    const done = industrial.filter((q) => doneSet.has(q.id));
+    const todo = items.filter((q) => !doneSet.has(q.id));
+    const done = items.filter((q) => doneSet.has(q.id));
     const section = (title, tone, dot, items, sessionDone) => `
           <section class="mb-6">
             <h2 class="home-section-title ${tone}">
@@ -1266,24 +1726,36 @@
     const isFc = q.kind === 'flashcard';
     const isExamPack = q.kind === 'exam_pack';
     const unitLabel = isFc ? `${q.count} 张` : `${q.count} 题`;
-    const badge = isFc
-      ? '<span class="text-xs px-2 py-0.5 rounded-full bg-violet-100 text-violet-700 shrink-0">速记</span>'
-      : isExamPack
-        ? `<span class="text-xs px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 shrink-0">${escapeHtml(String((q.variants?.length || 7)))}套卷</span>`
-        : sessionDone
-          ? '<span class="text-xs px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 shrink-0">本次已做</span>'
-          : '';
-    const cardClass = isFc
-      ? 'quiz-item w-full text-left rounded-lg shadow-sm px-5 py-4 hover:shadow transition border-2 border-violet-300 bg-gradient-to-r from-violet-50 to-white hover:border-violet-400'
-      : sessionDone
-        ? 'quiz-item w-full text-left bg-white rounded-lg shadow-sm border border-emerald-200 px-5 py-4 hover:border-emerald-400 hover:shadow transition opacity-95'
-        : 'quiz-item w-full text-left bg-white rounded-lg shadow-sm border border-gray-200 px-5 py-4 hover:border-primary hover:shadow transition';
+    const typeMeta = quizTypeMeta(q);
+    const lastScore = getLastScoreRecord(q.id);
+
+    let badge = '';
+    if (sessionDone) {
+      badge = '<span class="quiz-type-badge bg-emerald-100 text-emerald-700 shrink-0">本次已做</span>';
+    } else if (isExamPack) {
+      badge = `<span class="quiz-type-badge ${typeMeta.cls} shrink-0">${escapeHtml(String(q.variants?.length || 7))} 套</span>`;
+    } else {
+      badge = `<span class="quiz-type-badge ${typeMeta.cls} shrink-0">${escapeHtml(typeMeta.label)}</span>`;
+    }
+
+    const cardClass = [
+      'quiz-item quiz-card w-full text-left px-4 py-3.5',
+      isFc ? 'is-flashcard' : '',
+      isExamPack ? 'is-exam' : '',
+      sessionDone ? 'is-done' : '',
+    ]
+      .filter(Boolean)
+      .join(' ');
+
     let subtitle = '';
     if (isFc) {
-      subtitle = '<p class="text-xs text-violet-600 mt-1">词性转换 · 仅≥2词性词族 · 翻转背诵</p>';
+      subtitle = '词性转换 · 翻转背诵';
     } else if (isExamPack) {
-      subtitle = '<p class="text-xs text-amber-700 mt-1">共 7 套等价试卷 · A~G · 进入后选择或随机抽卷</p>';
+      subtitle = `${q.variants?.length || 7} 套等价试卷 · 选题或随机抽卷`;
+    } else if (lastScore) {
+      subtitle = `上次 ${lastScore.score}/${lastScore.total} 分 · ${formatHomeWhen(lastScore.at)}`;
     }
+
     return `
       <button
         data-quiz-id="${escapeAttr(q.id)}"
@@ -1291,14 +1763,15 @@
         data-kind="${escapeAttr(q.kind || 'quiz')}"
         class="${cardClass}"
       >
-        <div class="flex items-center justify-between gap-3">
-          <div class="min-w-0">
-            <span class="font-medium ${isFc ? 'text-violet-900' : ''}">${escapeHtml(q.title)}</span>
-            ${subtitle}
+        <div class="flex items-center gap-3">
+          <div class="min-w-0 flex-1">
+            <p class="font-medium text-gray-900 truncate">${escapeHtml(q.title)}</p>
+            ${subtitle ? `<p class="text-xs text-gray-500 mt-0.5 truncate">${escapeHtml(subtitle)}</p>` : ''}
           </div>
           <div class="flex items-center gap-2 shrink-0">
             ${badge}
-            <span class="text-sm ${isFc ? 'text-violet-500' : 'text-gray-400'}">${unitLabel}</span>
+            <span class="text-sm text-gray-400 tabular-nums">${unitLabel}</span>
+            <span class="text-gray-300 text-lg leading-none" aria-hidden="true">›</span>
           </div>
         </div>
       </button>`;
@@ -1331,6 +1804,17 @@
         filter: (q) => q.id.endsWith('_iwords'),
       },
     ];
+    // 英语分类下不符合上面任一规则的题库，兜底进「其他题库」，避免上传后首页看不到
+    const used = new Set();
+    groups.forEach((g) => items.filter(g.filter).forEach((q) => used.add(q.id)));
+    if (items.some((q) => !used.has(q.id))) {
+      groups.push({
+        title: '其他题库',
+        tone: 'text-gray-600',
+        dot: 'bg-gray-400',
+        filter: (q) => !used.has(q.id),
+      });
+    }
     return groups
       .map((group) => {
         const section = items.filter(group.filter);
@@ -1350,24 +1834,31 @@
   function renderQuizList() {
     const list = $('quiz-list');
     const all = state.manifest.quizzes || [];
-    const industrial = all.filter((q) => getQuizCategory(q) === 'industrial');
-    const english = all.filter((q) => getQuizCategory(q) === 'english');
+    const cats = homeCategories();
+    if (!cats.some((c) => c.id === state.homeCategory)) {
+      state.homeCategory = cats[0].id;
+      localStorage.setItem('quiz-home-category', state.homeCategory);
+    }
 
-    document.querySelectorAll('[data-home-category]').forEach((btn) => {
-      btn.classList.toggle('active', btn.dataset.homeCategory === state.homeCategory);
-    });
+    renderCategoryTabs();
+    renderHomeSubtitle();
+    renderHomeQuickActions();
 
+    const items = all.filter((q) => getQuizCategory(q) === state.homeCategory);
     let html = '';
-    if (state.homeCategory === 'industrial') {
-      html = renderIndustrialHomeList(industrial);
+    if (state.homeCategory === 'english') {
+      html = renderEnglishQuizSections(items);
     } else {
-      html = renderEnglishQuizSections(english);
+      html = renderFlatHomeList(items);
+    }
+    if (!items.length) {
+      html = '<p class="text-sm text-gray-500 text-center py-8">这一分类下还没有题库</p>';
     }
     list.innerHTML = html;
 
     list.querySelectorAll('.quiz-item').forEach((btn) => {
       btn.addEventListener('click', () => {
-        if (btn.dataset.kind === 'flashcard') startFlashcard(btn.dataset.file);
+        if (btn.dataset.kind === 'flashcard') startFlashcard(btn.dataset.file, null, manifestEntryById(btn.dataset.quizId));
         else {
           const entry = manifestEntryById(btn.dataset.quizId);
           if (entry?.kind === 'exam_pack') showExamPicker(entry);
@@ -1382,7 +1873,7 @@
     loadQuiz(file)
       .then(() => {
         if (isFlashcardDeck(state.quiz)) {
-          startFlashcard(file, state.quiz);
+          startFlashcard(file, state.quiz, entry);
           return;
         }
         state.wrongBookDrillSnapshot = null;
@@ -1398,8 +1889,13 @@
   }
 
   function beginQuizSession(titleText, options = {}) {
-    state.currentIndex = 0;
-    state.answers = {};
+    if (options.restore) {
+      state.currentIndex = options.currentIndex || 0;
+      state.answers = options.answers ? { ...options.answers } : {};
+    } else {
+      state.currentIndex = 0;
+      state.answers = {};
+    }
     state.submitted = false;
     state.aiCache = {};
     state.aiScoreCache = {};
@@ -1418,6 +1914,7 @@
     renderAnswerCard();
     updateProgress();
     scrollToQuestionArea();
+    if (!options.restore) scheduleSaveContinue();
   }
 
   function getWrongBookFilters() {
@@ -1450,22 +1947,49 @@
     return `${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
   }
 
+  function renderWrongBookCategoryChips() {
+    const wrap = $('wrong-book-category-chips');
+    if (!wrap) return;
+    const cats = homeCategories();
+    const current = state.wrongBookFilters.category || 'all';
+    const chips = [{ id: 'all', name: '全部' }, ...cats.map((c) => ({ id: c.id, name: c.name }))];
+    wrap.innerHTML = chips
+      .map(
+        (c) => `<button type="button" data-wb-category="${escapeAttr(c.id)}"
+          class="wrong-book-chip${c.id === current ? ' active' : ''} text-sm px-3 py-2 rounded-lg border">${escapeHtml(c.name)}</button>`
+      )
+      .join('');
+    wrap.querySelectorAll('[data-wb-category]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.wrongBookFilters.category = btn.dataset.wbCategory || 'all';
+        renderWrongBookPage();
+      });
+    });
+  }
+
   function renderWrongBookPage() {
     if (!window.QuizWrongBook) return;
     const all = QuizWrongBook.getAll();
     const filtered = getFilteredWrongBookItems();
     const st = QuizWrongBook.stats(all);
+    renderWrongBookCategoryChips();
     const statsEl = $('wrong-book-stats');
     if (statsEl) {
+      const catCells = homeCategories()
+        .slice(0, 4)
+        .map((c) => ({
+          label: c.name,
+          value: (st.byCategory && st.byCategory[c.id]) || 0,
+          tone: 'text-gray-800',
+        }));
       statsEl.innerHTML = [
         { label: '全部错题', value: st.total, tone: 'text-primary' },
-        { label: '工业以太网', value: st.industrial, tone: 'text-blue-700' },
-        { label: '英语', value: st.english, tone: 'text-violet-700' },
+        ...catCells,
         { label: '近7天新增', value: st.weekNew, tone: 'text-amber-700' },
       ]
         .map(
           (item) => `
-        <div class="bg-white rounded-lg border border-gray-200 px-3 py-3 text-center">
+        <div class="wrong-book-stat-card px-3 py-3 text-center">
           <p class="text-xs text-gray-500">${item.label}</p>
           <p class="text-xl font-semibold ${item.tone} mt-1">${item.value}</p>
         </div>`
@@ -1544,7 +2068,7 @@
           ? `<div class="mt-3 ai-output text-sm text-gray-700 bg-violet-50 rounded-lg p-3 border border-violet-100">${window.QuizAI ? QuizAI.formatAiHtml(item.aiExplainCache) : escapeHtml(item.aiExplainCache)}</div>`
           : '';
         return `
-          <article class="bg-white rounded-lg shadow-sm border border-gray-200 p-4" data-wb-id="${escapeAttr(item.id)}">
+          <article class="surface-card p-4" data-wb-id="${escapeAttr(item.id)}">
             <div class="flex items-start justify-between gap-3">
               <div class="min-w-0 flex-1">
                 <div class="flex flex-wrap items-center gap-2 mb-2">
@@ -1578,10 +2102,13 @@
     if (aiBtn?.dataset.id) runWrongBookAiExplain(aiBtn.dataset.id);
   }
 
-  function openWrongBookPage() {
+  function openWrongBookPage(options = {}) {
     if (!window.QuizWrongBook) {
       alert('错题集模块未加载');
       return;
+    }
+    if (options.category) {
+      state.wrongBookFilters.category = options.category;
     }
     renderWrongBookPage();
     showPage('wrongBook');
@@ -1835,6 +2362,7 @@
     state.answers[idx] = value;
     renderAnswerCard();
     updateProgress();
+    scheduleSaveContinue();
     if (changed && (isChoiceQuestion(q) || isJudgmentQuestion(q))) {
       advanceToNextQuestion(idx);
     }
@@ -1870,6 +2398,11 @@
           ${disabled}
           class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
         />`;
+      } else if (isMultiBlankFillQuestion(q)) {
+        body = renderMultiBlankFillBody(q, idx, val, disabled);
+        if (!review) {
+          body += `<p class="text-xs text-gray-500 mt-2">${escapeHtml(ph)}</p>`;
+        }
       } else {
         body = `
         <input
@@ -1971,7 +2504,7 @@
           ${scoreLine}
           <p class="text-xs text-blue-600 mb-2">本题无法自动判分，请对照参考答案；已纳入「待复习」导航。</p>
           <p class="text-sm text-gray-500 mb-1">参考答案</p>
-          <p class="text-sm text-gray-700 bg-gray-50 rounded-lg p-3">${escapeHtml(q.correct_answer)}</p>
+          <p class="text-sm text-gray-700 bg-gray-50 rounded-lg p-3 whitespace-pre-wrap">${escapeHtml(q.correct_answer)}</p>
         </div>`;
     }
 
@@ -2001,7 +2534,9 @@
           ? escapeHtml(decodeHtml(essayLead))
           : fillLead
             ? formatFillTitle(fillLead)
-            : formatQuestionTitle(q)
+            : isMultiBlankFillQuestion(q)
+              ? ''
+              : formatQuestionTitle(q)
       }</h2>
       ${body}
       ${!review && isMobileQuiz() ? buildAnswerMeta(idx) : ''}
@@ -2025,6 +2560,7 @@
             state.answers[idx] = picked;
             renderAnswerCard();
             updateProgress();
+            scheduleSaveContinue();
           });
         });
       } else {
@@ -2049,7 +2585,12 @@
           state.answers[idx] = e.target.value;
           renderAnswerCard();
           updateProgress();
+          scheduleSaveContinue();
         });
+      }
+
+      if (isMultiBlankFillQuestion(q)) {
+        bindMultiBlankFillInputs(container, idx, getFillBlankCount(q.title));
       }
 
       const essayInput = container.querySelector('#essay-input');
@@ -2059,6 +2600,7 @@
           state.answers[idx] = e.target.value;
           renderAnswerCard();
           updateProgress();
+          scheduleSaveContinue();
         });
       }
     }
@@ -2182,9 +2724,7 @@
       state.wrongDrillMode = false;
       state.parentQuiz = null;
       state.lastResult = parent.lastResult;
-      $('result-score').textContent = parent.lastResult.score;
-      $('result-total').textContent = parent.lastResult.total;
-      $('result-rate').textContent = parent.lastResult.rateText || rateText;
+      updateResultDisplay(parent.lastResult);
       const banner = $('wrong-drill-banner');
       if (banner) {
         banner.textContent = `突击练习完成：${resultSnapshot.score}/${resultSnapshot.total}（${resultSnapshot.correctCount}/${resultSnapshot.objectiveCount} 题正确）。下方为原卷错词记忆。`;
@@ -2192,8 +2732,7 @@
       }
     } else {
       state.lastResult = resultSnapshot;
-      $('result-score').textContent = resultSnapshot.score;
-      $('result-total').textContent = resultSnapshot.total;
+      updateResultDisplay(resultSnapshot);
       $('result-rate').textContent = rateText;
       $('wrong-drill-banner')?.classList.add('hidden');
     }
@@ -2207,6 +2746,7 @@
     updateAnalysisModeBadge();
     renderWrongMemoryPanel();
     recordIndustrialSessionDone();
+    recordLastScoreOnSubmit();
     showPage('result');
   }
 
@@ -2282,12 +2822,17 @@
       return expected.includes(user) && user.length >= 2;
     };
 
+    // 先按完整输入比对：normalizeText 会把逗号/顿号转成 ';'，
+    // 形如 2,5,8 的答案会被拆成单字符片段，必须保留整体匹配机会。
+    const fullUser = simplifyAnswer(userNorm);
+    if (expectedParts.some((expected) => matchPart(expected, fullUser))) return true;
+
     if (expectedParts.length > 1) {
       return expectedParts.some((expected) =>
         userParts.some((user) => matchPart(expected, user))
       );
     }
-    return matchPart(expectedParts[0], userParts[0]);
+    return userParts.some((user) => matchPart(expectedParts[0], user));
   }
 
   function buildIwordsQuestion(meta, pattern, sort, unitTag) {
@@ -2559,11 +3104,7 @@
     state.parentQuiz = null;
     $('wrong-drill-banner')?.classList.add('hidden');
     if (state.lastResult) {
-      $('result-score').textContent = state.lastResult.score;
-      $('result-total').textContent = state.lastResult.total;
-      if (state.lastResult.rateText) {
-        $('result-rate').textContent = state.lastResult.rateText;
-      }
+      updateResultDisplay(state.lastResult);
     }
     showPage('result');
     renderWrongMemoryPanel();
@@ -3094,7 +3635,7 @@
   function questionTitleClass(q) {
     const base = 'text-base leading-relaxed font-medium mb-5';
     if (isEssayQuestion(q) || String(q.title || '').includes('\n')) {
-      return `${base} whitespace-pre-line`;
+      return `${base} whitespace-pre-wrap`;
     }
     return base;
   }
@@ -3221,6 +3762,7 @@
     });
 
     $('btn-home').addEventListener('click', () => {
+      saveContinueFromActiveSession();
       state.wrongDrillMode = false;
       state.wrongBookDrill = false;
       state.wrongBookDrillSnapshot = null;

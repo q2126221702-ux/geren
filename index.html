@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
-  <meta name="app-version" content="202607072100">
+  <meta name="app-version" content="202607082200">
   <title>在线测验</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -82,6 +82,27 @@
       margin: 0 3px;
       vertical-align: baseline;
       line-height: 1;
+    }
+    .fill-inline-input {
+      display: inline-block;
+      width: min(7.5em, 28vw);
+      max-width: 100%;
+      border: 1px solid #d1d5db;
+      border-radius: 0.375rem;
+      padding: 0.35rem 0.5rem;
+      margin: 0 0.15em;
+      vertical-align: baseline;
+      font-size: inherit;
+      line-height: 1.35;
+      text-align: center;
+    }
+    .fill-inline-input:focus {
+      outline: none;
+      border-color: var(--color-primary, #2563eb);
+      box-shadow: 0 0 0 1px var(--color-primary, #2563eb);
+    }
+    .fill-multi-blank {
+      line-height: 2.1;
     }
     .ai-output {
       white-space: normal;
@@ -198,15 +219,45 @@
       text-align: left;
       transition: border-color 0.15s, background-color 0.15s, box-shadow 0.15s;
     }
-    .home-category-tab.active[data-home-category="industrial"] {
+    .home-category-tab.active {
       border-color: #0080ff;
       background: #e6f3ff;
       box-shadow: 0 2px 8px rgba(0, 128, 255, 0.12);
     }
-    .home-category-tab.active[data-home-category="english"] {
+    .home-category-tab.active[data-accent="violet"] {
       border-color: #7c3aed;
       background: #f5f3ff;
       box-shadow: 0 2px 8px rgba(124, 58, 237, 0.12);
+    }
+    .home-category-tab.active[data-accent="emerald"] {
+      border-color: #059669;
+      background: #ecfdf5;
+      box-shadow: 0 2px 8px rgba(5, 150, 105, 0.12);
+    }
+    .home-category-tab.active[data-accent="amber"] {
+      border-color: #d97706;
+      background: #fffbeb;
+      box-shadow: 0 2px 8px rgba(217, 119, 6, 0.12);
+    }
+    .home-category-tab.active[data-accent="rose"] {
+      border-color: #e11d48;
+      background: #fff1f2;
+      box-shadow: 0 2px 8px rgba(225, 29, 72, 0.12);
+    }
+    .home-category-tab.active[data-accent="sky"] {
+      border-color: #0284c7;
+      background: #f0f9ff;
+      box-shadow: 0 2px 8px rgba(2, 132, 199, 0.12);
+    }
+    .home-category-tab.active[data-accent="teal"] {
+      border-color: #0d9488;
+      background: #f0fdfa;
+      box-shadow: 0 2px 8px rgba(13, 148, 136, 0.12);
+    }
+    .home-category-tab.active[data-accent="slate"] {
+      border-color: #475569;
+      background: #f8fafc;
+      box-shadow: 0 2px 8px rgba(71, 85, 105, 0.12);
     }
     .home-section-title {
       font-size: 0.8125rem;
@@ -226,17 +277,171 @@
       color: #0080ff;
       background: #e6f3ff;
     }
+    #page-home {
+      background: #f6f7fb;
+    }
+    .home-action-card {
+      display: block;
+      width: 100%;
+      text-align: left;
+      border-radius: 1rem;
+      border: 1px solid #e8ebf0;
+      background: #fff;
+      padding: 1rem 1.125rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+    }
+    .home-action-card:hover {
+      border-color: #cbd5e1;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    }
+    .home-action-card:active {
+      transform: scale(0.995);
+    }
+    .home-action-card.continue-card {
+      border-color: #bfdbfe;
+      background: linear-gradient(135deg, #eff6ff 0%, #fff 55%);
+    }
+    .home-action-card.continue-card:hover {
+      border-color: #93c5fd;
+    }
+    .home-action-card.wrong-card {
+      border-color: #fde68a;
+      background: linear-gradient(135deg, #fffbeb 0%, #fff 55%);
+    }
+    .home-action-card.wrong-card:hover {
+      border-color: #fcd34d;
+    }
+    .home-action-label {
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .quiz-card {
+      border-radius: 1rem;
+      border: 1px solid #e8ebf0;
+      background: #fff;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .quiz-card:hover {
+      border-color: #cbd5e1;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    }
+    .quiz-card.is-flashcard {
+      border-color: #ddd6fe;
+      background: linear-gradient(135deg, #faf5ff 0%, #fff 60%);
+    }
+    .quiz-card.is-flashcard:hover {
+      border-color: #c4b5fd;
+    }
+    .quiz-card.is-done {
+      border-color: #bbf7d0;
+      opacity: 0.92;
+    }
+    .quiz-card.is-exam {
+      border-color: #fde68a;
+    }
+    .quiz-type-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.6875rem;
+      font-weight: 600;
+      line-height: 1;
+      padding: 0.25rem 0.5rem;
+      border-radius: 9999px;
+      white-space: nowrap;
+    }
+    .page-canvas {
+      background: #f6f7fb;
+      min-height: 100vh;
+    }
+    .surface-card {
+      background: #fff;
+      border: 1px solid #e8ebf0;
+      border-radius: 1rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    .option-item .option-body {
+      border-radius: 0.75rem;
+      border-width: 1.5px;
+      border-color: #e8ebf0;
+      transition: border-color 0.15s, background-color 0.15s, box-shadow 0.15s;
+    }
+    .option-item:hover .option-body {
+      border-color: #cbd5e1;
+    }
+    .option-item input:checked + .option-body {
+      box-shadow: 0 0 0 1px rgba(0, 128, 255, 0.15);
+    }
+    .review-banner {
+      border-radius: 0.875rem;
+    }
+    .answer-card-btn {
+      border-radius: 0.5rem;
+    }
+    .answer-meta {
+      border-radius: 0.875rem !important;
+    }
+    .result-rate-ring {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 4.5rem;
+      height: 4.5rem;
+      border-radius: 9999px;
+      font-size: 1.125rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+    .result-rate-ring.rate-excellent { background: #dcfce7; color: #15803d; }
+    .result-rate-ring.rate-good { background: #dbeafe; color: #1d4ed8; }
+    .result-rate-ring.rate-fair { background: #fef3c7; color: #b45309; }
+    .result-rate-ring.rate-low { background: #fee2e2; color: #b91c1c; }
+    .btn-action {
+      border-radius: 0.75rem;
+      padding: 0.625rem 1.5rem;
+      font-size: 0.875rem;
+      line-height: 1.25rem;
+      transition: background-color 0.15s, border-color 0.15s, box-shadow 0.15s;
+    }
+    .btn-action-primary {
+      background: #0080ff;
+      color: #fff;
+    }
+    .btn-action-primary:hover { background: #0066cc; }
+    .btn-action-secondary {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      color: #374151;
+    }
+    .btn-action-secondary:hover { background: #f9fafb; }
+    .btn-action-violet {
+      background: #7c3aed;
+      color: #fff;
+    }
+    .btn-action-violet:hover { background: #6d28d9; }
+    #page-quiz .quiz-nav-row button {
+      border-radius: 0.75rem;
+    }
+    .wrong-book-stat-card {
+      background: #fff;
+      border: 1px solid #e8ebf0;
+      border-radius: 0.875rem;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+    }
   </style>
 </head>
-<body class="bg-gray-100 min-h-screen text-gray-800">
+<body class="bg-[#f6f7fb] min-h-screen text-gray-800">
 
   <!-- 首页：选择测验 -->
   <div id="page-home" class="min-h-screen">
-    <header class="bg-primary text-white shadow">
+    <header class="bg-primary text-white shadow-sm">
       <div class="max-w-3xl mx-auto px-4 py-5 flex items-start justify-between gap-4">
         <div>
           <h1 class="text-xl font-semibold">在线测验</h1>
-          <p class="text-sm text-blue-100 mt-1">工业以太网 · 英语 两类题库</p>
+          <p id="home-subtitle" class="text-sm text-blue-100 mt-1">工业以太网 · 英语 两类题库</p>
         </div>
         <div class="flex items-center gap-2 shrink-0">
           <button id="btn-open-wrong-book" type="button" class="relative text-sm px-3 py-1.5 rounded border border-white/40 hover:bg-white/10">
@@ -250,24 +455,16 @@
       </div>
     </header>
     <main class="max-w-3xl mx-auto px-4 py-6">
-      <div id="home-category-tabs" class="grid grid-cols-2 gap-3 mb-6">
-        <button type="button" data-home-category="industrial" class="home-category-tab active">
-          <p class="text-base font-semibold text-gray-800">工业以太网</p>
-          <p class="text-xs text-gray-500 mt-1">Profinet · OPC · MODBUS · 综合考核</p>
-        </button>
-        <button type="button" data-home-category="english" class="home-category-tab">
-          <p class="text-base font-semibold text-gray-800">英语</p>
-          <p class="text-xs text-gray-500 mt-1">翻译 · 语法 · iWords · 单词速记</p>
-        </button>
-      </div>
-      <div id="quiz-list" class="space-y-3"></div>
+      <div id="home-quick-actions" class="space-y-3 mb-5"></div>
+      <div id="home-category-tabs" class="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-6"></div>
+      <div id="quiz-list" class="space-y-2.5"></div>
       <p id="load-error" class="hidden text-red-500 text-sm mt-4"></p>
     </main>
   </div>
 
   <!-- 期末卷选题页 -->
-  <div id="page-exam-pick" class="hidden min-h-screen">
-    <header class="bg-primary text-white shadow">
+  <div id="page-exam-pick" class="hidden page-canvas min-h-screen">
+    <header class="bg-primary text-white shadow-sm">
       <div class="max-w-3xl mx-auto px-4 py-5 flex items-start justify-between gap-4">
         <div class="min-w-0">
           <h1 id="exam-pick-title" class="text-xl font-semibold truncate"></h1>
@@ -284,8 +481,8 @@
   </div>
 
   <!-- 答题页 -->
-  <div id="page-quiz" class="hidden min-h-screen flex flex-col">
-    <header class="bg-primary text-white shadow sticky top-0 z-20">
+  <div id="page-quiz" class="hidden page-canvas min-h-screen flex flex-col">
+    <header class="bg-primary text-white shadow-sm sticky top-0 z-20">
       <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
         <div class="min-w-0">
           <h1 id="quiz-title" class="text-lg font-semibold truncate"></h1>
@@ -307,13 +504,13 @@
     <div class="quiz-layout max-w-6xl mx-auto w-full px-4 py-4 lg:py-6 flex flex-col lg:flex-row lg:flex-1 lg:min-h-0 gap-4 lg:gap-6">
       <!-- 题目区 -->
       <main class="min-w-0 order-1 lg:flex-1">
-        <div id="question-container" class="bg-white rounded-lg shadow-sm border border-gray-200 p-6"></div>
+        <div id="question-container" class="surface-card p-5 sm:p-6"></div>
 
         <div class="quiz-nav-row flex items-center justify-between mt-4 gap-3">
-          <button id="btn-prev" class="px-5 py-2 rounded border border-gray-300 bg-white hover:bg-gray-50 text-sm disabled:opacity-40">
+          <button id="btn-prev" class="btn-action btn-action-secondary disabled:opacity-40">
             上一题
           </button>
-          <button id="btn-next" class="px-5 py-2 rounded bg-primary text-white hover:bg-primary-dark text-sm disabled:opacity-40">
+          <button id="btn-next" class="btn-action btn-action-primary disabled:opacity-40">
             下一题
           </button>
         </div>
@@ -321,7 +518,7 @@
 
       <!-- 答题卡（移动端紧跟题目下方，网格可滚动） -->
       <aside class="w-full lg:w-56 shrink-0 order-2 lg:order-none">
-        <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-4 lg:sticky lg:top-28">
+        <div class="surface-card p-4 lg:sticky lg:top-28">
           <h2 class="text-sm font-semibold text-gray-600 mb-3">
             <span>答题卡</span>
             <span id="answer-card-hint" class="hidden font-normal text-gray-400"> · 点击题号跳转</span>
@@ -335,7 +532,7 @@
           </div>
           <div class="mt-4 pt-4 border-t border-gray-100 space-y-2">
             <p class="text-xs text-gray-500">已答 <span id="answered-count">0</span> / <span id="total-count">0</span></p>
-            <button id="btn-submit" class="hidden lg:block w-full py-2.5 rounded bg-primary text-white text-sm font-medium hover:bg-primary-dark">
+            <button id="btn-submit" class="hidden lg:block w-full py-2.5 rounded-xl bg-primary text-white text-sm font-medium hover:bg-primary-dark">
               交卷
             </button>
           </div>
@@ -411,29 +608,30 @@
   </div>
 
   <!-- 成绩页 -->
-  <div id="page-result" class="hidden min-h-screen">
-    <header class="bg-primary text-white shadow">
+  <div id="page-result" class="hidden page-canvas min-h-screen">
+    <header class="bg-primary text-white shadow-sm">
       <div class="max-w-3xl mx-auto px-4 py-5">
         <h1 class="text-xl font-semibold">测验结果</h1>
       </div>
     </header>
     <main class="max-w-3xl mx-auto px-4 py-8">
-      <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-8 text-center">
+      <div class="surface-card p-8 text-center">
+        <p id="result-rate-badge" class="result-rate-ring rate-good">0%</p>
         <p class="text-gray-500 text-sm">客观题得分</p>
-        <p class="text-5xl font-bold text-primary mt-2"><span id="result-score">0</span><span class="text-2xl text-gray-400"> / <span id="result-total">0</span></span></p>
-        <p id="result-rate" class="text-gray-600 mt-2"></p>
-        <p id="wrong-drill-banner" class="hidden text-sm text-amber-700 mt-3 bg-amber-50 rounded-lg px-3 py-2">
+        <p class="text-5xl font-bold text-primary mt-1"><span id="result-score">0</span><span class="text-2xl text-gray-400"> / <span id="result-total">0</span></span></p>
+        <p id="result-rate" class="text-gray-600 mt-3 text-sm leading-relaxed max-w-md mx-auto"></p>
+        <p id="wrong-drill-banner" class="hidden text-sm text-amber-700 mt-4 bg-amber-50 rounded-xl px-3 py-2.5 border border-amber-100">
           错词突击已完成。
           <button type="button" id="btn-exit-drill" class="text-primary underline ml-1">返回成绩单</button>
         </p>
         <div class="flex flex-wrap gap-3 justify-center mt-8">
-          <button id="btn-review" class="px-6 py-2.5 rounded bg-primary text-white text-sm hover:bg-primary-dark">查看解析</button>
-          <button id="btn-ai-analysis" class="px-6 py-2.5 rounded bg-violet-600 text-white text-sm hover:bg-violet-700">AI 学情分析</button>
-          <button id="btn-retry" class="px-6 py-2.5 rounded border border-gray-300 bg-white text-sm hover:bg-gray-50">重新作答</button>
-          <button id="btn-home" class="px-6 py-2.5 rounded border border-gray-300 bg-white text-sm hover:bg-gray-50">返回首页</button>
+          <button id="btn-review" class="btn-action btn-action-primary font-medium">查看解析</button>
+          <button id="btn-ai-analysis" class="btn-action btn-action-violet">AI 学情分析</button>
+          <button id="btn-retry" class="btn-action btn-action-secondary">重新作答</button>
+          <button id="btn-home" class="btn-action btn-action-secondary">返回首页</button>
         </div>
       </div>
-      <div id="wrong-memory-panel" class="hidden mt-6 bg-white rounded-lg shadow-sm border border-amber-200 p-6 text-left">
+      <div id="wrong-memory-panel" class="hidden mt-6 surface-card border-amber-200 p-6 text-left">
         <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
           <h2 class="text-sm font-semibold text-gray-700">错词记忆卡</h2>
           <button id="btn-wrong-drill" type="button" class="px-4 py-2 rounded bg-amber-500 text-white text-sm hover:bg-amber-600">
@@ -443,7 +641,7 @@
         <p id="wrong-memory-summary" class="text-xs text-gray-500 mb-4"></p>
         <div id="wrong-memory-list" class="space-y-3 max-h-[28rem] overflow-y-auto"></div>
       </div>
-      <div id="ai-analysis-panel" class="hidden mt-6 bg-white rounded-lg shadow-sm border border-gray-200 p-6 text-left">
+      <div id="ai-analysis-panel" class="hidden mt-6 surface-card p-6 text-left">
         <div class="flex items-center justify-between gap-3 mb-3">
           <div class="flex items-center gap-2 min-w-0">
             <h2 class="text-sm font-semibold text-gray-700">AI 学情分析</h2>
@@ -457,8 +655,8 @@
   </div>
 
   <!-- 错题集 -->
-  <div id="page-wrong-book" class="hidden min-h-screen">
-    <header class="bg-primary text-white shadow">
+  <div id="page-wrong-book" class="hidden page-canvas min-h-screen">
+    <header class="bg-primary text-white shadow-sm">
       <div class="max-w-3xl mx-auto px-4 py-5 flex items-start justify-between gap-4">
         <div class="min-w-0">
           <h1 class="text-xl font-semibold">错题集</h1>
@@ -471,12 +669,8 @@
     </header>
     <main class="max-w-3xl mx-auto px-4 py-6 space-y-4">
       <div id="wrong-book-stats" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
-      <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-4 space-y-3">
-        <div class="grid grid-cols-2 gap-2">
-          <button type="button" data-wb-category="all" class="wrong-book-chip active text-sm px-3 py-2 rounded-lg border">全部</button>
-          <button type="button" data-wb-category="industrial" class="wrong-book-chip text-sm px-3 py-2 rounded-lg border">工业以太网</button>
-          <button type="button" data-wb-category="english" class="wrong-book-chip text-sm px-3 py-2 rounded-lg border col-span-2 sm:col-span-1">英语</button>
-        </div>
+      <div class="surface-card p-4 space-y-3">
+        <div id="wrong-book-category-chips" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
         <div class="flex flex-wrap gap-2 items-center">
           <select id="wrong-book-quiz-filter" class="text-sm border border-gray-300 rounded-lg px-3 py-2 bg-white min-w-[10rem] flex-1">
             <option value="all">全部来源</option>
@@ -503,15 +697,15 @@
         </div>
       </div>
       <div id="wrong-book-list" class="space-y-3"></div>
-      <p id="wrong-book-empty" class="hidden text-center text-sm text-gray-500 py-10 bg-white rounded-lg border border-dashed border-gray-200">
+      <p id="wrong-book-empty" class="hidden text-center text-sm text-gray-500 py-10 surface-card border-dashed border-gray-200">
         暂无错题。完成测验并交卷后，客观错题会自动收录到这里。
       </p>
     </main>
   </div>
 
   <!-- 单词速记闪卡 -->
-  <div id="page-flashcard" class="hidden min-h-screen flex flex-col bg-gray-100">
-    <header class="bg-primary text-white shadow sticky top-0 z-20">
+  <div id="page-flashcard" class="hidden page-canvas min-h-screen flex flex-col">
+    <header class="bg-primary text-white shadow-sm sticky top-0 z-20">
       <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
         <div class="min-w-0">
           <h1 id="flashcard-title" class="text-lg font-semibold truncate"></h1>
@@ -541,8 +735,8 @@
 
       <div id="flashcard-scene" class="flashcard-scene flex-1 min-h-[18rem] max-h-[28rem] cursor-pointer select-none" title="点击翻转">
         <div id="flashcard-inner" class="flashcard-inner relative w-full h-full min-h-[18rem]">
-          <div id="flashcard-front" class="flashcard-face absolute inset-0 bg-white rounded-2xl shadow-md border border-gray-200 p-6 flex flex-col items-center justify-center text-center"></div>
-          <div id="flashcard-back" class="flashcard-face flashcard-back absolute inset-0 bg-white rounded-2xl shadow-md border border-violet-200 p-6 flex flex-col items-center justify-center text-center overflow-y-auto"></div>
+          <div id="flashcard-front" class="flashcard-face surface-card absolute inset-0 p-6 flex flex-col items-center justify-center text-center"></div>
+          <div id="flashcard-back" class="flashcard-face flashcard-back surface-card absolute inset-0 border-violet-200 p-6 flex flex-col items-center justify-center text-center overflow-y-auto"></div>
         </div>
       </div>
 
@@ -566,8 +760,8 @@
   </div>
 
   <!-- AI 设置页 -->
-  <div id="page-settings" class="hidden min-h-screen">
-    <header class="bg-primary text-white shadow">
+  <div id="page-settings" class="hidden page-canvas min-h-screen">
+    <header class="bg-primary text-white shadow-sm">
       <div class="max-w-3xl mx-auto px-4 py-5 flex items-center justify-between gap-4">
         <div>
           <h1 class="text-xl font-semibold">AI 设置</h1>
@@ -579,7 +773,7 @@
       </div>
     </header>
     <main class="max-w-3xl mx-auto px-4 py-8">
-      <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 space-y-5">
+      <div class="surface-card p-6 space-y-5">
         <div>
           <label for="ai-provider" class="block text-sm font-medium text-gray-700 mb-1">服务商</label>
           <select id="ai-provider" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"></select>
@@ -637,6 +831,6 @@
   <script src="js/ai-config.local.js?v=202607042400" onerror=""></script>
   <script src="js/ai.js?v=202607052200"></script>
   <script src="js/wrong-book.js?v=202607071200"></script>
-  <script src="js/app.js?v=202607072100"></script>
+  <script src="js/app.js?v=202607082200"></script>
 </body>
 </html>

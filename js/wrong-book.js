@@ -7,9 +7,10 @@
 
   const STORAGE_KEY = 'quiz-wrong-book-v1';
 
-  function getCategory(quizId) {
-    if (window.QuizMeta) return QuizMeta.getQuizCategory(quizId);
-    return ['profinet', 'opc', 'modbus', 'serial', 'comprehensive', 'exam100'].includes(quizId)
+  function getCategory(target) {
+    if (window.QuizMeta) return QuizMeta.getQuizCategory(target);
+    const id = target && typeof target === 'object' ? target.id : target;
+    return ['profinet', 'opc', 'modbus', 'serial', 'comprehensive', 'exam100'].includes(id)
       ? 'industrial'
       : 'english';
   }
@@ -72,7 +73,7 @@
         quizId: entry?.id || '',
         quizFile,
         quizTitle: quiz.title || entry?.title || quizFile,
-        category: getCategory(entry?.id || ''),
+        category: getCategory(entry || entry?.id || ''),
         sort: q.sort ?? index + 1,
         type: q.type || '',
         tags: buildTags(entry, q),
@@ -186,11 +187,14 @@
     const industrial = all.filter((it) => it.category === 'industrial').length;
     const english = all.filter((it) => it.category === 'english').length;
     const weekNew = all.filter((it) => new Date(it.addedAt).getTime() >= weekAgo).length;
+    const byCategory = {};
     const byQuiz = {};
     all.forEach((it) => {
+      const cat = it.category || 'english';
+      byCategory[cat] = (byCategory[cat] || 0) + 1;
       byQuiz[it.quizId] = (byQuiz[it.quizId] || 0) + 1;
     });
-    return { total: all.length, industrial, english, weekNew, byQuiz };
+    return { total: all.length, industrial, english, weekNew, byQuiz, byCategory };
   }
 
   function listQuizSources(items) {

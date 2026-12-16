@@ -1,0 +1,557 @@
+{
+  "title": "判断题（二）",
+  "exported_at": "20261216",
+  "category": "python",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "判断题",
+      "title": "append() 在末尾添加一个整体元素。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "判断题",
+      "title": "insert(index,obj) 在指定位置插入元素。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "判断题",
+      "title": "remove() 删除所有匹配的元素。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "判断题",
+      "title": "sorted() 会修改原列表。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "判断题",
+      "title": "字典中键是唯一的，重复键后者覆盖前者。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "判断题",
+      "title": "dict[key] 访问不存在的键会抛 KeyError。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "判断题",
+      "title": "update() 可用新字典更新当前字典。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "判断题",
+      "title": "单元素元组 (1) 与 (1,) 是等价的。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "判断题",
+      "title": "定义函数使用关键字 def。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "判断题",
+      "title": "函数体在定义时就会执行。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "判断题",
+      "title": "return 多个值时以元组形式保存。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "判断题",
+      "title": "不可变类型作参数，函数内修改不影响实参。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "判断题",
+      "title": "默认参数可以放在参数列表任意位置。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "判断题",
+      "title": "*args 接收多个位置参数并保存为元组。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "判断题",
+      "title": "关键字参数要求实参与形参顺序完全一致。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "判断题",
+      "title": "不同函数的同名局部变量互不影响。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "判断题",
+      "title": "global 声明变量时不能同时赋值。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "判断题",
+      "title": "递归函数不需要终止条件。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "判断题",
+      "title": "函数内可以再定义函数。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "判断题",
+      "title": "from 模块 import 函数 后可直接用函数名调用。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "判断题",
+      "title": "模块被直接运行时 __name__ 为 '__main__'。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "判断题",
+      "title": "每个 .py 文件都是一个模块。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "判断题",
+      "title": "面向对象三大特征是封装、继承、多态。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "判断题",
+      "title": "定义类使用关键字 class。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "判断题",
+      "title": "__init__ 是构造方法，创建对象时自动调用。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "判断题",
+      "title": "子类不能继承父类的私有成员。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "判断题",
+      "title": "文本文件可看作由字符组成的长字符串。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "判断题",
+      "title": "'r' 模式打开文件时，文件必须已存在。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "判断题",
+      "title": "'a' 模式打开文件，指针位于文件末尾。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "判断题",
+      "title": "write() 会自动在末尾添加换行符。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "判断题",
+      "title": "readline() 读取一行内容。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "判断题",
+      "title": "tell() 返回文件指针当前位置。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "判断题",
+      "title": "seek() 中 from 参数取值 2 表示从文件末尾开始。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "判断题",
+      "title": "读写文件时推荐使用 with 语句。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "判断题",
+      "title": "os.path.exists() 用于判断路径是否存在。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 36,
+      "type": "判断题",
+      "title": "Python错误分为语法错误和异常。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 37,
+      "type": "判断题",
+      "title": "ZeroDivisionError 表示除数为零。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 38,
+      "type": "判断题",
+      "title": "IndexError 表示字典键不存在。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 39,
+      "type": "判断题",
+      "title": "try-except 用于捕获并处理异常。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 40,
+      "type": "判断题",
+      "title": "except 后可接多个异常类型组成的元组。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 41,
+      "type": "判断题",
+      "title": "else 子句在 try 无异常时执行。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 42,
+      "type": "判断题",
+      "title": "assert 表达式为假时触发 AssertionError。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 43,
+      "type": "判断题",
+      "title": "自定义异常类通常继承 Exception。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 44,
+      "type": "判断题",
+      "title": "matplotlib 是Python常用的绘图库。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 45,
+      "type": "判断题",
+      "title": "plt.bar() 常用于绘制柱状图。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 46,
+      "type": "判断题",
+      "title": "seaborn 是基于 matplotlib 的统计绘图库。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 47,
+      "type": "判断题",
+      "title": "设置中文字体时可配置 font.sans-serif。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 48,
+      "type": "判断题",
+      "title": "观察两个变量的相关关系通常用散点图。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 49,
+      "type": "判断题",
+      "title": "观察时间变化趋势通常用折线图。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 50,
+      "type": "判断题",
+      "title": "数据可视化中相关关系等同于因果关系。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    }
+  ]
+}

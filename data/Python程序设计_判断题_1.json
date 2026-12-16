@@ -1,0 +1,557 @@
+{
+  "title": "判断题（一）",
+  "exported_at": "20261216",
+  "category": "python",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "判断题",
+      "title": "Python是一种解释型语言。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "判断题",
+      "title": "Python中单行注释以 // 开头。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "判断题",
+      "title": "同一代码块中缩进量可以不一致。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "判断题",
+      "title": "Python中Tab和空格可以随意混用缩进。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "判断题",
+      "title": "Python程序开发不需要进行需求分析。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "判断题",
+      "title": "Python的运行效率通常高于C语言。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "判断题",
+      "title": "变量命名可以以数字开头。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "判断题",
+      "title": "注释内容会被Python解释器执行。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "判断题",
+      "title": "Python变量必须先声明类型才能使用。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "判断题",
+      "title": "十六进制整数以 0o 开头。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "判断题",
+      "title": "转义字符 \\n 表示换行。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "判断题",
+      "title": "表达式 3//4 的结果为 0。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "判断题",
+      "title": "表达式 4//3 的结果为 1。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "判断题",
+      "title": "表达式 2**3**2 的结果是 64。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "判断题",
+      "title": "表达式 'abce'>'abcdef' 的结果为 True。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "判断题",
+      "title": "表达式 3 and 5 的结果为 5。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "判断题",
+      "title": "0 的布尔值为 False。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "判断题",
+      "title": "in 是身份运算符。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "判断题",
+      "title": "id() 函数返回对象的内存地址。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "判断题",
+      "title": "表达式 ~10 的结果为 -11。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "判断题",
+      "title": "input() 函数返回值一定是字符串。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "判断题",
+      "title": "print() 多个参数默认以空格分隔。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "判断题",
+      "title": "a += 1 等价于 a = a + 1。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "判断题",
+      "title": "复数型数据的虚部用 j 表示。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "判断题",
+      "title": "科学计数法中 e 前面必须有数字。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "判断题",
+      "title": "顺序结构是按代码先后顺序执行。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "判断题",
+      "title": "循环结构用于重复执行某些操作。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "判断题",
+      "title": "if 语句条件为 False 时执行其语句块。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "判断题",
+      "title": "if-elif-else 中只允许有一个 else。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "判断题",
+      "title": "嵌套 if 语句不需要注意缩进。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "判断题",
+      "title": "while 循环初始条件为假时，循环体一次也不执行。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "判断题",
+      "title": "for 循环常用于遍历序列。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "判断题",
+      "title": "range(2,10,3) 产生 2,5,8。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "判断题",
+      "title": "range() 的 step 参数默认为 1。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "判断题",
+      "title": "while 循环与 for 循环可以互相嵌套。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 36,
+      "type": "判断题",
+      "title": "break 语句用于跳出整个循环。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 37,
+      "type": "判断题",
+      "title": "continue 会跳过循环体中其后的语句。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 38,
+      "type": "判断题",
+      "title": "执行 for i in range(1,5) 时，i 会取到 5。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 39,
+      "type": "判断题",
+      "title": "条件表达式的结果通常是布尔值。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 40,
+      "type": "判断题",
+      "title": "字符串、列表、元组都是序列。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 41,
+      "type": "判断题",
+      "title": "序列的负索引从 -1 开始。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 42,
+      "type": "判断题",
+      "title": "分片的 step 参数可以为 0。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 43,
+      "type": "判断题",
+      "title": "只有类型相同的序列才能相加。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 44,
+      "type": "判断题",
+      "title": "index() 找不到元素时返回 -1。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 45,
+      "type": "判断题",
+      "title": "% 格式化中 %d 用于格式化整数。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 46,
+      "type": "判断题",
+      "title": "字符串方法如 replace() 会修改原字符串。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 47,
+      "type": "判断题",
+      "title": "'-'.join('abc') 的结果是 'a-b-c'。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 48,
+      "type": "判断题",
+      "title": "strip() 默认去除首尾空白字符。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 49,
+      "type": "判断题",
+      "title": "isalnum() 判断字符串是否只含字母和数字。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 50,
+      "type": "判断题",
+      "title": "列表的长度和内容都可变。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    }
+  ]
+}

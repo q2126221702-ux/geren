@@ -1,0 +1,657 @@
+{
+  "title": "单项选择题（一）",
+  "exported_at": "20261216",
+  "category": "python",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "单选题",
+      "title": "下列关于Python语言的描述中，正确的是（ ）",
+      "options": [
+        "Python是一种编译型语言",
+        "Python是一种解释型高级语言",
+        "Python只能用于科学计算",
+        "Python不支持跨平台"
+      ],
+      "correct_answer": "B. Python是一种解释型高级语言",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "单选题",
+      "title": "Python源程序文件的扩展名通常是（ ）",
+      "options": [
+        ".txt",
+        ".py",
+        ".cpp",
+        ".java"
+      ],
+      "correct_answer": "B. .py",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "单选题",
+      "title": "在Python中，单行注释使用的符号是（ ）",
+      "options": [
+        "//",
+        "#",
+        "/*",
+        "--"
+      ],
+      "correct_answer": "B. #",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "单选题",
+      "title": "Python中用于表示多行注释的是（ ）",
+      "options": [
+        "// ... //",
+        "/* ... */",
+        "三引号 ''' 或 \"\"\"",
+        "-- ... --"
+      ],
+      "correct_answer": "C. 三引号 ''' 或 \"\"\"",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "单选题",
+      "title": "Python通过什么来体现代码块的逻辑关系（ ）",
+      "options": [
+        "大括号 {}",
+        "缩进",
+        "分号 ;",
+        "圆括号 ()"
+      ],
+      "correct_answer": "B. 缩进",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "单选题",
+      "title": "关于Python缩进，下列说法正确的是（ ）",
+      "options": [
+        "同一代码块缩进量必须一致",
+        "缩进可以随意混用空格和Tab",
+        "缩进没有实际意义",
+        "缩进只能用Tab"
+      ],
+      "correct_answer": "A. 同一代码块缩进量必须一致",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "单选题",
+      "title": "Python语句行尾使用哪个符号表示续行（ ）",
+      "options": [
+        "\\",
+        ";",
+        ",",
+        ":"
+      ],
+      "correct_answer": "A. \\",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "单选题",
+      "title": "在 (), [], {} 中的语句换行时（ ）",
+      "options": [
+        "必须使用续行符",
+        "会被隐式连接，无须续行符",
+        "一定会语法错误",
+        "必须用分号隔开"
+      ],
+      "correct_answer": "B. 会被隐式连接，无须续行符",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "单选题",
+      "title": "Python程序开发的一般流程是（ ）",
+      "options": [
+        "编写程序→需求分析→运行程序→算法设计",
+        "需求分析→算法设计→编写程序→运行程序→编写程序文档",
+        "运行程序→编写程序→算法设计→需求分析",
+        "算法设计→需求分析→编写文档→运行程序"
+      ],
+      "correct_answer": "B. 需求分析→算法设计→编写程序→运行程序→编写程序文档",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "单选题",
+      "title": "运行Python程序本质上是执行（ ）",
+      "options": [
+        "编译器生成的机器码",
+        "Python解释器逐句解释执行",
+        "操作系统直接执行源文件",
+        "浏览器解析执行"
+      ],
+      "correct_answer": "B. Python解释器逐句解释执行",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "单选题",
+      "title": "下列关于Python特点的说法，错误的是（ ）",
+      "options": [
+        "代码可读性好",
+        "开源免费",
+        "运行效率比C语言高",
+        "跨平台"
+      ],
+      "correct_answer": "C. 运行效率比C语言高",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "单选题",
+      "title": "Python中查看所有关键字的正确方式是（ ）",
+      "options": [
+        "print(keyword)",
+        "import keyword; print(keyword.kwlist)",
+        "print(__keywords__)",
+        "import sys; print(sys.keywords)"
+      ],
+      "correct_answer": "B. import keyword; print(keyword.kwlist)",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "单选题",
+      "title": "下列标识符中，合法的是（ ）",
+      "options": [
+        "2name",
+        "class",
+        "_name2",
+        "a-b"
+      ],
+      "correct_answer": "C. _name2",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "单选题",
+      "title": "Python中每个 .py 文件都可以看作（ ）",
+      "options": [
+        "一个类",
+        "一个模块",
+        "一个函数",
+        "一个包"
+      ],
+      "correct_answer": "B. 一个模块",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "单选题",
+      "title": "包含 __init__.py 文件的目录通常被称为（ ）",
+      "options": [
+        "模块",
+        "函数",
+        "包",
+        "类"
+      ],
+      "correct_answer": "C. 包",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "单选题",
+      "title": "Python建议每行代码一般不超过多少个字符（ ）",
+      "options": [
+        "80",
+        "120",
+        "200",
+        "没有限制"
+      ],
+      "correct_answer": "A. 80",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "单选题",
+      "title": "下列变量名命名风格中，属于下划线连接的是（ ）",
+      "options": [
+        "myName",
+        "MyName",
+        "my_name",
+        "MYNAME"
+      ],
+      "correct_answer": "C. my_name",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "单选题",
+      "title": "Python中变量在赋值时（ ）",
+      "options": [
+        "必须先声明类型",
+        "必须先声明变量",
+        "无须预先声明类型，自动创建",
+        "必须写成 final 形式"
+      ],
+      "correct_answer": "C. 无须预先声明类型，自动创建",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "单选题",
+      "title": "下列关于注释的说法，正确的是（ ）",
+      "options": [
+        "注释会被解释器执行",
+        "注释用于说明代码，不参与执行",
+        "注释必须写在行首",
+        "注释不能写中文"
+      ],
+      "correct_answer": "B. 注释用于说明代码，不参与执行",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "单选题",
+      "title": "判断程序是否正确时，合理的做法是（ ）",
+      "options": [
+        "只运行一次正确即可",
+        "多设计几组数据检查",
+        "只看代码长度",
+        "不需要运行"
+      ],
+      "correct_answer": "B. 多设计几组数据检查",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "单选题",
+      "title": "下列不是Python合法标识符的是（ ）",
+      "options": [
+        "int32",
+        "40XL",
+        "self",
+        "__name__"
+      ],
+      "correct_answer": "B. 40XL",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "单选题",
+      "title": "Python中整型、浮点型、复数型分别对应（ ）",
+      "options": [
+        "int、float、complex",
+        "int、double、complex",
+        "long、float、complex",
+        "int、float、long"
+      ],
+      "correct_answer": "A. int、float、complex",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "单选题",
+      "title": "十六进制整数以前缀（ ）开头",
+      "options": [
+        "0",
+        "0x",
+        "0o",
+        "0b"
+      ],
+      "correct_answer": "B. 0x",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "单选题",
+      "title": "下列是合法浮点数字面量的是（ ）",
+      "options": [
+        "1.3e-3",
+        "e3",
+        "1e",
+        ".e3"
+      ],
+      "correct_answer": "A. 1.3e-3",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "单选题",
+      "title": "Python中布尔类型的值（首字母大写）是（ ）",
+      "options": [
+        "true / false",
+        "True / False",
+        "TRUE / FALSE",
+        "yes / no"
+      ],
+      "correct_answer": "B. True / False",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "单选题",
+      "title": "字符串 \"I'm\" 中要用转义字符表示单引号，正确的是（ ）",
+      "options": [
+        "I\\'m",
+        "I'm",
+        "I'm'",
+        "\"I'm\""
+      ],
+      "correct_answer": "A. I\\'m",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "单选题",
+      "title": "表示换行、水平制表的转义字符分别是（ ）",
+      "options": [
+        "\\n、\\t",
+        "\\r、\\b",
+        "\\v、\\a",
+        "\\f、\\b"
+      ],
+      "correct_answer": "A. \\n、\\t",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "单选题",
+      "title": "原始字符串的前缀是（ ）",
+      "options": [
+        "r 或 R",
+        "b",
+        "u",
+        "f"
+      ],
+      "correct_answer": "A. r 或 R",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "单选题",
+      "title": "表达式 3 // 4 的结果是（ ）",
+      "options": [
+        "0",
+        "0.75",
+        "1",
+        "报错"
+      ],
+      "correct_answer": "A. 0",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "单选题",
+      "title": "表达式 -3 // 4 的结果是（ ）",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "-0"
+      ],
+      "correct_answer": "A. -1",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "单选题",
+      "title": "表达式 4 // -3 的结果是（ ）",
+      "options": [
+        "-1",
+        "-2",
+        "1",
+        "2"
+      ],
+      "correct_answer": "B. -2",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "单选题",
+      "title": "表达式 2 ** 3 ** 2 的结果是（ ）",
+      "options": [
+        "64",
+        "512",
+        "16",
+        "32"
+      ],
+      "correct_answer": "B. 512",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "单选题",
+      "title": "下列运算符中优先级最高的是（ ）",
+      "options": [
+        "+",
+        "**",
+        "*",
+        "//"
+      ],
+      "correct_answer": "B. **",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "单选题",
+      "title": "设 a=5，执行 a *= 2 - 1 后，a 的值为（ ）",
+      "options": [
+        "9",
+        "11",
+        "5",
+        "10"
+      ],
+      "correct_answer": "C. 5",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "单选题",
+      "title": "表达式 'abce' > 'abcdef' 的结果是（ ）",
+      "options": [
+        "True",
+        "False",
+        "报错",
+        "None"
+      ],
+      "correct_answer": "A. True",
+      "full_score": 1
+    },
+    {
+      "sort": 36,
+      "type": "单选题",
+      "title": "表达式 3 and 5 的结果是（ ）",
+      "options": [
+        "True",
+        "3",
+        "5",
+        "1"
+      ],
+      "correct_answer": "C. 5",
+      "full_score": 1
+    },
+    {
+      "sort": 37,
+      "type": "单选题",
+      "title": "表达式 0 or 'abc' 的结果是（ ）",
+      "options": [
+        "0",
+        "False",
+        "'abc'",
+        "True"
+      ],
+      "correct_answer": "C. 'abc'",
+      "full_score": 1
+    },
+    {
+      "sort": 38,
+      "type": "单选题",
+      "title": "表达式 not 0 的结果是（ ）",
+      "options": [
+        "0",
+        "True",
+        "False",
+        "1"
+      ],
+      "correct_answer": "B. True",
+      "full_score": 1
+    },
+    {
+      "sort": 39,
+      "type": "单选题",
+      "title": "下列对象中布尔值为 False 的是（ ）",
+      "options": [
+        "0",
+        "1",
+        "'a'",
+        "[1]"
+      ],
+      "correct_answer": "A. 0",
+      "full_score": 1
+    },
+    {
+      "sort": 40,
+      "type": "单选题",
+      "title": "判断元素是否在序列中，使用的运算符是（ ）",
+      "options": [
+        "is",
+        "in",
+        "=",
+        "=="
+      ],
+      "correct_answer": "B. in",
+      "full_score": 1
+    },
+    {
+      "sort": 41,
+      "type": "单选题",
+      "title": "判断两个变量是否指向同一内存对象，使用（ ）",
+      "options": [
+        "==",
+        "is",
+        "in",
+        "!="
+      ],
+      "correct_answer": "B. is",
+      "full_score": 1
+    },
+    {
+      "sort": 42,
+      "type": "单选题",
+      "title": "返回对象内存地址的内置函数是（ ）",
+      "options": [
+        "id()",
+        "type()",
+        "len()",
+        "hash()"
+      ],
+      "correct_answer": "A. id()",
+      "full_score": 1
+    },
+    {
+      "sort": 43,
+      "type": "单选题",
+      "title": "Python小整数对象池的范围是（ ）",
+      "options": [
+        "[-5, 256]",
+        "[0, 100]",
+        "[-10, 10]",
+        "[0, 255]"
+      ],
+      "correct_answer": "A. [-5, 256]",
+      "full_score": 1
+    },
+    {
+      "sort": 44,
+      "type": "单选题",
+      "title": "表达式 ~10 的结果是（ ）",
+      "options": [
+        "-10",
+        "-11",
+        "11",
+        "10"
+      ],
+      "correct_answer": "B. -11",
+      "full_score": 1
+    },
+    {
+      "sort": 45,
+      "type": "单选题",
+      "title": "表达式 ~-10 的结果是（ ）",
+      "options": [
+        "10",
+        "9",
+        "-9",
+        "-10"
+      ],
+      "correct_answer": "B. 9",
+      "full_score": 1
+    },
+    {
+      "sort": 46,
+      "type": "单选题",
+      "title": "表达式 5 & 3 的结果是（ ）",
+      "options": [
+        "1",
+        "3",
+        "7",
+        "6"
+      ],
+      "correct_answer": "A. 1",
+      "full_score": 1
+    },
+    {
+      "sort": 47,
+      "type": "单选题",
+      "title": "表达式 5 | 3 的结果是（ ）",
+      "options": [
+        "1",
+        "7",
+        "3",
+        "6"
+      ],
+      "correct_answer": "B. 7",
+      "full_score": 1
+    },
+    {
+      "sort": 48,
+      "type": "单选题",
+      "title": "表达式 6 ^ 3 的结果是（ ）",
+      "options": [
+        "5",
+        "7",
+        "2",
+        "1"
+      ],
+      "correct_answer": "A. 5",
+      "full_score": 1
+    },
+    {
+      "sort": 49,
+      "type": "单选题",
+      "title": "input() 函数返回的数据类型是（ ）",
+      "options": [
+        "int",
+        "str",
+        "float",
+        "视输入而定"
+      ],
+      "correct_answer": "B. str",
+      "full_score": 1
+    },
+    {
+      "sort": 50,
+      "type": "单选题",
+      "title": "要把 input() 的输入当作整数使用，正确写法是（ ）",
+      "options": [
+        "int(input())",
+        "input(int)",
+        "str(input())",
+        "float int(input)"
+      ],
+      "correct_answer": "A. int(input())",
+      "full_score": 1
+    }
+  ]
+}

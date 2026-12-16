@@ -1,0 +1,657 @@
+{
+  "title": "多项选择题（二）",
+  "exported_at": "20261216",
+  "category": "python",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "多选题",
+      "title": "关于字典复制，下列说法正确的有（ ）",
+      "options": [
+        "直接赋值共享引用",
+        "copy()为浅复制",
+        "deepcopy()为深复制",
+        "copy()为深复制"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "多选题",
+      "title": "字典的常用方法有（ ）",
+      "options": [
+        "keys()",
+        "values()",
+        "items()",
+        "update()"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "多选题",
+      "title": "关于元组，下列说法正确的有（ ）",
+      "options": [
+        "不可变",
+        "用圆括号",
+        "单元素须加逗号",
+        "可随意增删改"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "多选题",
+      "title": "关于集合，下列说法正确的有（ ）",
+      "options": [
+        "元素不重复",
+        "无序",
+        "空集合用set()",
+        "{}是空集合"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "多选题",
+      "title": "下列是合法集合运算符合法用法的是（ ）",
+      "options": [
+        "& 交集",
+        "| 并集",
+        "- 差集",
+        "^ 对称差"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "多选题",
+      "title": "集合的增删方法包括（ ）",
+      "options": [
+        "add()",
+        "update()",
+        "remove()",
+        "discard()"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "多选题",
+      "title": "关于remove()与discard()，下列说法正确的有（ ）",
+      "options": [
+        "remove删除指定元素",
+        "元素不存在时remove报错",
+        "discard元素不存在不报错",
+        "两者完全相同"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "多选题",
+      "title": "下列函数中可用于组合数据类型的有（ ）",
+      "options": [
+        "list()",
+        "tuple()",
+        "dict()",
+        "set()"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "多选题",
+      "title": "关于函数，下列说法正确的有（ ）",
+      "options": [
+        "用def定义",
+        "调用时才执行",
+        "可提高代码复用",
+        "定义时必须带参数"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "多选题",
+      "title": "关于return语句，下列说法正确的有（ ）",
+      "options": [
+        "用于返回值",
+        "无return返回None",
+        "可返回多个值",
+        "返回多个值是列表"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "多选题",
+      "title": "关于形参与实参，下列说法正确的有（ ）",
+      "options": [
+        "定义时是形参",
+        "调用时是实参",
+        "位置参数须顺序一致",
+        "实参个数一定等于形参"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "多选题",
+      "title": "Python函数的参数类型包括（ ）",
+      "options": [
+        "位置参数",
+        "默认参数",
+        "关键字参数",
+        "可变参数"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "多选题",
+      "title": "关于默认参数，下列说法正确的有（ ）",
+      "options": [
+        "须放在参数列表最后",
+        "只在定义时初始化一次",
+        "不宜用可变对象作默认值",
+        "可以放在任意位置"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "多选题",
+      "title": "关于可变参数，下列说法正确的有（ ）",
+      "options": [
+        "*args接收元组",
+        "**kwargs接收字典",
+        "*args可接收多个位置参数",
+        "**kwargs接收位置参数"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "多选题",
+      "title": "关于参数传递，下列说法正确的有（ ）",
+      "options": [
+        "不可变类型修改不影响实参",
+        "可变类型修改元素影响实参",
+        "列表作参数可能改变实参",
+        "字符串作参数会改变实参"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "多选题",
+      "title": "关于作用域，下列说法正确的有（ ）",
+      "options": [
+        "函数内变量默认是局部变量",
+        "函数外变量是全局变量",
+        "不同函数同名局部变量互不影响",
+        "局部变量函数外可访问"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "多选题",
+      "title": "关于global与nonlocal，下列说法正确的有（ ）",
+      "options": [
+        "global修改全局变量",
+        "nonlocal修改外层非全局变量",
+        "global声明时不能赋值",
+        "nonlocal可修改全局变量"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "多选题",
+      "title": "关于递归函数，下列说法正确的有（ ）",
+      "options": [
+        "函数调用自身",
+        "必须有终止条件",
+        "无终止条件会无限递归",
+        "递归不能有返回值"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "多选题",
+      "title": "关于lambda匿名函数，下列说法正确的有（ ）",
+      "options": [
+        "用lambda定义",
+        "通常返回一个表达式",
+        "可作sort的key",
+        "必须有函数名"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "多选题",
+      "title": "导入模块的方式包括（ ）",
+      "options": [
+        "import 模块名",
+        "from 模块名 import 函数",
+        "from 模块名 import *",
+        "load 模块名"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "多选题",
+      "title": "关于模块，下列说法正确的有（ ）",
+      "options": [
+        "每个.py文件是模块",
+        "模块名即文件名",
+        "可避免命名冲突",
+        "包是含__init__.py的目录"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "多选题",
+      "title": "关于__name__属性，下列说法正确的有（ ）",
+      "options": [
+        "直接运行时为'__main__'",
+        "被导入时为模块名",
+        "常用于程序入口判断",
+        "永远是'__main__'"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "多选题",
+      "title": "下列标准库模块与其用途对应正确的有（ ）",
+      "options": [
+        "math 数学运算",
+        "os 操作系统接口",
+        "turtle 绘图",
+        "jieba 绘图"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "多选题",
+      "title": "面向对象的基本特征包括（ ）",
+      "options": [
+        "封装",
+        "继承",
+        "多态",
+        "过程"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "多选题",
+      "title": "关于类与对象，下列说法正确的有（ ）",
+      "options": [
+        "类是对象的抽象",
+        "对象是类的实例",
+        "用class定义类",
+        "对象不能有自己的属性"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "多选题",
+      "title": "关于构造与析构方法，下列说法正确的有（ ）",
+      "options": [
+        "__init__为构造方法",
+        "__del__为析构方法",
+        "__init__创建对象时自动调用",
+        "__init__需手动调用"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "多选题",
+      "title": "关于方法，下列说法正确的有（ ）",
+      "options": [
+        "实例方法首参为self",
+        "@classmethod标识类方法",
+        "@staticmethod标识静态方法",
+        "静态方法必须有self"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "多选题",
+      "title": "文件打开模式中所代表的含义，对应正确的有（ ）",
+      "options": [
+        "r 只读",
+        "w 只写（覆盖）",
+        "a 追加",
+        "b 二进制"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "多选题",
+      "title": "下列以二进制方式打开的模式有（ ）",
+      "options": [
+        "rb",
+        "wb",
+        "ab",
+        "rt"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "多选题",
+      "title": "下列用于读文件的方法有（ ）",
+      "options": [
+        "read()",
+        "readline()",
+        "readlines()",
+        "write()"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "多选题",
+      "title": "下列用于写文件的方法有（ ）",
+      "options": [
+        "write()",
+        "writelines()",
+        "read()",
+        "flush()"
+      ],
+      "correct_answer": "0,1,3",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "多选题",
+      "title": "关于with语句，下列说法正确的有（ ）",
+      "options": [
+        "自动管理资源",
+        "离开代码块自动关闭文件",
+        "推荐用于文件读写",
+        "会导致文件无法关闭"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "多选题",
+      "title": "关于文件指针，下列说法正确的有（ ）",
+      "options": [
+        "tell()返回当前位置",
+        "seek()移动指针",
+        "from=2表示文件末尾",
+        "from=1表示文件末尾"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "多选题",
+      "title": "关于write()与writelines()，下列说法正确的有（ ）",
+      "options": [
+        "write写字符串",
+        "writelines写字符串序列",
+        "都不自动加换行",
+        "都会自动加换行"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "多选题",
+      "title": "下列os模块函数与其功能对应正确的有（ ）",
+      "options": [
+        "rename 重命名",
+        "remove 删除文件",
+        "mkdir 建目录",
+        "getcwd 获取当前目录"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 36,
+      "type": "多选题",
+      "title": "下列shutil模块函数与其功能对应正确的有（ ）",
+      "options": [
+        "copy 复制",
+        "copytree 递归复制目录",
+        "rmtree 递归删除",
+        "move 移动"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 37,
+      "type": "多选题",
+      "title": "关于中文分词库jieba，下列说法正确的有（ ）",
+      "options": [
+        "是第三方库",
+        "lcut()返回列表",
+        "cut()可分词",
+        "属于标准库"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 38,
+      "type": "多选题",
+      "title": "Python中常见的内置异常有（ ）",
+      "options": [
+        "TypeError",
+        "ValueError",
+        "IndexError",
+        "HappyError"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 39,
+      "type": "多选题",
+      "title": "下列异常与其原因对应正确的有（ ）",
+      "options": [
+        "ZeroDivisionError 除数为0",
+        "NameError 未定义变量",
+        "KeyError 键不存在",
+        "IndexError 键不存在"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 40,
+      "type": "多选题",
+      "title": "关于try-except，下列说法正确的有（ ）",
+      "options": [
+        "捕获并处理异常",
+        "可有多个except",
+        "先子类后父类",
+        "except写在try之前"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 41,
+      "type": "多选题",
+      "title": "关于else与finally，下列说法正确的有（ ）",
+      "options": [
+        "else在无异常时执行",
+        "finally总会执行",
+        "finally常用于清理资源",
+        "else总会执行"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 42,
+      "type": "多选题",
+      "title": "关于raise语句，下列说法正确的有（ ）",
+      "options": [
+        "主动抛出异常",
+        "可只带异常类型",
+        "可单独使用重新引发",
+        "不能抛自定义异常"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 43,
+      "type": "多选题",
+      "title": "关于assert断言，下列说法正确的有（ ）",
+      "options": [
+        "表达式为假触发AssertionError",
+        "可带错误信息",
+        "用于验证约束条件",
+        "用于捕获异常"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 44,
+      "type": "多选题",
+      "title": "自定义异常类通常需要（ ）",
+      "options": [
+        "继承Exception",
+        "可定义__init__",
+        "可定义__str__",
+        "必须继承int"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 45,
+      "type": "多选题",
+      "title": "下列结构顺序合法的有（ ）",
+      "options": [
+        "try-except",
+        "try-except-else",
+        "try-except-finally",
+        "try-else-except"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 46,
+      "type": "多选题",
+      "title": "Python数据可视化常用库包括（ ）",
+      "options": [
+        "matplotlib",
+        "seaborn",
+        "pandas",
+        "jieba"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 47,
+      "type": "多选题",
+      "title": "matplotlib中常用函数包括（ ）",
+      "options": [
+        "plt.plot()",
+        "plt.title()",
+        "plt.xlabel()",
+        "plt.show()"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 48,
+      "type": "多选题",
+      "title": "关于图表选型，下列说法正确的有（ ）",
+      "options": [
+        "看趋势用折线图",
+        "比较大小用柱状图",
+        "看占比用饼图",
+        "看相关关系用散点图"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 49,
+      "type": "多选题",
+      "title": "配置中文显示时常涉及（ ）",
+      "options": [
+        "font.sans-serif设为中文字体",
+        "axes.unicode_minus=False",
+        "解决负号显示",
+        "必须安装matplotlib"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 50,
+      "type": "多选题",
+      "title": "关于数据可视化，下列说法正确的有（ ）",
+      "options": [
+        "图表应有标题",
+        "坐标轴应标明名称单位",
+        "应标注数据来源",
+        "相关不等于因果"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    }
+  ]
+}
