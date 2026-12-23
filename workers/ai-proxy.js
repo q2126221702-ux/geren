@@ -93,36 +93,75 @@ function normalizePayload(payload) {
   payload.max_tokens = Math.max(want, 256);
 }
 
-async function forwardToZhipu(payload, apiKey, cors) {
-  let upstream;
+const MAX_UPSTREAM_ATTEMPTS = 3;
+const UPSTREAM_TIMEOUT_MS = 30000;
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function retryDelay(attempt) {
+  // 1302 账户限速、1305 平台过载或超时：退避后重试，避免立即高频重试
+  const base = attempt === 1 ? 1000 : 2500;
+  const jitter = Math.floor(Math.random() * (attempt === 1 ? 500 : 900));
+  return base + jitter;
+}
+
+function isRetryableUpstream(status, bodyText) {
+  if (status >= 500 && status <= 599) return true;
+  if (status !== 429) return false;
   try {
-    upstream = await fetch(UPSTREAM, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Authorization: `Bearer ${apiKey}`,
-      },
-      body: JSON.stringify(payload),
-      signal: AbortSignal.timeout(35000),
-    });
-  } catch (err) {
-    if (err && err.name === 'TimeoutError') {
-      return json({ error: { message: '智谱 API 响应超时，请稍后再试' } }, 504, cors);
+    const parsed = JSON.parse(bodyText);
+    const code = String(parsed?.error?.code ?? parsed?.code ?? '');
+    return code === '1302' || code === '1305';
+  } catch {
+    return false;
+  }
+}
+
+async function forwardToZhipu(payload, apiKey, cors) {
+  for (let attempt = 1; attempt <= MAX_UPSTREAM_ATTEMPTS; attempt++) {
+    let upstream;
+    try {
+      upstream = await fetch(UPSTREAM, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${apiKey}`,
+        },
+        body: JSON.stringify(payload),
+        signal: AbortSignal.timeout(UPSTREAM_TIMEOUT_MS),
+      });
+    } catch (err) {
+      if (attempt < MAX_UPSTREAM_ATTEMPTS) {
+        await sleep(retryDelay(attempt));
+        continue;
+      }
+      const timedOut = Boolean(err && (err.name === 'TimeoutError' || err.name === 'AbortError'));
+      return json(
+        { error: { message: timedOut ? '智谱 API 响应超时，请稍后再试' : '无法连接智谱 API 上游' } },
+        timedOut ? 504 : 502,
+        cors
+      );
     }
-    return json({ error: { message: '无法连接智谱 API 上游' } }, 502, cors);
+
+    const resHeaders = new Headers(cors);
+    const ct = upstream.headers.get('Content-Type');
+    if (ct) resHeaders.set('Content-Type', ct);
+
+    if (upstream.ok && payload.stream === true && upstream.body) {
+      return new Response(upstream.body, { status: upstream.status, headers: resHeaders });
+    }
+
+    const body = await upstream.text();
+    if (!upstream.ok && attempt < MAX_UPSTREAM_ATTEMPTS && isRetryableUpstream(upstream.status, body)) {
+      await sleep(retryDelay(attempt));
+      continue;
+    }
+    if (!ct) resHeaders.set('Content-Type', 'application/json');
+    return new Response(body, { status: upstream.status, headers: resHeaders });
   }
-
-  const resHeaders = new Headers(cors);
-  const ct = upstream.headers.get('Content-Type');
-  if (ct) resHeaders.set('Content-Type', ct);
-
-  if (payload.stream === true && upstream.ok && upstream.body) {
-    return new Response(upstream.body, { status: upstream.status, headers: resHeaders });
-  }
-
-  const body = await upstream.text();
-  if (!ct) resHeaders.set('Content-Type', 'application/json');
-  return new Response(body, { status: upstream.status, headers: resHeaders });
+  return json({ error: { message: '智谱 API 暂时繁忙，请稍后重试' } }, 502, cors);
 }
 
 function resolveAllowedOrigin(request) {

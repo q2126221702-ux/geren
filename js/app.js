@@ -13,6 +13,7 @@
     submitted: false,
     aiCache: {},
     aiScoreCache: {},
+    aiExplainErrors: {},
     lastResult: null,
     aiExplainLoading: false,
     aiAnalysisLoading: false,
@@ -1899,6 +1900,7 @@
     state.submitted = false;
     state.aiCache = {};
     state.aiScoreCache = {};
+    state.aiExplainErrors = {};
     state.lastResult = null;
     state.wrongDrillMode = false;
     if (!options.preserveWrongBookDrill) {
@@ -2511,7 +2513,8 @@
     let aiBlock = '';
     if (review && window.QuizAI) {
       const cached = state.aiCache[idx];
-      const showOutput = Boolean(cached || state.aiExplainLoading);
+      const explainError = state.aiExplainErrors[idx] || '';
+      const showOutput = Boolean(cached || explainError || state.aiExplainLoading);
       const scoreBadge = formatAiScoreBadge(idx);
       aiBlock = `
         <div class="mt-4 pt-4 border-t border-gray-100">
@@ -2519,7 +2522,7 @@
             ${escapeHtml(aiExplainButtonLabel(q, idx))}
           </button>
           ${scoreBadge}
-          <div id="ai-explain-output" class="${showOutput ? 'ai-output mt-3 text-sm text-gray-700 bg-violet-50 rounded-lg p-4 border border-violet-100' : 'hidden'}">${cached ? QuizAI.formatAiHtml(cached) : ''}</div>
+          <div id="ai-explain-output" class="${showOutput ? 'ai-output mt-3 text-sm text-gray-700 bg-violet-50 rounded-lg p-4 border border-violet-100' : 'hidden'}">${explainError ? `<span class="text-red-600">${escapeHtml(explainError)}</span>` : cached ? QuizAI.formatAiHtml(cached) : ''}</div>
         </div>`;
     }
 
@@ -3148,6 +3151,7 @@
     const maxScore = QuizAI.getSelfGradeMaxScore(q);
     state.aiExplainLoading = true;
     delete state.aiScoreCache[idx];
+    delete state.aiExplainErrors[idx];
     renderQuestion();
 
     let outputEl = $('question-container').querySelector('#ai-explain-output');
@@ -3178,8 +3182,9 @@
       applyAiExplainResult(idx, result, outputEl);
       updateAiScoreBadgeDom(idx);
     } catch (err) {
+      state.aiExplainErrors[idx] = String(err?.message || err || 'AI 解析失败，请稍后重试');
       if (outputEl) {
-        outputEl.innerHTML = `<span class="text-red-600">${escapeHtml(err.message)}</span>`;
+        outputEl.innerHTML = `<span class="text-red-600">${escapeHtml(state.aiExplainErrors[idx])}</span>`;
       }
     } finally {
       state.aiExplainLoading = false;
