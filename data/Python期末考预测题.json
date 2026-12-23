@@ -98,7 +98,7 @@
     {
       "sort": 8,
       "type": "单选题",
-      "title": "同上，s.find('g') 的结果是（ ）",
+      "title": "s='programming'，s.find('g') 的结果是（ ）",
       "options": [
         "3",
         "4",
