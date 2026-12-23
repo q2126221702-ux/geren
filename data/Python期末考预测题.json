@@ -202,7 +202,7 @@
     {
       "sort": 16,
       "type": "单选题",
-      "title": "f=lambda a,b=2: a**b，f(3) 是（ ）",
+      "title": "已知匿名函数 f = lambda a, b=2: a ** b，则调用 f(3) 的结果是（ ）",
       "options": [
         "6",
         "9",
