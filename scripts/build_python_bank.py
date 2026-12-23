@@ -64,6 +64,17 @@ FILL_ANSWERS = {
     98: ("负号", None), 99: ("饼图", None), 100: ("heatmap()", None),
 }
 
+# 答案勘误（原 docx 手册笔误，已与题库/课件核对）
+SINGLE_ANSWER_FIXES = {
+    136: "A",  # 任意多个位置参数 -> *
+    137: "B",  # 任意多个关键字参数 -> **
+    139: "B",  # global 声明时不能同时赋值
+}
+JUDGE_FLAG_FIXES = {
+    83: "√",   # seek(offset, 2) 表示从文件末尾开始
+    88: "×",   # 字典键不存在抛 KeyError，不是 IndexError
+}
+
 
 def load_paragraphs(docx_path: Path):
     doc = Document(str(docx_path))
@@ -105,6 +116,8 @@ def parse_choice(paras, start: int, end: int, expect_single: bool):
         if len(markers) != 1:
             raise SystemExit(f"[FATAL] 第{num}题答案标记异常: {markers}")
         ans = markers[0]
+        if expect_single:
+            ans = SINGLE_ANSWER_FIXES.get(num, ans)
         if expect_single and len(ans) != 1:
             raise SystemExit(f"[FATAL] 单选题第{num}题答案为 {ans}")
         if not expect_single and len(ans) < 2:
@@ -156,6 +169,7 @@ def parse_judge(paras, start: int, end: int):
         if not m:
             raise SystemExit(f"[FATAL] 判断题解析失败，段落 {i}: {s[:80]!r}")
         num, stem, flag = int(m.group(1)), m.group(2).strip(), m.group(3)
+        flag = JUDGE_FLAG_FIXES.get(num, flag)
         result.append(
             {
                 "num": num,
@@ -246,6 +260,9 @@ def parse_comprehensive(paras, start: int):
                         prompt_lines.append(t)
         title = "\n".join(prompt_lines).strip()
         ref = "\n\n".join(f"【{i + 1}】{a}" for i, a in enumerate(answers))
+        if k == 4:
+            # 综合题五第(2)小题代码为 plt.____(x, y)，空白处应填 bar
+            ref = ref.replace("【4】plt.bar(x, y)", "【4】bar")
         result.append(
             {
                 "num": k + 1,
@@ -374,6 +391,25 @@ def main():
                 {"id": qid, "title": title, "file": filename, "count": len(group), "category": "python"}
             )
             type_banks.append((qid, title, len(group), filename))
+
+    # 独立预测卷若已存在，一并保留在 manifest 中（排在 5 套综合试卷之后）
+    predict_path = DATA / "Python期末考预测题.json"
+    if predict_path.exists():
+        try:
+            predict_count = len(json.loads(predict_path.read_text(encoding="utf-8")).get("questions", []))
+        except Exception:
+            predict_count = 0
+        if predict_count:
+            manifest_entries.insert(
+                1,
+                {
+                    "id": "py_predict",
+                    "title": "Python 期末考预测题",
+                    "file": "Python期末考预测题.json",
+                    "count": predict_count,
+                    "category": "python",
+                },
+            )
 
     manifest = {
         "quizzes": manifest_entries,

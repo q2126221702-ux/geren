@@ -1,0 +1,683 @@
+{
+  "title": "Python 期末考预测题",
+  "exported_at": "20261223",
+  "category": "python",
+  "source": "Python 期末考预测题.md",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "单选题",
+      "title": "-7 // 2 的结果是（ ）",
+      "options": [
+        "-3",
+        "-4",
+        "3",
+        "-3.5"
+      ],
+      "correct_answer": "B. -4",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "单选题",
+      "title": "-7 % 3 的结果是（ ）",
+      "options": [
+        "-1",
+        "1",
+        "2",
+        "-2"
+      ],
+      "correct_answer": "C. 2",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "单选题",
+      "title": "2 ** 2 ** 3 的结果是（ ）",
+      "options": [
+        "64",
+        "256",
+        "12",
+        "32"
+      ],
+      "correct_answer": "B. 256",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "单选题",
+      "title": "0 or [] or 'x' 的结果是（ ）",
+      "options": [
+        "True",
+        "0",
+        "[]",
+        "'x'"
+      ],
+      "correct_answer": "D. 'x'",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "单选题",
+      "title": "5 and 0 or 7 的结果是（ ）",
+      "options": [
+        "5",
+        "0",
+        "7",
+        "True"
+      ],
+      "correct_answer": "C. 7",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "单选题",
+      "title": "下列不能作变量名的是（ ）",
+      "options": [
+        "true",
+        "None",
+        "_if",
+        "Class"
+      ],
+      "correct_answer": "B. None",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "单选题",
+      "title": "s='programming'，s[2:7] 是（ ）",
+      "options": [
+        "'rogra'",
+        "'ogram'",
+        "'ogra'",
+        "'rogram'"
+      ],
+      "correct_answer": "B. 'ogram'",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "单选题",
+      "title": "同上，s.find('g') 的结果是（ ）",
+      "options": [
+        "3",
+        "4",
+        "10",
+        "-1"
+      ],
+      "correct_answer": "A. 3",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "单选题",
+      "title": "x=[1,2,3]; x[1:2]=[7,8] 后 x 是（ ）",
+      "options": [
+        "[1,7,8,3]",
+        "[7,8,3]",
+        "[1,[7,8],3]",
+        "[1,7,8]"
+      ],
+      "correct_answer": "A. [1,7,8,3]",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "单选题",
+      "title": "list(range(10,0,-3)) 是（ ）",
+      "options": [
+        "[10,7,4,1]",
+        "[10,7,4]",
+        "[10,7,4,1,-2]",
+        "[]"
+      ],
+      "correct_answer": "A. [10,7,4,1]",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "单选题",
+      "title": "'a,b,,c'.split(',') 的结果有几个元素（ ）",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct_answer": "B. 4",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "单选题",
+      "title": "len({1,2,2,3} | {3,4}) 是（ ）",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correct_answer": "A. 4",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "单选题",
+      "title": "删除集合中可能不存在的元素且不报错，用（ ）",
+      "options": [
+        "remove",
+        "pop",
+        "discard",
+        "del"
+      ],
+      "correct_answer": "C. discard",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "单选题",
+      "title": "下列写法会语法错误的是（ ）",
+      "options": [
+        "def f(a,b=1)",
+        "def f(a=1,b)",
+        "def f(*a)",
+        "def f(a,**k)"
+      ],
+      "correct_answer": "B. def f(a=1,b)",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "单选题",
+      "title": "函数内写 n=20（无 global），函数外的 n=10 调用后为（ ）",
+      "options": [
+        "10",
+        "20",
+        "30",
+        "报错"
+      ],
+      "correct_answer": "A. 10",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "单选题",
+      "title": "f=lambda a,b=2: a**b，f(3) 是（ ）",
+      "options": [
+        "6",
+        "9",
+        "8",
+        "报错"
+      ],
+      "correct_answer": "B. 9",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "多选题",
+      "title": "结果为 True 的有（ ）",
+      "options": [
+        "3//2==1",
+        "-3//2==-2",
+        "'Z'<'a'",
+        "[]==False"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "多选题",
+      "title": "合法标识符有（ ）",
+      "options": [
+        "_a1",
+        "姓名",
+        "a-b",
+        "for_"
+      ],
+      "correct_answer": "0,1,3",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "多选题",
+      "title": "会改变原列表 x 的有（ ）",
+      "options": [
+        "x.reverse()",
+        "sorted(x)",
+        "x.pop()",
+        "x+[1]"
+      ],
+      "correct_answer": "0,2",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "多选题",
+      "title": "能得到 'cba' 的有（ ）",
+      "options": [
+        "'abc'[::-1]",
+        "'abc'[2::-1]",
+        "''.join(['c','b','a'])",
+        "'abc'[-1:0:-1]"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "多选题",
+      "title": "可作字典键的有（ ）",
+      "options": [
+        "1",
+        "'a'",
+        "(1,2)",
+        "[1,2]"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "多选题",
+      "title": "关于 def f(a, b=2, *c)，正确的有（ ）",
+      "options": [
+        "f(1) 合法",
+        "f(1,3,5,7) 中 c 为 (5,7)",
+        "f() 合法",
+        "f(b=1,a=0) 合法"
+      ],
+      "correct_answer": "0,1,3",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "判断题",
+      "title": "True 是关键字。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "判断题",
+      "title": "range(0,5) 包含 5。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "判断题",
+      "title": "3 or 0 的结果是 3。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "判断题",
+      "title": "元组可以用 + 连接。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "判断题",
+      "title": "列表和字符串可以直接相加。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "判断题",
+      "title": "list.sort() 的返回值是排好序的列表。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "判断题",
+      "title": "pop() 不带参数时删除最后一个元素。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "判断题",
+      "title": "{} 创建的是空字典。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "判断题",
+      "title": "集合支持用下标访问元素。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "判断题",
+      "title": "嵌套循环中 break 会跳出所有层。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "判断题",
+      "title": "函数可以没有参数，也可以没有 return。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "判断题",
+      "title": "形参属于局部变量。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "判断题",
+      "title": "可变类型作实参时，函数内修改其元素会影响实参。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 36,
+      "type": "判断题",
+      "title": "lambda 函数体可以写多条语句。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 37,
+      "type": "判断题",
+      "title": "strip() 能删除字符串中间的空格。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 38,
+      "type": "填空题(客观)",
+      "title": "查看关键字列表：print(keyword.____)",
+      "options": [
+        ""
+      ],
+      "correct_answer": "kwlist",
+      "full_score": 1
+    },
+    {
+      "sort": 39,
+      "type": "填空题(客观)",
+      "title": "7 / 7 的结果是____",
+      "options": [
+        ""
+      ],
+      "correct_answer": "1.0",
+      "full_score": 1
+    },
+    {
+      "sort": 40,
+      "type": "填空题(客观)",
+      "title": "not 5 > 3 or 2 的结果是____",
+      "options": [
+        ""
+      ],
+      "correct_answer": "2",
+      "full_score": 1
+    },
+    {
+      "sort": 41,
+      "type": "填空题(客观)",
+      "title": "'programming'.count('m') 是____",
+      "options": [
+        ""
+      ],
+      "correct_answer": "2",
+      "full_score": 1
+    },
+    {
+      "sort": 42,
+      "type": "填空题(客观)",
+      "title": "len('Hello' * 3) 是____",
+      "options": [
+        ""
+      ],
+      "correct_answer": "15",
+      "full_score": 1
+    },
+    {
+      "sort": 43,
+      "type": "填空题(客观)",
+      "title": "[1,2]+[3] 的结果是____",
+      "options": [
+        ""
+      ],
+      "correct_answer": "[1,2,3]",
+      "full_score": 1
+    },
+    {
+      "sort": 44,
+      "type": "填空题(客观)",
+      "title": "d={'a':1}; d.get('b',5) 返回____",
+      "options": [
+        ""
+      ],
+      "correct_answer": "5",
+      "full_score": 1
+    },
+    {
+      "sort": 45,
+      "type": "填空题(客观)",
+      "title": "按长度给列表 w 排序：w.sort(key=____)",
+      "options": [
+        ""
+      ],
+      "correct_answer": "len",
+      "full_score": 1
+    },
+    {
+      "sort": 46,
+      "type": "填空题(客观)",
+      "title": "a=[1,2]; a.append([3]); len(a) 是____",
+      "options": [
+        ""
+      ],
+      "correct_answer": "3",
+      "full_score": 1
+    },
+    {
+      "sort": 47,
+      "type": "填空题(客观)",
+      "title": "匿名函数用关键字____定义",
+      "options": [
+        ""
+      ],
+      "correct_answer": "lambda",
+      "full_score": 1
+    },
+    {
+      "sort": 48,
+      "type": "填空题(客观)",
+      "title": "def f(*a): return len(a)，f(1,2,3) 返回____",
+      "options": [
+        ""
+      ],
+      "correct_answer": "3",
+      "full_score": 1
+    },
+    {
+      "sort": 49,
+      "type": "填空题(客观)",
+      "title": "查看函数默认参数值的属性是____",
+      "options": [
+        ""
+      ],
+      "correct_answer": "__defaults__",
+      "full_score": 1
+    },
+    {
+      "sort": 50,
+      "type": "问答题",
+      "title": "列表、元组、集合的区别？",
+      "options": [],
+      "correct_answer": "列表有序可变；元组有序不可变；集合无序且元素不重复。",
+      "full_score": 0
+    },
+    {
+      "sort": 51,
+      "type": "问答题",
+      "title": "sort() 与 sorted() 的区别？",
+      "options": [],
+      "correct_answer": "sort 原地排序、返回 None；sorted 返回新列表、原对象不变。",
+      "full_score": 0
+    },
+    {
+      "sort": 52,
+      "type": "问答题",
+      "title": "局部变量与全局变量？",
+      "options": [],
+      "correct_answer": "局部变量在函数内定义、只在函数内有效；全局变量在函数外定义，函数内修改要用 global。",
+      "full_score": 0
+    },
+    {
+      "sort": 53,
+      "type": "问答题",
+      "title": "递归需要什么条件？",
+      "options": [],
+      "correct_answer": "调用自身、有终止条件、每次调用都向终止条件靠近。",
+      "full_score": 0
+    },
+    {
+      "sort": 54,
+      "type": "问答题",
+      "title": "变量命名规则？",
+      "options": [],
+      "correct_answer": "只含字母、数字、下划线；不能以数字开头；区分大小写；不能用关键字。",
+      "full_score": 0
+    },
+    {
+      "sort": 55,
+      "type": "问答题",
+      "title": "下列代码中 A、B、C、D 四段各有一处错误，请分别指出并改正：\n\n# A\ndef add(a=0, b):\n    return a + b\n\n# B\ndef add(a, b):\n    s = a + b\nprint(add(1, 2))\n\n# C\ncnt = 0\ndef inc():\n    cnt += 1\ninc()\n\n# D\ndef total(n):\n    return n + total(n - 1)",
+      "options": [],
+      "correct_answer": "A：默认参数不能在有默认值的参数前面，改为 def add(a, b=0):；\nB：函数缺少 return，在函数末尾加 return s；\nC：函数内修改全局变量需先声明 global cnt；\nD：递归缺少终止条件，在函数开头加 if n == 0: return 0。",
+      "full_score": 0
+    },
+    {
+      "sort": 56,
+      "type": "问答题",
+      "title": "编写下列函数（按可能性排列）：\n1. 判断素数的函数 is_prime(n)，并列出 100 以内的素数。\n2. 求斐波那契第 n 项的函数 fib(n)。\n3. 计算 1! + 2! + ... + 10!。\n4. 返回列表偶数之和的函数 even_sum(lst)。\n5. 任意个数求平均值的函数 avg(*args)（无参数时返回 0）。\n6. 判断回文的函数 is_pal(s)。",
+      "options": [],
+      "correct_answer": "# 1. 列出 100 以内的素数\ndef is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, n):\n        if n % i == 0:\n            return False\n    return True\n\nprint([i for i in range(2, 101) if is_prime(i)])\n\n# 2. 斐波那契第 n 项\ndef fib(n):\n    if n <= 2:\n        return 1\n    return fib(n - 1) + fib(n - 2)\n\n# 3. 1!+2!+...+10!\ndef fac(n):\n    r = 1\n    for i in range(1, n + 1):\n        r *= i\n    return r\n\nprint(sum(fac(i) for i in range(1, 11)))\n\n# 4. 返回偶数之和\ndef even_sum(lst):\n    s = 0\n    for x in lst:\n        if x % 2 == 0:\n            s += x\n    return s\n\n# 5. 任意个数求平均值\ndef avg(*args):\n    if len(args) == 0:\n        return 0\n    return sum(args) / len(args)\n\n# 6. 判断回文\ndef is_pal(s):\n    return s == s[::-1]",
+      "full_score": 0
+    },
+    {
+      "sort": 57,
+      "type": "问答题",
+      "title": "下列代码想计算列表 [1, 2, 3] 的累加和，但结果不正确，请指出错误并改正：\n\nfor x in [1, 2, 3]:\n    s = 0\n    s += x\nprint(s)",
+      "options": [],
+      "correct_answer": "错误：s = 0 写在循环内，每轮循环都会把 s 重置为 0，最后得到 3 而不是 6。\n改正：把 s = 0 移到循环前面：\ns = 0\nfor x in [1, 2, 3]:\n    s += x\nprint(s)",
+      "full_score": 0
+    },
+    {
+      "sort": 58,
+      "type": "问答题",
+      "title": "输入整数 n，求 1 到 n 的偶数和并输出。",
+      "options": [],
+      "correct_answer": "n = int(input())\ns = 0\nfor i in range(2, n + 1, 2):\n    s += i\nprint(s)",
+      "full_score": 0
+    },
+    {
+      "sort": 59,
+      "type": "问答题",
+      "title": "下列代码用于统计字符串中每个字符出现的次数，但运行会报错，请指出原因并改正：\n\nd = {}\nfor ch in 'abca':\n    d[ch] += 1",
+      "options": [],
+      "correct_answer": "键不存在时执行 d[ch] += 1 会抛出 KeyError。\n改正：d[ch] = d.get(ch, 0) + 1。",
+      "full_score": 0
+    },
+    {
+      "sort": 60,
+      "type": "问答题",
+      "title": "输入一句话，统计其中每个单词出现的次数并输出。",
+      "options": [],
+      "correct_answer": "d = {}\nfor w in input().split():\n    d[w] = d.get(w, 0) + 1\nfor k, v in d.items():\n    print(k, v)",
+      "full_score": 0
+    },
+    {
+      "sort": 61,
+      "type": "问答题",
+      "title": "编写程序读取文件 data.txt 并统计行数；如果文件不存在，输出“文件不存在”。",
+      "options": [],
+      "correct_answer": "try:\n    with open('data.txt', 'r', encoding='utf-8') as f:\n        print(len(f.readlines()))\nexcept FileNotFoundError:\n    print('文件不存在')",
+      "full_score": 0
+    },
+    {
+      "sort": 62,
+      "type": "问答题",
+      "title": "用 matplotlib 绘制占比饼图：数据为 [3, 7, 5]，标签为 ['A', 'B', 'C']，显示百分比、标题“占比”并显示图表。",
+      "options": [],
+      "correct_answer": "import matplotlib.pyplot as plt\nplt.rcParams['font.sans-serif'] = ['Microsoft YaHei']\nplt.pie([3, 7, 5], labels=['A', 'B', 'C'], autopct='%.1f%%')\nplt.title('占比')\nplt.show()",
+      "full_score": 0
+    }
+  ]
+}

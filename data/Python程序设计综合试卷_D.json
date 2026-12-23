@@ -364,7 +364,7 @@
         "必须写在函数末尾",
         "可以写在任意位置"
       ],
-      "correct_answer": "A. 必须同时赋值",
+      "correct_answer": "B. 不能同时赋值",
       "full_score": 1
     },
     {

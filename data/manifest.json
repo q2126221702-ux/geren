@@ -16,6 +16,13 @@
       ]
     },
     {
+      "id": "py_predict",
+      "title": "Python 期末考预测题",
+      "file": "Python期末考预测题.json",
+      "count": 62,
+      "category": "python"
+    },
+    {
       "id": "py_single_1",
       "title": "单项选择题（一）",
       "file": "Python程序设计_单项选择题_1.json",

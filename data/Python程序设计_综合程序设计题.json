@@ -40,7 +40,7 @@
       "type": "问答题",
       "title": "综合题五　数据可视化综合（覆盖项目十二）\n（1）阅读以下程序，回答问题：\nimport matplotlib.pyplot as plt\nplt.rcParams['font.sans-serif'] = ['Microsoft YaHei']\nplt.rcParams['axes.unicode_minus'] = False\nx = [1, 2, 3, 4]\ny = [2, 4, 6, 8]\nplt.plot(x, y, marker='o')\nplt.title('示例')\nplt.xlabel('x')\nplt.ylabel('y')\nplt.show()\n(1) 该程序绘制的图表类型是（   ）\nA. 柱状图\nB. 折线图\nC. 饼图\nD. 散点图\n(2) 设置 axes.unicode_minus=False 的作用是解决____的显示问题。\n(3) 设置 font.sans-serif 为 'Microsoft YaHei' 是为了正常显示____。\n（2）补全代码：绘制柱状图（填空）：\nimport matplotlib.pyplot as plt\nx = ['A', 'B', 'C']\ny = [3, 7, 5]\nplt.____(x, y)\nplt.show()\n（3）下列代码想在图形保存后再显示，但顺序有误，请指出并改正：\nplt.savefig('out.png')\nplt.plot(x, y)\nplt.show()\n（4）编写程序：用 pandas 读取 'data.csv'，取其 '得分' 列绘制直方图，添加标题后显示（写出主要代码即可）。",
       "options": [],
-      "correct_answer": "【1】B（折线图）\n\n【2】负号\n\n【3】中文\n\n【4】plt.bar(x, y)\n\n【5】错误是 savefig 放在 plot 前面，保存的是空白图。正确顺序：\nplt.plot(x, y)\nplt.savefig('out.png')\nplt.show()\n\n【6】import pandas as pd\nimport matplotlib.pyplot as plt\n\nplt.rcParams['font.sans-serif'] = ['Microsoft YaHei']\nplt.rcParams['axes.unicode_minus'] = False\n\ndf = pd.read_csv('data.csv')\ndf['得分'].hist()\nplt.title('得分分布')\nplt.show()",
+      "correct_answer": "【1】B（折线图）\n\n【2】负号\n\n【3】中文\n\n【4】bar\n\n【5】错误是 savefig 放在 plot 前面，保存的是空白图。正确顺序：\nplt.plot(x, y)\nplt.savefig('out.png')\nplt.show()\n\n【6】import pandas as pd\nimport matplotlib.pyplot as plt\n\nplt.rcParams['font.sans-serif'] = ['Microsoft YaHei']\nplt.rcParams['axes.unicode_minus'] = False\n\ndf = pd.read_csv('data.csv')\ndf['得分'].hist()\nplt.title('得分分布')\nplt.show()",
       "full_score": 0
     }
   ]
