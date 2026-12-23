@@ -37,7 +37,7 @@
       baseUrl: 'https://open.bigmodel.cn/api/paas/v4',
       defaultModel: 'glm-4.7-flash',
       keyUrl: 'https://open.bigmodel.cn/usercenter/apikeys',
-      hint: 'glm-4.7-flash 官网完全免费（推荐）；亦可用 glm-4-flash / glm-4-air / glm-4-plus',
+      hint: 'glm-4.7-flash 官网免费（推荐，默认模型）；也可填写你账号可用的其他 GLM 模型',
     },
     dashscope: {
       name: '阿里云通义',
@@ -376,7 +376,7 @@
         ? [c.proxyUrl]
         : [];
     urls = urls.map((u) => String(u || '').trim().replace(/\/$/, '')).filter(Boolean);
-    const model = String(c.proxyModel || 'glm-4-flash').trim();
+    const model = String(c.proxyModel || 'glm-4.7-flash').trim();
     return urls.map((baseUrl) => ({
       baseUrl,
       model,
@@ -423,7 +423,7 @@
     if (hasStoredKey() && !isKeyUnlocked()) {
       return '自带 Key · 已加密保存（待解锁）';
     }
-    if (isProxyAvailable()) return '站点默认 AI（Cloudflare → 智谱 GLM-4-Flash，有配额限制）';
+    if (isProxyAvailable()) return '站点默认 AI（Cloudflare → 智谱 GLM-4.7-Flash，有配额限制）';
     return '未配置';
   }
 

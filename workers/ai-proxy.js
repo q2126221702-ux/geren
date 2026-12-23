@@ -1,12 +1,12 @@
 /**
  * Cloudflare Worker：隐藏 API Key，转发到智谱 GLM（OpenAI 兼容接口）。
- * 国内直连，默认模型 glm-4-flash（官网永久免费，RPM 更宽松）。
+ * 国内直连，默认模型 glm-4.7-flash（官网免费，替代 glm-4.5-flash）。
  *
  * 部署：Settings → Secrets → ZHIPU_API_KEY
  */
 
 const UPSTREAM = 'https://open.bigmodel.cn/api/paas/v4/chat/completions';
-const DEFAULT_MODEL = 'glm-4-flash';
+const DEFAULT_MODEL = 'glm-4.7-flash';
 
 const HOURLY_LIMIT = 25;
 
@@ -80,10 +80,8 @@ export default {
 };
 
 function normalizePayload(payload) {
-  const model = String(payload.model || '').trim();
-  if (!model || !model.startsWith('glm-')) {
-    payload.model = DEFAULT_MODEL;
-  }
+  // 站点默认代理统一走免费模型；旧版前端缓存的 glm-4-flash 也强制升级
+  payload.model = DEFAULT_MODEL;
   if (payload.stream !== true) {
     payload.stream = false;
   }
