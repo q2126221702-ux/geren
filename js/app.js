@@ -676,19 +676,14 @@
   function scrollToQuestionArea() {
     const q = state.quiz?.questions[state.currentIndex];
     let el = $('question-container');
-    if (q && isEssayQuestion(q)) {
-      if (state.submitted) {
-        el =
-          document.querySelector('#ai-explain-output') ||
-          document.querySelector('#btn-ai-explain') ||
-          document.querySelector('.essay-prompt-fold') ||
-          el;
-      } else {
-        el =
-          document.querySelector('#essay-compose') ||
-          document.querySelector('#essay-input') ||
-          el;
-      }
+    // 答题时始终定位到题目卡片顶部，保证题干可见；写作/打开键盘时由 scrollEssayInputIntoView 单独保障输入区可见。
+    // 旧逻辑在问答题答题时会定位到 #essay-compose，视口较矮或字体较大时会把题干滚到吸顶栏后面。
+    if (q && isEssayQuestion(q) && state.submitted) {
+      el =
+        document.querySelector('#ai-explain-output') ||
+        document.querySelector('#btn-ai-explain') ||
+        document.querySelector('.essay-prompt-fold') ||
+        el;
     }
     if (!el) return;
     const header = pages.quiz?.querySelector('header');
