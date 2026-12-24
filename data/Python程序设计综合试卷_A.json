@@ -1008,7 +1008,7 @@
       "type": "问答题",
       "title": "简述Python程序开发的一般流程。",
       "options": [],
-      "correct_answer": "需求分析 → 算法设计 → 编写程序 → 运行调试 → 编写程序文档。",
+      "correct_answer": "开发流程：需求分析 → 算法设计 → 编写程序 → 运行调试 → 编写文档。",
       "full_score": 0
     },
     {
@@ -1016,7 +1016,7 @@
       "type": "问答题",
       "title": "比较字典的 dict[key] 与 get() 方法取值时的区别。",
       "options": [],
-      "correct_answer": "dict[key] 键不存在会抛出 KeyError；get(key) 不存在时返回 None，也可用第二个参数指定默认值，如 d.get('k', 0)。",
+      "correct_answer": "d[key] 与 get()：键不存在时，前者抛 KeyError，后者返回 None 或指定的默认值。",
       "full_score": 0
     },
     {

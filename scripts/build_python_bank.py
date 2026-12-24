@@ -75,6 +75,20 @@ JUDGE_FLAG_FIXES = {
     88: "×",   # 字典键不存在抛 KeyError，不是 IndexError
 }
 
+# 简答题标准答案（按老师/用户口径精简为便于背诵的要点，覆盖 docx 原文）
+SHORT_ANSWER_FIXES = {
+    1: "开发流程：需求分析 → 算法设计 → 编写程序 → 运行调试 → 编写文档。",
+    2: "/、//、%：普通除法得浮点数 7/2=3.5；整除向下取整 7//2=3；取余 7%2=1。",
+    3: "input()：返回字符串，可带提示文字；做运算前用 int() 或 float() 转换。",
+    4: "break 与 continue：break 终止整个循环；continue 只结束本次，进入下一次。",
+    5: "append、extend、insert：末尾加一个整体元素；末尾展开添加多个元素；在指定位置插入。",
+    6: "d[key] 与 get()：键不存在时，前者抛 KeyError，后者返回 None 或指定的默认值。",
+    7: "参数概念：形参是定义时的变量，实参是调用时传的值；位置参数按顺序对应，关键字参数按参数名对应。",
+    8: "三种导入：import 模块（用 模块名.函数名）；from 模块 import 函数（直接用函数名）；from 模块 import *（全部导入，易命名冲突）。",
+    9: "with 语句：离开代码块自动关闭文件；格式 with open('文件名','r',encoding='utf-8') as f:。",
+    10: "常见异常：ZeroDivisionError 除数为 0；NameError 变量未定义；TypeError 类型不匹配；ValueError 值不合适；IndexError 下标越界；KeyError 键不存在。",
+}
+
 
 def load_paragraphs(docx_path: Path):
     doc = Document(str(docx_path))
@@ -192,12 +206,13 @@ def parse_short(paras, start: int, end: int):
             raise SystemExit(f"[FATAL] 简答题解析失败: {lines[i][:80]!r}")
         if i + 1 >= len(lines) or not lines[i + 1].startswith("答："):
             raise SystemExit(f"[FATAL] 简答题第{m.group(1)}题缺答案行")
+        num = int(m.group(1))
         result.append(
             {
-                "num": int(m.group(1)),
+                "num": num,
                 "title": m.group(2).strip(),
                 "options": [],
-                "correct_answer": lines[i + 1][2:].strip(),
+                "correct_answer": SHORT_ANSWER_FIXES.get(num, lines[i + 1][2:].strip()),
                 "type": "问答题",
             }
         )

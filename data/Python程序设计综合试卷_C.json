@@ -1008,7 +1008,7 @@
       "type": "问答题",
       "title": "简述 input() 函数的使用特点及注意事项。",
       "options": [],
-      "correct_answer": "input() 返回值都是字符串，可以带提示文字；做数值运算时要先转换，如 int(input())、float(input())。",
+      "correct_answer": "input()：返回字符串，可带提示文字；做运算前用 int() 或 float() 转换。",
       "full_score": 0
     },
     {
@@ -1016,7 +1016,7 @@
       "type": "问答题",
       "title": "简述模块的三种导入方式及其区别。",
       "options": [],
-      "correct_answer": "import 模块名，调用时写“模块名.函数名”；from 模块名 import 函数，可直接写函数名；from 模块名 import *，导入全部，但容易引起命名冲突。",
+      "correct_answer": "三种导入：import 模块（用 模块名.函数名）；from 模块 import 函数（直接用函数名）；from 模块 import *（全部导入，易命名冲突）。",
       "full_score": 0
     },
     {

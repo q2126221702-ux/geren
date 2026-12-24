@@ -578,41 +578,41 @@
     {
       "sort": 50,
       "type": "问答题",
-      "title": "列表、元组、集合的区别？",
+      "title": "简述Python中 //、/、% 三种运算符的区别，并各举一例。",
       "options": [],
-      "correct_answer": "列表有序可变；元组有序不可变；集合无序且元素不重复。",
+      "correct_answer": "/、//、%：普通除法得浮点数 7/2=3.5；整除向下取整 7//2=3；取余 7%2=1。",
       "full_score": 0
     },
     {
       "sort": 51,
       "type": "问答题",
-      "title": "sort() 与 sorted() 的区别？",
+      "title": "说明 break 与 continue 的区别。",
       "options": [],
-      "correct_answer": "sort 原地排序、返回 None；sorted 返回新列表、原对象不变。",
+      "correct_answer": "break 与 continue：break 终止整个循环；continue 只结束本次，进入下一次。",
       "full_score": 0
     },
     {
       "sort": 52,
       "type": "问答题",
-      "title": "局部变量与全局变量？",
+      "title": "比较列表的 append()、extend()、insert() 方法的区别。",
       "options": [],
-      "correct_answer": "局部变量在函数内定义、只在函数内有效；全局变量在函数外定义，函数内修改要用 global。",
+      "correct_answer": "append、extend、insert：末尾加一个整体元素；末尾展开添加多个元素；在指定位置插入。",
       "full_score": 0
     },
     {
       "sort": 53,
       "type": "问答题",
-      "title": "递归需要什么条件？",
+      "title": "比较字典的 dict[key] 与 get() 方法取值时的区别。",
       "options": [],
-      "correct_answer": "调用自身、有终止条件、每次调用都向终止条件靠近。",
+      "correct_answer": "d[key] 与 get()：键不存在时，前者抛 KeyError，后者返回 None 或指定的默认值。",
       "full_score": 0
     },
     {
       "sort": 54,
       "type": "问答题",
-      "title": "变量命名规则？",
+      "title": "说明形参与实参、位置参数与关键字参数的概念。",
       "options": [],
-      "correct_answer": "只含字母、数字、下划线；不能以数字开头；区分大小写；不能用关键字。",
+      "correct_answer": "参数概念：形参是定义时的变量，实参是调用时传的值；位置参数按顺序对应，关键字参数按参数名对应。",
       "full_score": 0
     },
     {

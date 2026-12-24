@@ -1008,7 +1008,7 @@
       "type": "问答题",
       "title": "比较列表的 append()、extend()、insert() 方法的区别。",
       "options": [],
-      "correct_answer": "append(x) 在末尾添加一个整体元素；extend(seq) 在末尾展开添加序列中的多个元素；insert(i, x) 在指定位置 i 插入元素。",
+      "correct_answer": "append、extend、insert：末尾加一个整体元素；末尾展开添加多个元素；在指定位置插入。",
       "full_score": 0
     },
     {
@@ -1016,7 +1016,7 @@
       "type": "问答题",
       "title": "简述常见异常类型及其触发原因（举出至少5种）。",
       "options": [],
-      "correct_answer": "ZeroDivisionError 除数为0；NameError 变量未定义；TypeError 类型不匹配；ValueError 值不合适；IndexError 列表下标越界；KeyError 字典键不存在。",
+      "correct_answer": "常见异常：ZeroDivisionError 除数为 0；NameError 变量未定义；TypeError 类型不匹配；ValueError 值不合适；IndexError 下标越界；KeyError 键不存在。",
       "full_score": 0
     },
     {
