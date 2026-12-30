@@ -1,8 +1,8 @@
 {
   "title": "Python 期末考预测题",
-  "exported_at": "20261223",
+  "exported_at": "20261230",
   "category": "python",
-  "source": "Python 期末考预测题.md",
+  "source": "Python_期末考预测题.docx",
   "questions": [
     {
       "sort": 1,
@@ -717,6 +717,396 @@
       "title": "用 matplotlib 绘制占比饼图：数据为 [3, 7, 5]，标签为 ['A', 'B', 'C']，显示百分比、标题“占比”并显示图表。",
       "options": [],
       "correct_answer": "import matplotlib.pyplot as plt\nplt.rcParams['font.sans-serif'] = ['Microsoft YaHei']\nplt.pie([3, 7, 5], labels=['A', 'B', 'C'], autopct='%.1f%%')\nplt.title('占比')\nplt.show()",
+      "full_score": 0
+    },
+    {
+      "sort": 68,
+      "type": "单选题",
+      "title": "用 'w' 模式打开不存在的文件，会（ ）",
+      "options": [
+        "抛异常",
+        "新建文件",
+        "返回 None",
+        "只读打开"
+      ],
+      "correct_answer": "B. 新建文件",
+      "full_score": 1
+    },
+    {
+      "sort": 69,
+      "type": "单选题",
+      "title": "返回当前工作目录的是（ ）",
+      "options": [
+        "os.chdir",
+        "os.listdir",
+        "os.getcwd",
+        "os.mkdir"
+      ],
+      "correct_answer": "C. os.getcwd",
+      "full_score": 1
+    },
+    {
+      "sort": 70,
+      "type": "单选题",
+      "title": "能删除非空文件夹的是（ ）",
+      "options": [
+        "os.remove",
+        "os.rmdir",
+        "shutil.rmtree",
+        "shutil.copy"
+      ],
+      "correct_answer": "C. shutil.rmtree",
+      "full_score": 1
+    },
+    {
+      "sort": 71,
+      "type": "单选题",
+      "title": "int('abc') 引发（ ）",
+      "options": [
+        "TypeError",
+        "ValueError",
+        "NameError",
+        "KeyError"
+      ],
+      "correct_answer": "B. ValueError",
+      "full_score": 1
+    },
+    {
+      "sort": 72,
+      "type": "单选题",
+      "title": "控制 Pygame 帧率用（ ）",
+      "options": [
+        "Clock.tick",
+        "time.sleep",
+        "display.flip",
+        "event.get"
+      ],
+      "correct_answer": "A. Clock.tick",
+      "full_score": 1
+    },
+    {
+      "sort": 73,
+      "type": "单选题",
+      "title": "播放背景音乐用（ ）",
+      "options": [
+        "pygame.draw",
+        "pygame.image",
+        "pygame.mixer.music",
+        "pygame.font"
+      ],
+      "correct_answer": "C. pygame.mixer.music",
+      "full_score": 1
+    },
+    {
+      "sort": 74,
+      "type": "单选题",
+      "title": "按下键盘对应的事件是（ ）",
+      "options": [
+        "KEYUP",
+        "KEYDOWN",
+        "MOUSEBUTTONDOWN",
+        "QUIT"
+      ],
+      "correct_answer": "B. KEYDOWN",
+      "full_score": 1
+    },
+    {
+      "sort": 75,
+      "type": "单选题",
+      "title": "画圆的方法是（ ）",
+      "options": [
+        "draw.arc",
+        "draw.rect",
+        "draw.circle",
+        "draw.line"
+      ],
+      "correct_answer": "C. draw.circle",
+      "full_score": 1
+    },
+    {
+      "sort": 76,
+      "type": "单选题",
+      "title": "支持批量操作且要求安装 Excel 的库是（ ）",
+      "options": [
+        "openpyxl",
+        "xlrd",
+        "xlwt",
+        "xlwings"
+      ],
+      "correct_answer": "D. xlwings",
+      "full_score": 1
+    },
+    {
+      "sort": 77,
+      "type": "单选题",
+      "title": "xlwings 从大到小的层级是（ ）",
+      "options": [
+        "App、Book、Sheet、Range",
+        "Book、App、Sheet、Range",
+        "App、Sheet、Book、Range",
+        "Range、Sheet、Book、App"
+      ],
+      "correct_answer": "A. App、Book、Sheet、Range",
+      "full_score": 1
+    },
+    {
+      "sort": 78,
+      "type": "单选题",
+      "title": "查看中位数和异常值用（ ）",
+      "options": [
+        "饼图",
+        "箱线图",
+        "折线图",
+        "柱状图"
+      ],
+      "correct_answer": "B. 箱线图",
+      "full_score": 1
+    },
+    {
+      "sort": 79,
+      "type": "单选题",
+      "title": "看单变量频数分布用（ ）",
+      "options": [
+        "plt.hist",
+        "plt.pie",
+        "plt.plot",
+        "plt.stem"
+      ],
+      "correct_answer": "A. plt.hist",
+      "full_score": 1
+    },
+    {
+      "sort": 80,
+      "type": "判断题",
+      "title": "writelines() 会自动在每个元素后换行。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 81,
+      "type": "判断题",
+      "title": "os.remove() 可以删除文件夹。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 82,
+      "type": "判断题",
+      "title": "os.rmdir() 只能删除空文件夹。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 83,
+      "type": "判断题",
+      "title": "readline() 读出的内容包括换行符。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 84,
+      "type": "判断题",
+      "title": "os.mkdir() 会自动创建不存在的上级目录。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 85,
+      "type": "判断题",
+      "title": "多个 except 中只执行第一个匹配的分支。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 86,
+      "type": "判断题",
+      "title": "assert 后的表达式为 True 时抛出异常。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 87,
+      "type": "判断题",
+      "title": "pygame.music 是 pygame.mixer 的特殊实现。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 88,
+      "type": "判断题",
+      "title": "点击窗口关闭按钮产生 QUIT 事件。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 89,
+      "type": "判断题",
+      "title": "openpyxl 支持 xls 格式。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 90,
+      "type": "判断题",
+      "title": "使用 xlwings 时系统要安装 Excel。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 91,
+      "type": "判断题",
+      "title": "饼图最适合展示时间变化趋势。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 92,
+      "type": "填空题(客观)",
+      "title": "os.path.splitext() 的返回值类型是____",
+      "options": [
+        ""
+      ],
+      "correct_answer": "元组",
+      "full_score": 1
+    },
+    {
+      "sort": 93,
+      "type": "填空题(客观)",
+      "title": "安装 Pygame 的命令是____",
+      "options": [
+        ""
+      ],
+      "correct_answer": "pip install Pygame",
+      "full_score": 1
+    },
+    {
+      "sort": 94,
+      "type": "填空题(客观)",
+      "title": "Font 对象用____方法生成文字图像",
+      "options": [
+        ""
+      ],
+      "correct_answer": "render",
+      "full_score": 1
+    },
+    {
+      "sort": 95,
+      "type": "填空题(客观)",
+      "title": "把图像或文字画到屏幕上用____方法",
+      "options": [
+        ""
+      ],
+      "correct_answer": "blit",
+      "full_score": 1
+    },
+    {
+      "sort": 96,
+      "type": "填空题(客观)",
+      "title": "xlwings 中表示工作簿的对象是____",
+      "options": [
+        ""
+      ],
+      "correct_answer": "Book",
+      "full_score": 1
+    },
+    {
+      "sort": 97,
+      "type": "填空题(客观)",
+      "title": "保存 Matplotlib 图片用 plt.____",
+      "options": [
+        ""
+      ],
+      "correct_answer": "savefig",
+      "full_score": 1
+    },
+    {
+      "sort": 98,
+      "type": "填空题(客观)",
+      "title": "画水平条形图用 plt.____",
+      "options": [
+        ""
+      ],
+      "correct_answer": "barh",
+      "full_score": 1
+    },
+    {
+      "sort": 99,
+      "type": "问答题",
+      "title": "【改错备练】四：用 open('a.txt') 打开后调用 write() 会报错，请指出原因并改正。",
+      "options": [],
+      "correct_answer": "open('a.txt') 默认使用只读模式 'r'，不能写入；应改为 open('a.txt', 'w')。",
+      "full_score": 0
+    },
+    {
+      "sort": 100,
+      "type": "问答题",
+      "title": "【改错备练】四：int(input()) 只捕获 ZeroDivisionError，输入字母仍会崩溃，应再补充哪个 except 分支？",
+      "options": [],
+      "correct_answer": "except ValueError：捕获输入内容无法转换为整数时抛出的异常。",
+      "full_score": 0
+    },
+    {
+      "sort": 101,
+      "type": "问答题",
+      "title": "【改错备练】五：plt.show() 之后才调用 savefig()，保存的可能是空白图，应如何调整？",
+      "options": [],
+      "correct_answer": "先调用 plt.savefig(...) 保存图片，再调用 plt.show() 显示图表。",
+      "full_score": 0
+    },
+    {
+      "sort": 102,
+      "type": "问答题",
+      "title": "【改错备练】五：Matplotlib 中文标题乱码，应如何解决？",
+      "options": [],
+      "correct_answer": "设置支持中文的字体，例如：plt.rcParams['font.sans-serif'] = ['Microsoft YaHei']。",
       "full_score": 0
     }
   ]
