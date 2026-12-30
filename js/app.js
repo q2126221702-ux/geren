@@ -2169,9 +2169,11 @@
     renderWrongBookPage();
 
     const q = item.question;
-    const gradeResult = { correct: false, partial: item.partial, score: 0, maxScore: q.full_score || 0 };
+    const gradeResult = { correct: false, partial: Boolean(item.partial) };
     try {
-      const result = await QuizAI.explainQuestion(q, item.lastUserAnswer, gradeResult);
+      const result = await QuizAI.explainQuestion(q, item.lastUserAnswer, gradeResult, null, {
+        analysisOnly: true,
+      });
       const text = typeof result === 'string' ? result : result.text;
       QuizWrongBook.setAiExplainCache(id, text || '');
     } catch (err) {
@@ -3317,7 +3319,8 @@
           ? (partial) => {
               output.innerHTML = QuizAI.formatAiHtml(partial);
             }
-          : null
+          : null,
+        state.aiScoreCache
       );
       state.aiAnalysisText = text || '';
       output.innerHTML = QuizAI.formatAiHtml(state.aiAnalysisText);
