@@ -1,0 +1,533 @@
+{
+  "title": "JavaScript复习预测题（单选题）",
+  "id": "js_review_single",
+  "exported_at": "20270101",
+  "category": "javascript",
+  "category_name": "JavaScript基础",
+  "category_hint": "基础选择题 · 复习预测题分题型",
+  "category_badge": "JS",
+  "category_accent": "amber",
+  "source": "JavaScript 复习预测题（140题）.md",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "单选题",
+      "title": "JavaScript 的组成部分不包括（　）",
+      "options": [
+        "ECMAScript",
+        "DOM",
+        "BOM",
+        "CSS"
+      ],
+      "correct_answer": "D. CSS",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "单选题",
+      "title": "规定 JavaScript 基础语法核心知识的是（　）",
+      "options": [
+        "DOM",
+        "ECMAScript",
+        "BOM",
+        "MDN"
+      ],
+      "correct_answer": "B. ECMAScript",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "单选题",
+      "title": "页面弹窗、检测窗口宽度属于（　）的功能",
+      "options": [
+        "ECMAScript",
+        "DOM",
+        "BOM",
+        "HTML"
+      ],
+      "correct_answer": "C. BOM",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "单选题",
+      "title": "对页面元素进行添加、删除主要依靠（　）",
+      "options": [
+        "DOM",
+        "BOM",
+        "ECMAScript",
+        "CSS"
+      ],
+      "correct_answer": "A. DOM",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "单选题",
+      "title": "下列不属于 JavaScript 语言特性的是（　）",
+      "options": [
+        "解释型脚本语言",
+        "基于对象",
+        "编译型语言",
+        "跨平台性"
+      ],
+      "correct_answer": "C. 编译型语言",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "单选题",
+      "title": "<script> 标签引入外部 JS 文件使用的属性是（　）",
+      "options": [
+        "href",
+        "src",
+        "type",
+        "link"
+      ],
+      "correct_answer": "B. src",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "单选题",
+      "title": "<script> 标签 type 属性的默认值是（　）",
+      "options": [
+        "text/css",
+        "text/html",
+        "application/java",
+        "text/javascript"
+      ],
+      "correct_answer": "D. text/javascript",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "单选题",
+      "title": "能弹出对话框让用户输入内容的方法是（　）",
+      "options": [
+        "alert()",
+        "prompt()",
+        "document.write()",
+        "console.log()"
+      ],
+      "correct_answer": "B. prompt()",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "单选题",
+      "title": "用户在 prompt() 中输入 18，返回值的类型是（　）",
+      "options": [
+        "number",
+        "boolean",
+        "string",
+        "object"
+      ],
+      "correct_answer": "C. string",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "单选题",
+      "title": "在浏览器控制台输出内容使用（　）",
+      "options": [
+        "console.log()",
+        "document.write()",
+        "window.alert()",
+        "window.prompt()"
+      ],
+      "correct_answer": "A. console.log()",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "单选题",
+      "title": "下列合法的变量名是（　）",
+      "options": [
+        "21age",
+        "user-name",
+        "let",
+        "$age"
+      ],
+      "correct_answer": "D. $age",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "单选题",
+      "title": "符合小驼峰命名法的是（　）",
+      "options": [
+        "UserName",
+        "userName",
+        "user_name",
+        "username"
+      ],
+      "correct_answer": "B. userName",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "单选题",
+      "title": "关于 const，说法正确的是（　）",
+      "options": [
+        "可以重新赋值",
+        "声明时可以不赋值",
+        "声明时必须赋值",
+        "命名规则与变量不同"
+      ],
+      "correct_answer": "C. 声明时必须赋值",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "单选题",
+      "title": "执行 const G = 9.8; G = 9.9; console.log(G) 的结果是（　）",
+      "options": [
+        "报错 TypeError",
+        "输出 9.8",
+        "输出 9.9",
+        "输出 undefined"
+      ],
+      "correct_answer": "A. 报错 TypeError",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "单选题",
+      "title": "下列不属于基本数据类型的是（　）",
+      "options": [
+        "number",
+        "null",
+        "undefined",
+        "object"
+      ],
+      "correct_answer": "D. object",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "单选题",
+      "title": "'11' + 11 的结果是（　）",
+      "options": [
+        "22",
+        "‘1111’",
+        "NaN",
+        "报错"
+      ],
+      "correct_answer": "B. ‘1111’",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "单选题",
+      "title": "'11' - 11 的结果是（　）",
+      "options": [
+        "0",
+        "‘1111’",
+        "11",
+        "NaN"
+      ],
+      "correct_answer": "A. 0",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "单选题",
+      "title": "typeof +'123' 的结果是（　）",
+      "options": [
+        "string",
+        "boolean",
+        "number",
+        "undefined"
+      ],
+      "correct_answer": "C. number",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "单选题",
+      "title": "Number('12abc') 的结果是（　）",
+      "options": [
+        "12",
+        "NaN",
+        "‘12abc’",
+        "0"
+      ],
+      "correct_answer": "B. NaN",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "单选题",
+      "title": "parseInt('3.94') 的结果是（　）",
+      "options": [
+        "3",
+        "4",
+        "3.94",
+        "NaN"
+      ],
+      "correct_answer": "A. 3",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "单选题",
+      "title": "NaN 的数据类型是（　）",
+      "options": [
+        "string",
+        "undefined",
+        "object",
+        "number"
+      ],
+      "correct_answer": "D. number",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "单选题",
+      "title": "下列运算符中优先级最高的是（　）",
+      "options": [
+        "&&",
+        "*",
+        ".",
+        "="
+      ],
+      "correct_answer": "C. .",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "单选题",
+      "title": "运算符优先级从高到低正确的是（　）",
+      "options": [
+        "关系 > 算术 > 逻辑 > 赋值",
+        "算术 > 关系 > 逻辑 > 条件 > 赋值",
+        "算术 > 逻辑 > 关系 > 条件 > 赋值",
+        "赋值 > 算术 > 关系 > 逻辑"
+      ],
+      "correct_answer": "B. 算术 > 关系 > 逻辑 > 条件 > 赋值",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "单选题",
+      "title": "下列表达式结果为 true 的是（　）",
+      "options": [
+        "'5' === 5",
+        "'5' == 5",
+        "5 != 5",
+        "'5' !== '5'"
+      ],
+      "correct_answer": "B. '5' == 5",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "单选题",
+      "title": "let a = 10; a %= 3; 执行后 a 的值是（　）",
+      "options": [
+        "1",
+        "3",
+        "0",
+        "3.33"
+      ],
+      "correct_answer": "A. 1",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "单选题",
+      "title": "var x = 5; x *= 2 + 3; 执行后 x 的值是（　）",
+      "options": [
+        "10",
+        "13",
+        "17",
+        "25"
+      ],
+      "correct_answer": "D. 25",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "单选题",
+      "title": "continue 语句的作用是（　）",
+      "options": [
+        "结束整个循环",
+        "结束整个程序",
+        "停止本次循环，执行下一次",
+        "跳出函数"
+      ],
+      "correct_answer": "C. 停止本次循环，执行下一次",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "单选题",
+      "title": "只能用在循环语句中的是（　）",
+      "options": [
+        "break",
+        "continue",
+        "return",
+        "if"
+      ],
+      "correct_answer": "B. continue",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "单选题",
+      "title": "let i = 1; while (i <= 3) { i++ } 结束后 i 的值是（　）",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_answer": "D. 4",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "单选题",
+      "title": "let s = 0; for (let i = 1; i <= 5; i++) { if (i === 3) continue; s += i }，s 为（　）",
+      "options": [
+        "12",
+        "15",
+        "3",
+        "9"
+      ],
+      "correct_answer": "A. 12",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "单选题",
+      "title": "将上题的 continue 改为 break，s 为（　）",
+      "options": [
+        "6",
+        "3",
+        "12",
+        "15"
+      ],
+      "correct_answer": "B. 3",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "单选题",
+      "title": "明确知道循环次数时，推荐使用（　）",
+      "options": [
+        "for",
+        "while",
+        "switch",
+        "if"
+      ],
+      "correct_answer": "A. for",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "单选题",
+      "title": "用 switch (date.getDay()) 判断星期，case 1～6 对应周一到周六，返回值为 0 时执行 default，应输出（　）",
+      "options": [
+        "星期一",
+        "星期六",
+        "星期日",
+        "不输出"
+      ],
+      "correct_answer": "C. 星期日",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "单选题",
+      "title": "let names = ['小明','小刚','小红']，names[1] 是（　）",
+      "options": [
+        "小明",
+        "小刚",
+        "小红",
+        "undefined"
+      ],
+      "correct_answer": "B. 小刚",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "单选题",
+      "title": "在数组末尾添加元素的方法是（　）",
+      "options": [
+        "unshift()",
+        "pop()",
+        "shift()",
+        "push()"
+      ],
+      "correct_answer": "D. push()",
+      "full_score": 1
+    },
+    {
+      "sort": 36,
+      "type": "单选题",
+      "title": "let arr = [1,2]; let r = arr.push(3,4); r 的值是（　）",
+      "options": [
+        "[1,2,3,4]",
+        "2",
+        "4",
+        "3"
+      ],
+      "correct_answer": "C. 4",
+      "full_score": 1
+    },
+    {
+      "sort": 37,
+      "type": "单选题",
+      "title": "let arr = [10,20,30,40]; arr.splice(1,2); 之后 arr 是（　）",
+      "options": [
+        "[10,40]",
+        "[20,30]",
+        "[10,30,40]",
+        "[30,40]"
+      ],
+      "correct_answer": "A. [10,40]",
+      "full_score": 1
+    },
+    {
+      "sort": 38,
+      "type": "单选题",
+      "title": "使用 sort() 对数字数组降序排列，比较函数应返回（　）",
+      "options": [
+        "a - b",
+        "b - a",
+        "a + b",
+        "a * b"
+      ],
+      "correct_answer": "B. b - a",
+      "full_score": 1
+    },
+    {
+      "sort": 39,
+      "type": "单选题",
+      "title": "函数中只写 return、后面不接数据，返回值是（　）",
+      "options": [
+        "0",
+        "null",
+        "false",
+        "undefined"
+      ],
+      "correct_answer": "D. undefined",
+      "full_score": 1
+    },
+    {
+      "sort": 40,
+      "type": "单选题",
+      "title": "一般用来遍历对象的语句是（　）",
+      "options": [
+        "while",
+        "switch",
+        "for...in",
+        "if...else"
+      ],
+      "correct_answer": "C. for...in",
+      "full_score": 1
+    }
+  ]
+}

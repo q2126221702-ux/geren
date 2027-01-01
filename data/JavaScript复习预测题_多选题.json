@@ -1,0 +1,533 @@
+{
+  "title": "JavaScript复习预测题（多选题）",
+  "id": "js_review_multi",
+  "exported_at": "20270101",
+  "category": "javascript",
+  "category_name": "JavaScript基础",
+  "category_hint": "基础选择题 · 复习预测题分题型",
+  "category_badge": "JS",
+  "category_accent": "amber",
+  "source": "JavaScript 复习预测题（140题）.md",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "多选题",
+      "title": "JavaScript 由哪些部分组成（　）",
+      "options": [
+        "ECMAScript",
+        "DOM",
+        "BOM",
+        "CSS"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "多选题",
+      "title": "属于 Web APIs 的有（　）",
+      "options": [
+        "ECMAScript",
+        "DOM",
+        "BOM",
+        "MDN"
+      ],
+      "correct_answer": "1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "多选题",
+      "title": "属于 JavaScript 语言特性的有（　）",
+      "options": [
+        "解释型脚本语言",
+        "基于对象",
+        "强类型编译",
+        "跨平台性"
+      ],
+      "correct_answer": "0,1,3",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "多选题",
+      "title": "属于 DOM 操作的有（　）",
+      "options": [
+        "移动页面元素",
+        "改变元素大小",
+        "添加或删除元素",
+        "将数据存储到浏览器"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "多选题",
+      "title": "关于 <script> 标签，正确的有（　）",
+      "options": [
+        "可放在 head 中",
+        "可放在 body 中",
+        "可用 src 引入外部文件",
+        "其中代码按 HTML 解释"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "多选题",
+      "title": "可用于输出内容的有（　）",
+      "options": [
+        "document.write()",
+        "alert()",
+        "console.log()",
+        "prompt()"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "多选题",
+      "title": "document.write() 的内容可以是（　）",
+      "options": [
+        "变量",
+        "字符串",
+        "表达式",
+        "含 HTML 标签的字符串"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "多选题",
+      "title": "关于注释，正确的有（　）",
+      "options": [
+        "不会执行",
+        "不在页面输出",
+        "能提高可读性",
+        "可暂时禁用代码"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "多选题",
+      "title": "不会报错的变量名有（　）",
+      "options": [
+        "_age",
+        "username",
+        "na@me",
+        "$age"
+      ],
+      "correct_answer": "0,1,3",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "多选题",
+      "title": "会报错的变量名有（　）",
+      "options": [
+        "21age",
+        "user-name",
+        "let",
+        "userName"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "多选题",
+      "title": "关于变量命名规则，正确的有（　）",
+      "options": [
+        "只能由下划线、字母、数字、$ 组成",
+        "不能数字开头",
+        "严格区分大小写",
+        "可以使用关键字"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "多选题",
+      "title": "关于常量，正确的有（　）",
+      "options": [
+        "不允许重新赋值",
+        "声明时必须初始化",
+        "命名规范与变量一致",
+        "不需重新赋值的数据适合用它"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "多选题",
+      "title": "属于基本数据类型的有（　）",
+      "options": [
+        "string",
+        "boolean",
+        "null",
+        "object"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "多选题",
+      "title": "结果为字符串的有（　）",
+      "options": [
+        "'1' + 2",
+        "1 + '2'",
+        "'3' - 1",
+        "1 + 2"
+      ],
+      "correct_answer": "0,1",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "多选题",
+      "title": "结果类型为 number 的有（　）",
+      "options": [
+        "+'5'",
+        "Number('abc')",
+        "'6' * '2'",
+        "String(10)"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "多选题",
+      "title": "属于显式类型转换的有（　）",
+      "options": [
+        "Number('5')",
+        "parseFloat('5.5')",
+        "String(5)",
+        "'5' - 0"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "多选题",
+      "title": "说法正确的有（　）",
+      "options": [
+        "Number('abc') 得 NaN",
+        "parseInt('12.5') 得 12",
+        "parseFloat('12.5') 得 12.5",
+        "typeof NaN 得 string"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "多选题",
+      "title": "属于关系运算符的有（　）",
+      "options": [
+        ">=",
+        "!==",
+        "&&",
+        "=="
+      ],
+      "correct_answer": "0,1,3",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "多选题",
+      "title": "结果为 true 的有（　）",
+      "options": [
+        "1 == '1'",
+        "1 === '1'",
+        "1 !== '1'",
+        "2 >= 2"
+      ],
+      "correct_answer": "0,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "多选题",
+      "title": "属于赋值运算符的有（　）",
+      "options": [
+        "+=",
+        "%=",
+        "==",
+        "&="
+      ],
+      "correct_answer": "0,1,3",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "多选题",
+      "title": "JavaScript 三大流程控制结构包括（　）",
+      "options": [
+        "顺序结构",
+        "分支结构",
+        "循环结构",
+        "递归结构"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "多选题",
+      "title": "属于分支语句的有（　）",
+      "options": [
+        "if",
+        "if...else",
+        "switch",
+        "while"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "多选题",
+      "title": "属于循环语句的有（　）",
+      "options": [
+        "for",
+        "while",
+        "switch",
+        "if"
+      ],
+      "correct_answer": "0,1",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "多选题",
+      "title": "下列年份是闰年的有（　）",
+      "options": [
+        "2000",
+        "2024",
+        "1900",
+        "2027"
+      ],
+      "correct_answer": "0,1",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "多选题",
+      "title": "关于 break，正确的有（　）",
+      "options": [
+        "可用于 switch",
+        "可用于循环",
+        "执行后跳出整个语句",
+        "只停止本次循环"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "多选题",
+      "title": "while 循环的三要素包括（　）",
+      "options": [
+        "变量起始值",
+        "终止条件",
+        "变量变化量",
+        "函数返回值"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "多选题",
+      "title": "用双重 for 循环打印星星，正确的有（　）",
+      "options": [
+        "外层控制行",
+        "内层控制每行个数",
+        "三角形中内层次数与行号对应",
+        "内层控制行数"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "多选题",
+      "title": "关于数组，正确的有（　）",
+      "options": [
+        "下标从 0 开始",
+        "可存任意类型数据",
+        "用 length 获得长度",
+        "按顺序保存数据"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "多选题",
+      "title": "能正确创建数组的有（　）",
+      "options": [
+        "let a = [1,2]",
+        "let a = new Array(1,2)",
+        "let a = (1,2)",
+        "let a = []"
+      ],
+      "correct_answer": "0,1,3",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "多选题",
+      "title": "能给数组添加元素的方法有（　）",
+      "options": [
+        "push()",
+        "unshift()",
+        "pop()",
+        "shift()"
+      ],
+      "correct_answer": "0,1",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "多选题",
+      "title": "能删除数组元素的方法有（　）",
+      "options": [
+        "pop()",
+        "shift()",
+        "splice()",
+        "unshift()"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "多选题",
+      "title": "关于返回值，正确的有（　）",
+      "options": [
+        "push() 返回新长度",
+        "unshift() 返回新长度",
+        "pop() 返回删除的元素",
+        "shift() 返回数组长度"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "多选题",
+      "title": "let arr = ['a','b','c']，能使 arr 变为 ['b','c'] 的有（　）",
+      "options": [
+        "arr.shift()",
+        "arr.splice(0,1)",
+        "arr.pop()",
+        "arr.unshift()"
+      ],
+      "correct_answer": "0,1",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "多选题",
+      "title": "关于函数，正确的有（　）",
+      "options": [
+        "可实现代码复用",
+        "可提高开发效率",
+        "用 function 声明",
+        "声明后不调用也会自动执行"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "多选题",
+      "title": "关于参数，正确的有（　）",
+      "options": [
+        "声明时小括号里的是形参",
+        "调用时小括号里的是实参",
+        "多个参数用逗号分隔",
+        "个数不一致一定报错"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 36,
+      "type": "多选题",
+      "title": "函数返回值为 undefined 的情况有（　）",
+      "options": [
+        "没写 return",
+        "只写 return",
+        "return 后换行再写数据",
+        "return 0"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 37,
+      "type": "多选题",
+      "title": "关于对象，正确的有（　）",
+      "options": [
+        "是一种数据类型",
+        "是无序的数据集合",
+        "可以详细描述事物",
+        "和数组一样有 length 属性"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 38,
+      "type": "多选题",
+      "title": "能正确创建对象的有（　）",
+      "options": [
+        "let o = {}",
+        "let o = new Object()",
+        "let o = ()",
+        "let o = {age: 18}"
+      ],
+      "correct_answer": "0,1,3",
+      "full_score": 1
+    },
+    {
+      "sort": 39,
+      "type": "多选题",
+      "title": "let obj = {uname:'andy'}，能取到 ‘andy’ 的有（　）",
+      "options": [
+        "obj.uname",
+        "obj['uname']",
+        "obj.'uname'",
+        "obj[uname]"
+      ],
+      "correct_answer": "0,1",
+      "full_score": 1
+    },
+    {
+      "sort": 40,
+      "type": "多选题",
+      "title": "在 for (let k in obj) 中，正确的有（　）",
+      "options": [
+        "k 是属性名",
+        "obj[k] 是属性值",
+        "obj.k 是属性值",
+        "一般不用它遍历数组"
+      ],
+      "correct_answer": "0,1,3",
+      "full_score": 1
+    }
+  ]
+}

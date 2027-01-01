@@ -119,6 +119,34 @@
       "file": "JavaScript基础_选择题_2.json",
       "count": 35,
       "category": "javascript"
+    },
+    {
+      "id": "js_review_single",
+      "title": "JavaScript复习预测题（单选题）",
+      "file": "JavaScript复习预测题_单选题.json",
+      "count": 40,
+      "category": "javascript"
+    },
+    {
+      "id": "js_review_multi",
+      "title": "JavaScript复习预测题（多选题）",
+      "file": "JavaScript复习预测题_多选题.json",
+      "count": 40,
+      "category": "javascript"
+    },
+    {
+      "id": "js_review_judge",
+      "title": "JavaScript复习预测题（判断题）",
+      "file": "JavaScript复习预测题_判断题.json",
+      "count": 30,
+      "category": "javascript"
+    },
+    {
+      "id": "js_review_fill",
+      "title": "JavaScript复习预测题（填空题）",
+      "file": "JavaScript复习预测题_填空题.json",
+      "count": 30,
+      "category": "javascript"
     }
   ],
   "categories": [
@@ -132,7 +160,7 @@
     {
       "id": "javascript",
       "name": "JavaScript基础",
-      "hint": "第1—5天客观题 · 两套选择题",
+      "hint": "基础选择题 · 复习预测题分题型",
       "badge": "JS",
       "accent": "amber"
     }

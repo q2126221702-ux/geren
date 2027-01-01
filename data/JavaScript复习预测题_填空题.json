@@ -1,0 +1,313 @@
+{
+  "title": "JavaScript复习预测题（填空题）",
+  "id": "js_review_fill",
+  "exported_at": "20270101",
+  "category": "javascript",
+  "category_name": "JavaScript基础",
+  "category_hint": "基础选择题 · 复习预测题分题型",
+  "category_badge": "JS",
+  "category_accent": "amber",
+  "source": "JavaScript 复习预测题（140题）.md",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "填空题(客观)",
+      "title": "JavaScript 由 ______、DOM、BOM 组成。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "ECMAScript",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "填空题(客观)",
+      "title": "DOM 的中文名称是 ______。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "文档对象模型",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "填空题(客观)",
+      "title": "课件推荐的 JavaScript 权威文档网站是 ______。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "MDN",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "填空题(客观)",
+      "title": "在 HTML 中嵌入 JavaScript 使用 ______ 标签。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "<script>",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "填空题(客观)",
+      "title": "引入外部 JS 文件使用该标签的 ______ 属性。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "src",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "填空题(客观)",
+      "title": "弹出输入框使用 window.______()。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "prompt",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "填空题(客观)",
+      "title": "在控制台输出使用 console.______()。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "log",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "填空题(客观)",
+      "title": "向页面写入内容使用 document.______()。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "write",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "填空题(客观)",
+      "title": "变量名只能由下划线、字母、数字和 ______ 组成。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "$",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "填空题(客观)",
+      "title": "userName 这种命名方式叫 ______ 命名法。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "小驼峰",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "填空题(客观)",
+      "title": "声明常量使用关键字 ______。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "const",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "填空题(客观)",
+      "title": "引用数据类型的代表是 ______。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "object（对象）",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "填空题(客观)",
+      "title": "typeof '123' 的结果是 ______。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "string",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "填空题(客观)",
+      "title": "+'11' + 11 的结果是 ______。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "22",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "填空题(客观)",
+      "title": "Number('abc') 的结果是 ______。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "NaN",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "填空题(客观)",
+      "title": "将数据转为字符型可用 ______(数据)。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "String",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "填空题(客观)",
+      "title": "三大流程控制结构是顺序结构、______ 结构和循环结构。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "分支",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "填空题(客观)",
+      "title": "跳出整个循环使用 ______ 语句。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "break",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "填空题(客观)",
+      "title": "闰年条件：能被 4 整除但不能被 100 整除，或者能被 ______ 整除。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "400",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "填空题(客观)",
+      "title": "while 循环三要素：变量起始值、______、变量变化量。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "终止条件",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "填空题(客观)",
+      "title": "数组中数据的编号叫索引或 ______。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "下标",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "填空题(客观)",
+      "title": "数组长度通过 ______ 属性获得。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "length",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "填空题(客观)",
+      "title": "在数组开头添加元素用 ______ 方法。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "unshift",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "填空题(客观)",
+      "title": "删除数组第一个元素用 ______ 方法。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "shift",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "填空题(客观)",
+      "title": "降序排序的比较函数应写 return ______。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "b - a",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "填空题(客观)",
+      "title": "声明函数使用关键字 ______。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "function",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "填空题(客观)",
+      "title": "声明函数时的参数叫 ______，调用时的参数叫实参。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "形参",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "填空题(客观)",
+      "title": "函数向外返回数据使用关键字 ______。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "return",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "填空题(客观)",
+      "title": "删除对象属性使用 ______ 运算符。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "delete",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "填空题(客观)",
+      "title": "for...in 遍历对象时，用 ______ 获取属性值（循环变量为 k，对象为 obj）。",
+      "options": [
+        ""
+      ],
+      "correct_answer": "obj[k]",
+      "full_score": 1
+    }
+  ]
+}

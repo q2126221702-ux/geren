@@ -1,0 +1,343 @@
+{
+  "title": "JavaScript复习预测题（判断题）",
+  "id": "js_review_judge",
+  "exported_at": "20270101",
+  "category": "javascript",
+  "category_name": "JavaScript基础",
+  "category_hint": "基础选择题 · 复习预测题分题型",
+  "category_badge": "JS",
+  "category_accent": "amber",
+  "source": "JavaScript 复习预测题（140题）.md",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "判断题",
+      "title": "JavaScript 由 ECMAScript、DOM、BOM 组成。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "判断题",
+      "title": "BOM 的主要作用是操作页面文档。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "判断题",
+      "title": "JavaScript 是编译型语言。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "判断题",
+      "title": "<script> 标签只能放在 head 中。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "判断题",
+      "title": "prompt() 返回用户输入的字符串。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "判断题",
+      "title": "console.log() 的内容会显示在网页正文中。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "判断题",
+      "title": "注释会影响程序的执行结果。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "判断题",
+      "title": "变量就是数据本身。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "判断题",
+      "title": "Age 和 age 是两个不同的变量。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "判断题",
+      "title": "不遵守命名规范一定会报错。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "判断题",
+      "title": "用 const 声明常量时可以先不赋值。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "判断题",
+      "title": "null 属于基本数据类型。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "判断题",
+      "title": "'10' - 5 的结果是 5。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "判断题",
+      "title": "+'3' 可以把字符串转为数字。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "判断题",
+      "title": "NaN 不属于 number 类型。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "判断题",
+      "title": "parseInt() 会保留小数部分。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "判断题",
+      "title": "=== 要求值和数据类型都相同。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "判断题",
+      "title": "逻辑与的优先级高于逻辑或。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "判断题",
+      "title": "赋值运算符的优先级高于算术运算符。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "判断题",
+      "title": "continue 可以脱离循环，单独用在 switch 语句中。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "判断题",
+      "title": "循环没有终止条件会造成死循环。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "判断题",
+      "title": "不明确循环次数时推荐使用 for 循环。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "判断题",
+      "title": "数组下标从 1 开始。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "判断题",
+      "title": "一个数组只能存放同一种类型的数据。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "判断题",
+      "title": "pop() 删除最后一个元素并返回它。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "判断题",
+      "title": "splice(1,1) 表示从下标 1 开始删除 1 个元素。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "判断题",
+      "title": "sort() 的比较函数返回 a - b 时按升序排列。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "判断题",
+      "title": "return 会立即结束当前函数。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "判断题",
+      "title": "对象的属性是有顺序的。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "判断题",
+      "title": "delete 对象名.属性名 可以删除对象的属性。（　）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "0",
+      "full_score": 1
+    }
+  ]
+}

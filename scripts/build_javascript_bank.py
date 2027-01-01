@@ -26,7 +26,7 @@ CATEGORY_ID = "javascript"
 CATEGORY_META = {
     "id": CATEGORY_ID,
     "name": "JavaScript基础",
-    "hint": "第1—5天客观题 · 两套选择题",
+    "hint": "基础选择题 · 复习预测题分题型",
     "badge": "JS",
     "accent": "amber",
 }
