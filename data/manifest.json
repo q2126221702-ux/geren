@@ -105,6 +105,20 @@
       "file": "Python程序设计_综合程序设计题.json",
       "count": 5,
       "category": "python"
+    },
+    {
+      "id": "js_basic_1",
+      "title": "JavaScript基础选择题（一）",
+      "file": "JavaScript基础_选择题_1.json",
+      "count": 35,
+      "category": "javascript"
+    },
+    {
+      "id": "js_basic_2",
+      "title": "JavaScript基础选择题（二）",
+      "file": "JavaScript基础_选择题_2.json",
+      "count": 35,
+      "category": "javascript"
     }
   ],
   "categories": [
@@ -114,6 +128,13 @@
       "hint": "五套综合试卷 · 分题型练习",
       "badge": "Python",
       "accent": "emerald"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript基础",
+      "hint": "第1—5天客观题 · 两套选择题",
+      "badge": "JS",
+      "accent": "amber"
     }
   ]
 }

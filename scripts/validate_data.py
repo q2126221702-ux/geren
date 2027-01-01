@@ -78,17 +78,19 @@ for q in manifest["quizzes"]:
         sort = qu.get("sort", "?")
         if qu.get("type") == "单选题":
             ca = qu.get("correct_answer", "")
-            if not ca[:2].startswith(("A.", "B.", "C.", "D.")):
+            if not re.match(r"^[A-Z]\.\s", ca):
                 issues.append(f"{q['id']} Q{sort} bad answer format")
             opts = qu.get("options", [])
             if len(opts) < 2:
                 issues.append(f"{q['id']} Q{sort} options<2")
             letter = ca[0]
-            idx = {"A": 0, "B": 1, "C": 2, "D": 3}.get(letter)
+            idx = ord(letter) - ord("A") if len(letter) == 1 and "A" <= letter <= "Z" else None
             if idx is not None and idx < len(opts):
                 expected = f"{letter}. {opts[idx]}"
                 if ca != expected:
                     issues.append(f"{q['id']} Q{sort} answer/option mismatch")
+            elif idx is not None:
+                issues.append(f"{q['id']} Q{sort} answer letter {letter} out of range")
         if qu.get("type") == "问答题" and not qu.get("correct_answer"):
             issues.append(f"{q['id']} Q{sort} essay missing ref")
 

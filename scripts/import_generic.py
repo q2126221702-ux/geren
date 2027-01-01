@@ -243,13 +243,13 @@ def main() -> int:
                 if qtype == "单选题":
                     ca = str(q.get("correct_answer", ""))
                     opts = [str(o) for o in (q.get("options") or [])]
-                    mm = re.match(r"^([A-D])[.．、]\s*(.+)$", ca)
+                    mm = re.match(r"^([A-Z])[.．、]\s*(.+)$", ca)
                     if not mm:
                         issues.append(f"{p.name} 第{sort}题: 单选答案须写成 'A. 选项文本'，当前 {ca!r}")
                     elif len(opts) < 2:
                         issues.append(f"{p.name} 第{sort}题: 选项少于 2 个")
                     else:
-                        idx = "ABCD".index(mm.group(1))
+                        idx = ord(mm.group(1)) - ord("A")
                         if idx >= len(opts):
                             issues.append(f"{p.name} 第{sort}题: 答案字母 {mm.group(1)} 超出选项数 {len(opts)}")
                         elif mm.group(2).strip() != opts[idx].strip():
@@ -267,8 +267,8 @@ def main() -> int:
                     else:
                         bad = []
                         for t in tokens:
-                            if re.fullmatch(r"[A-Dａ-ｄ]", t, re.I):
-                                bad.append(t) if "ABCD".find(t.upper()) >= len(opts) else None
+                            if re.fullmatch(r"[A-Z]", t, re.I):
+                                bad.append(t) if ord(t.upper()) - ord("A") >= len(opts) else None
                             elif re.fullmatch(r"\d+", t):
                                 bad.append(t) if int(t) >= len(opts) else None
                             else:

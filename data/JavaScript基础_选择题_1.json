@@ -1,0 +1,468 @@
+{
+  "title": "JavaScript基础选择题（一）",
+  "id": "js_basic_1",
+  "exported_at": "20270101",
+  "category": "javascript",
+  "category_name": "JavaScript基础",
+  "category_hint": "第1—5天客观题 · 两套选择题",
+  "category_badge": "JS",
+  "category_accent": "amber",
+  "source": "JavaScript基础第1-5天客观题汇总.md",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "单选题",
+      "title": "下列定义的变量名中，不合法的是 ()",
+      "options": [
+        "2age",
+        "newClass",
+        "userName",
+        "_age"
+      ],
+      "correct_answer": "A. 2age",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "多选题",
+      "title": "下列有关字符串变量定义正确的是() 可以多选~~~",
+      "options": [
+        "let strMsg = \"我爱北京天安门\"",
+        "let strMsg2 = '我爱吃猪蹄'",
+        "let strMsg3 = 我爱大肘子",
+        "let strMsg4 = '我是'高帅富'程序猿'"
+      ],
+      "correct_answer": "0,1",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "多选题",
+      "title": "下面那些是字面量？() 可以多选",
+      "options": [
+        "123",
+        "'大肘子'",
+        "ture",
+        "[]"
+      ],
+      "correct_answer": "0,1,3",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "单选题",
+      "title": "请选出下面正确的答案？()",
+      "options": [
+        "console.log(typeof '1') // 返回结果是 number",
+        "console.log(typeof '1' + 1) // 返回结果是 string1",
+        "console.log( '1' - 1) // 返回结果是 11",
+        "console.log('pink' + 1) // 返回结果是 string"
+      ],
+      "correct_answer": "B. console.log(typeof '1' + 1) // 返回结果是 string1",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "单选题",
+      "title": "请问 console.log(typeof +'136') 输出的结果是？",
+      "options": [
+        "136",
+        "number",
+        "NaN",
+        "string"
+      ],
+      "correct_answer": "B. number",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "单选题",
+      "title": "今日单词1：请问页面文档输出的语句是？",
+      "options": [
+        "prompt()",
+        "alert()",
+        "document.write()",
+        "console.log()"
+      ],
+      "correct_answer": "C. document.write()",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "单选题",
+      "title": "今日单词3：请问页面弹出警示框语句是？",
+      "options": [
+        "prompt()",
+        "alert()",
+        "document.write()",
+        "console.log()"
+      ],
+      "correct_answer": "B. alert()",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "单选题",
+      "title": "今日单词5：请问数据类型转换中，转换为数字型的语句是？",
+      "options": [
+        "Number()",
+        "number()",
+        "String()",
+        "Boolean()"
+      ],
+      "correct_answer": "A. Number()",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "单选题",
+      "title": "今日单词7：请问定义常量的关键字是？",
+      "options": [
+        "let",
+        "var",
+        "const",
+        "function"
+      ],
+      "correct_answer": "C. const",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "单选题",
+      "title": "if...else语句的if和else两个句子里的代码能同时被执行吗？",
+      "options": [
+        "不可以，因为两个条件不同",
+        "有时候可以，有时候不可以",
+        "2个都不能执行",
+        "可以，因为条件是并列的"
+      ],
+      "correct_answer": "A. 不可以，因为两个条件不同",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "单选题",
+      "title": "结束当前循环,继续进行下一次循环的关键词是()",
+      "options": [
+        "break",
+        "continue",
+        "end",
+        "return"
+      ],
+      "correct_answer": "B. continue",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "多选题",
+      "title": "以下哪些情况可能会出现无限循环()",
+      "options": [
+        "for(;;){}",
+        "while(true){}",
+        "for(){}",
+        "while(\"itcast\"){}"
+      ],
+      "correct_answer": "0,1,3",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "单选题",
+      "title": "以下while循环的次数是()\n\nlet i = 0\nwhile (i===1){\ni++\n}",
+      "options": [
+        "无限次",
+        "有语法错 不能执行",
+        "一次也不执行",
+        "执行一次"
+      ],
+      "correct_answer": "C. 一次也不执行",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "单选题",
+      "title": "请问代码运算结果是？\n\n<script>\nconsole.log(11 && 22);\nconsole.log(false && 'hello');\nconsole.log(33 || 44);\nconsole.log(0 || 55);\n</script>",
+      "options": [
+        "22 hello 33 55",
+        "11 hello 33 55",
+        "22 false 33 0",
+        "22 false 33 55"
+      ],
+      "correct_answer": "D. 22 false 33 55",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "判断题",
+      "title": "continue 不会打断当次循环执行。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "单选题",
+      "title": "下列不属于程序三大流程控制结构的是？（）",
+      "options": [
+        "顺序结构，从上往下执行语句",
+        "分支结构，根据条件选择执行",
+        "循环结构，某段代码被重复执行",
+        "左右结构，代码先计算右边再计算左边"
+      ],
+      "correct_answer": "D. 左右结构，代码先计算右边再计算左边",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "单选题",
+      "title": "关于数组的常用方法，下列描述正确的是（）",
+      "options": [
+        "数组能在本长度内任意位置删除元素",
+        "数组只能在头部追加或删除元素",
+        "数组只能在头部或尾部追加或删除元素",
+        "上述描述都是错误的"
+      ],
+      "correct_answer": "A. 数组能在本长度内任意位置删除元素",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "单选题",
+      "title": "let arr = [] 声明数组未给值，请问里面的值是什么？（）",
+      "options": [
+        "true",
+        "false",
+        "null",
+        "undefine"
+      ],
+      "correct_answer": "D. undefine",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "单选题",
+      "title": "以下代码,依次输出的结果为（）\n\nlet i\nfor (i = 0; i < 5; i++) {\n  console.log(i)\n}\nconsole.log(i)",
+      "options": [
+        "0 1 2 3 4 4",
+        "5 5 5 5 5 5",
+        "0 1 2 3 4 5",
+        "0 1 2 3 4"
+      ],
+      "correct_answer": "C. 0 1 2 3 4 5",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "单选题",
+      "title": "关于数组的说法错误的是（）",
+      "options": [
+        "可以按照索引号查找数组元素",
+        "能存储多个数据",
+        "按照索引遍历数组方便",
+        "数组只能存储一种类型的数据"
+      ],
+      "correct_answer": "D. 数组只能存储一种类型的数据",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "单选题",
+      "title": "请问以下代码执行的结果是什么？\n\nlet sum = 0\nlet arr = [10, 20, 30, 40]\nfor (let i = 0; i < arr.length; i++) {\n  if (i === 2) {\n    continue\n  }\n  sum += arr[i]\n}\nconsole.log(sum)",
+      "options": [
+        "0",
+        "60",
+        "70",
+        "100"
+      ],
+      "correct_answer": "C. 70",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "单选题",
+      "title": "今日单词：请问下面那个方法可以删除数组第一个元素？（）",
+      "options": [
+        "shift()",
+        "unshift()",
+        "pop()",
+        "push()"
+      ],
+      "correct_answer": "A. shift()",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "单选题",
+      "title": "今日单词：请问下面那个方法可以给数组尾部追加元素？（）",
+      "options": [
+        "shift()",
+        "unshift()",
+        "pop()",
+        "push()",
+        "splice()"
+      ],
+      "correct_answer": "D. push()",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "单选题",
+      "title": "今日单词：请问下面那个方法可以删除数组任意元素？（）",
+      "options": [
+        "shift()",
+        "unshift()",
+        "pop()",
+        "push()",
+        "splice()"
+      ],
+      "correct_answer": "E. splice()",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "单选题",
+      "title": "有以下代码 他的结果是（）\n\nfunction fn(num1,num2){\nreturn num1 + num2\n}\nalert(fn(10,20,30))",
+      "options": [
+        "30",
+        "60",
+        "undefined",
+        "null"
+      ],
+      "correct_answer": "A. 30",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "单选题",
+      "title": "下列关于函数的描述中，错误的是（）",
+      "options": [
+        "函数可以返回一个值",
+        "数可以没有参数",
+        "定义函数时需要返回类型",
+        "函数可以没有return关键字"
+      ],
+      "correct_answer": "C. 定义函数时需要返回类型",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "单选题",
+      "title": "关于JavaScript的作用域，下列描述错误的是（）",
+      "options": [
+        "根据作用域的不同，我们可以把变量分为全局变量和局部变量",
+        "函数的形参也可以看做是局部变量，局部变量只能在函数内部使用",
+        "全局变量在浏览器关闭时才会被销毁，局部变量在代码块运行结束后就会被销毁",
+        "在函数内部没有声明直接赋值的变量也属于局部变量"
+      ],
+      "correct_answer": "D. 在函数内部没有声明直接赋值的变量也属于局部变量",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "单选题",
+      "title": "下面关于函数的返回值，描述错误的是：（）",
+      "options": [
+        "任何函数必须要有return返回值",
+        "如果函数没有返回值，那么这个函数的调用结果是undefined",
+        "通过return可以给函数指定返回值",
+        "return可以直接使用，表示函数的结束"
+      ],
+      "correct_answer": "A. 任何函数必须要有return返回值",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "单选题",
+      "title": "下面关于立即执行函数说法错误是:（）",
+      "options": [
+        "立即执行函数之间必须用分号间隔开",
+        "立即执行函数的作用是为了减少变量名冲突",
+        "立即执行函数可以添加函数名",
+        "立即执行函数使用非常少，推荐尽量不用"
+      ],
+      "correct_answer": "D. 立即执行函数使用非常少，推荐尽量不用",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "单选题",
+      "title": "以下代码运行后 结果为（）\n\nfn(1)\nlet fn=function(a){alert(a)}",
+      "options": [
+        "1",
+        "程序报错",
+        "alert(1)",
+        "undefined"
+      ],
+      "correct_answer": "B. 程序报错",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "单选题",
+      "title": "关于对象说法错误的是？（）",
+      "options": [
+        "对象是一种数据类型，类型是Object",
+        "对象是无序的数据的集合，数组是有序的数据集合",
+        "可以详细的描述描述某个事物",
+        "对象里面只能存放字符串类型或者数字型"
+      ],
+      "correct_answer": "D. 对象里面只能存放字符串类型或者数字型",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "单选题",
+      "title": "关于for...in遍历对象，如下描述正确的是（）",
+      "options": [
+        "只能遍历数组属性",
+        "只能遍历对象的属性",
+        "用于遍历数组或者对象的属性, 但是我们不推荐使用for in遍历数组",
+        "语句不能遍历数组"
+      ],
+      "correct_answer": "C. 用于遍历数组或者对象的属性, 但是我们不推荐使用for in遍历数组",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "单选题",
+      "title": "关于Math对象的random方法，下列描述正确的是（）",
+      "options": [
+        "返回一个任意随机整数",
+        "返回一个任意的随机小数",
+        "返回一个0-1之间，并且包括0和1的随机小数【0,1】",
+        "返回一个0-1之间，并且包括0不包括1的随机小数【0,1)"
+      ],
+      "correct_answer": "D. 返回一个0-1之间，并且包括0不包括1的随机小数【0,1)",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "单选题",
+      "title": "想要创建对象{name:'zs',age:18}，以下选项错误的是：（）",
+      "options": [
+        "let obj = {}; obj.name='zs'; obj.age=18;",
+        "let obj = new Object(); obj.name='zs'; obj.age=18;",
+        "let obj = {name:'zs',age:18}",
+        "let obj.name = 'zs' obj.age = 18"
+      ],
+      "correct_answer": "D. let obj.name = 'zs' obj.age = 18",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "单选题",
+      "title": "请问输出结果是什么？（）\n\nlet str1 = 'pink'\nlet str2 = str1\nstr2 = 'red'\nconsole.log(str1)  // ?",
+      "options": [
+        "'pink'",
+        "'red'",
+        "NaN",
+        "undefined"
+      ],
+      "correct_answer": "A. 'pink'",
+      "full_score": 1
+    }
+  ]
+}

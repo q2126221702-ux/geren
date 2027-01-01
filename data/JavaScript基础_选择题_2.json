@@ -1,0 +1,472 @@
+{
+  "title": "JavaScript基础选择题（二）",
+  "id": "js_basic_2",
+  "exported_at": "20270101",
+  "category": "javascript",
+  "category_name": "JavaScript基础",
+  "category_hint": "第1—5天客观题 · 两套选择题",
+  "category_badge": "JS",
+  "category_accent": "amber",
+  "source": "JavaScript基础第1-5天客观题汇总.md",
+  "questions": [
+    {
+      "sort": 1,
+      "type": "多选题",
+      "title": "JavaScript由以下哪几部分组成 ( ) 多选",
+      "options": [
+        "JScript",
+        "ECMAScript",
+        "DOM",
+        "BOM",
+        "Object"
+      ],
+      "correct_answer": "1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 2,
+      "type": "单选题",
+      "title": "下面不属于JavaScript数据类型的是？（）",
+      "options": [
+        "number",
+        "string",
+        "boolean",
+        "int",
+        "undefined"
+      ],
+      "correct_answer": "D. int",
+      "full_score": 1
+    },
+    {
+      "sort": 3,
+      "type": "单选题",
+      "title": "在js代码中，'123'+ 4 的运行结果是",
+      "options": [
+        "127",
+        "'1234' 字符串型",
+        "1234 数字型",
+        "'123'4"
+      ],
+      "correct_answer": "B. '1234' 字符串型",
+      "full_score": 1
+    },
+    {
+      "sort": 4,
+      "type": "单选题",
+      "title": "下列有关javascript变量命名说法错误的是",
+      "options": [
+        "变量名不能是关键字比如 let、var、if 等",
+        "变量名是区分大小写的",
+        "变量名可以由数字、字母、下划线、$组成，可以以数字开头",
+        "变量名建议使用驼峰命名法"
+      ],
+      "correct_answer": "C. 变量名可以由数字、字母、下划线、$组成，可以以数字开头",
+      "full_score": 1
+    },
+    {
+      "sort": 5,
+      "type": "单选题",
+      "title": "请问 console.log(NaN + 1) 输出的结果是？",
+      "options": [
+        "1",
+        "报错",
+        "NaN",
+        "undefined"
+      ],
+      "correct_answer": "C. NaN",
+      "full_score": 1
+    },
+    {
+      "sort": 6,
+      "type": "单选题",
+      "title": "今日单词2：请问控制台打印输出的语句是？",
+      "options": [
+        "prompt()",
+        "alert()",
+        "document.write()",
+        "console.log()"
+      ],
+      "correct_answer": "D. console.log()",
+      "full_score": 1
+    },
+    {
+      "sort": 7,
+      "type": "单选题",
+      "title": "今日单词4：请问页面弹出输入框语句是？",
+      "options": [
+        "prompt()",
+        "alert()",
+        "document.write()",
+        "console.log()"
+      ],
+      "correct_answer": "A. prompt()",
+      "full_score": 1
+    },
+    {
+      "sort": 8,
+      "type": "单选题",
+      "title": "今日单词6：请问检测数据类型的语句是？",
+      "options": [
+        "type",
+        "Number()",
+        "typeof",
+        "script"
+      ],
+      "correct_answer": "C. typeof",
+      "full_score": 1
+    },
+    {
+      "sort": 9,
+      "type": "单选题",
+      "title": "今日单词8：请问不能转换为数字型的是？",
+      "options": [
+        "Number()",
+        "parseInt()",
+        "parseFloat()",
+        "Boolean()",
+        "+"
+      ],
+      "correct_answer": "D. Boolean()",
+      "full_score": 1
+    },
+    {
+      "sort": 10,
+      "type": "单选题",
+      "title": "仔细阅读代码，请问下面的输出结果是？\n\nswitch (2) {\ncase 1:\nconsole.log(1)\nbreak\ncase 2:\nconsole.log(2)\ndefault:\nconsole.log(3)\nbreak\n}",
+      "options": [
+        "3",
+        "2 3",
+        "1 2 3",
+        "2"
+      ],
+      "correct_answer": "B. 2 3",
+      "full_score": 1
+    },
+    {
+      "sort": 11,
+      "type": "单选题",
+      "title": "下列哪个运算符需要同时对 值 与 类型 来比较是否相等？",
+      "options": [
+        "=",
+        "==",
+        "===",
+        "!="
+      ],
+      "correct_answer": "C. ===",
+      "full_score": 1
+    },
+    {
+      "sort": 12,
+      "type": "单选题",
+      "title": "请根据运算符的优先级给下面的运算符做个排序？\n\na逻辑运算符 ||\n\nb比较运算符 >\n\nc一元运算符 ++\n\nd算数运算符 +",
+      "options": [
+        "abcd",
+        "dcab",
+        "cdba",
+        "cbda"
+      ],
+      "correct_answer": "C. cdba",
+      "full_score": 1
+    },
+    {
+      "sort": 13,
+      "type": "单选题",
+      "title": "运算结果正确的是？\n\n<script>\nconsole.log(1 > 2);\nconsole.log(2 >= 2);\nconsole.log(2 <= 2);\nconsole.log(2 == '2');\nconsole.log(2 != '2');\n</script>",
+      "options": [
+        "false true true true false",
+        "false true true false false",
+        "false true true true true",
+        "false false false true false"
+      ],
+      "correct_answer": "A. false true true true false",
+      "full_score": 1
+    },
+    {
+      "sort": 14,
+      "type": "判断题",
+      "title": "用break语句可以使流程跳出switch语句体，也可以用break语句在循环结构终止本层循环体，从而提前结束本层循环，继续下一次循环。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "correct_answer": "1",
+      "full_score": 1
+    },
+    {
+      "sort": 15,
+      "type": "单选题",
+      "title": "下列关于if多分支语句和switch分支语句说法错误的是？（）",
+      "options": [
+        "if多分支和switch多分支没有区别",
+        "if多分支语句我们开发中使用更多，更提倡使用",
+        "switch分支语句一般用于等值判断, if多分支适合于区间判断",
+        "大部分情况下，if多分支可以用来替换switch"
+      ],
+      "correct_answer": "A. if多分支和switch多分支没有区别",
+      "full_score": 1
+    },
+    {
+      "sort": 16,
+      "type": "单选题",
+      "title": "关于javascript中数组的说法中,不正确的是（）",
+      "options": [
+        "数组的长度必须是创建时给定,之后便不能改变",
+        "数组里面可以存放多个数据",
+        "数组中元素的类型可以不同",
+        "数组可以在声明的同时进行初始化"
+      ],
+      "correct_answer": "A. 数组的长度必须是创建时给定,之后便不能改变",
+      "full_score": 1
+    },
+    {
+      "sort": 17,
+      "type": "单选题",
+      "title": "下面关于for循环说法正确的是（）",
+      "options": [
+        "for(;;) 这种写法会出现语法错误",
+        "在for循环中,不能用break语句跳出循环体",
+        "for循环是先执行循环体语句,后判断表达式（终止条件）",
+        "for循环的循环体语句中,可以包含多条语句,但必须用花括号括起来"
+      ],
+      "correct_answer": "D. for循环的循环体语句中,可以包含多条语句,但必须用花括号括起来",
+      "full_score": 1
+    },
+    {
+      "sort": 18,
+      "type": "单选题",
+      "title": "下列语句中 helloworld打印的次数是（）\n\nfor (var i = 0; i <= 3; i++) {\n  for (j = 1; j <= 3; j++) {\n    console.log('helloworld')\n  }\n}",
+      "options": [
+        "3次",
+        "4次",
+        "9次",
+        "12次"
+      ],
+      "correct_answer": "D. 12次",
+      "full_score": 1
+    },
+    {
+      "sort": 19,
+      "type": "单选题",
+      "title": "关于数组的描述错误的是（）",
+      "options": [
+        "数组的创建方式是 let arr = [1, 2, 3, 4, 5]",
+        "数组的长度可以使用 arr.length 来得到",
+        "数组的每一项值都有索引，索引默认从1开始",
+        "数组里面的元素可以增加和删除等操作"
+      ],
+      "correct_answer": "C. 数组的每一项值都有索引，索引默认从1开始",
+      "full_score": 1
+    },
+    {
+      "sort": 20,
+      "type": "单选题",
+      "title": "下面代码输出的结果是（）\n\nlet sum = 0\nlet arr = [11, 22, 33]\nfor (let i = 0; i <= arr.length; i++) {\n  sum += arr[i]\n}\nconsole.log(sum)",
+      "options": [
+        "66",
+        "0112233",
+        "NaN",
+        "undefined"
+      ],
+      "correct_answer": "C. NaN",
+      "full_score": 1
+    },
+    {
+      "sort": 21,
+      "type": "单选题",
+      "title": "今日单词：请问下面那个方法可以删除数组最后一个元素？（）",
+      "options": [
+        "shift()",
+        "unshift()",
+        "pop()",
+        "push()",
+        "splice()"
+      ],
+      "correct_answer": "C. pop()",
+      "full_score": 1
+    },
+    {
+      "sort": 22,
+      "type": "单选题",
+      "title": "今日单词：请问下面那个方法可以给数组头部追加元素？（）",
+      "options": [
+        "shift()",
+        "unshift()",
+        "pop()",
+        "push()",
+        "splice()"
+      ],
+      "correct_answer": "B. unshift()",
+      "full_score": 1
+    },
+    {
+      "sort": 23,
+      "type": "单选题",
+      "title": "今日单词：请问下面那个方法可以给数组元素排序？（）",
+      "options": [
+        "join()",
+        "unshift()",
+        "pop()",
+        "sort()",
+        "splice()"
+      ],
+      "correct_answer": "D. sort()",
+      "full_score": 1
+    },
+    {
+      "sort": 24,
+      "type": "单选题",
+      "title": "在JavaScript中，下列有关于自定义函数的说法错误的是（）",
+      "options": [
+        "自定义函数的关键字是“function”",
+        "自定义函数必须带有参数",
+        "自定义函数被调用时接受的参数可以是常量、变量或其他表达式",
+        "自定义函数返回结果的关键字是“return”"
+      ],
+      "correct_answer": "B. 自定义函数必须带有参数",
+      "full_score": 1
+    },
+    {
+      "sort": 25,
+      "type": "多选题",
+      "title": "下列关于函数的参数 描述正确的是（）",
+      "options": [
+        "形参表示形式上的参数 不是一个具体的值",
+        "函数的参数我们可以划分为形参和实参",
+        "实参就是函数调用时传入小括号内的真实数据",
+        "形参和实参的个数一定要匹配,否则一定会报错"
+      ],
+      "correct_answer": "0,1,2",
+      "full_score": 1
+    },
+    {
+      "sort": 26,
+      "type": "单选题",
+      "title": "下列关于函数的描述中，错误的是（）",
+      "options": [
+        "函数封装了一段可以被重复执行的代码块",
+        "通过函数的封装 我们可以大量的复用封装好的功能",
+        "函数让我们的代码更加复杂化",
+        "函数能够多次调用"
+      ],
+      "correct_answer": "C. 函数让我们的代码更加复杂化",
+      "full_score": 1
+    },
+    {
+      "sort": 27,
+      "type": "单选题",
+      "title": "下面关于函数的返回值，描述正确的是：（）",
+      "options": [
+        "任何函数必须要有return返回值",
+        "函数中可以使用break来结束函数的执行",
+        "函数中return后面的语句不再执行",
+        "函数可以使用多个return返回多个值"
+      ],
+      "correct_answer": "C. 函数中return后面的语句不再执行",
+      "full_score": 1
+    },
+    {
+      "sort": 28,
+      "type": "单选题",
+      "title": "下列的函数声明中，正确的是：（）",
+      "options": [
+        "Function add(){}",
+        "function class(){}",
+        "function fn(1,2){}",
+        "function fn(a,b){}"
+      ],
+      "correct_answer": "D. function fn(a,b){}",
+      "full_score": 1
+    },
+    {
+      "sort": 29,
+      "type": "单选题",
+      "title": "求以下函数运算的结果（）\n\nfunction fn(){\nconsole.log(100)\n}\nconsole.log(fn())",
+      "options": [
+        "报错",
+        "100 100",
+        "100 undefined",
+        "undefined undefined"
+      ],
+      "correct_answer": "C. 100 undefined",
+      "full_score": 1
+    },
+    {
+      "sort": 30,
+      "type": "单选题",
+      "title": "请问以下代码是几？（）\n\nfunction f1() {\n  let num = 123\n  function f2() {\n    console.log(num)  // 结果是几？\n  }\n  f2()\n}\nlet num = 456\nf1()",
+      "options": [
+        "123",
+        "Uncaught ReferenceError: num is not defined",
+        "undefined",
+        "456"
+      ],
+      "correct_answer": "A. 123",
+      "full_score": 1
+    },
+    {
+      "sort": 31,
+      "type": "多选题",
+      "title": "关于对象说法正确的是？（）",
+      "options": [
+        "声明对象的语法是：let obj = { age: 18 }",
+        "对象有属性和方法组成",
+        "属性一般是一般是名词性的，比如 年龄、性别等",
+        "方法一般是动词性的，比如唱、跑、跳等，其本质是函数"
+      ],
+      "correct_answer": "0,1,2,3",
+      "full_score": 1
+    },
+    {
+      "sort": 32,
+      "type": "单选题",
+      "title": "关于对象遍历中，for(let k in obj) {} 下面语法说法错误的是？（）",
+      "options": [
+        "k 可以遍历得到对象obj的属性名",
+        "obj.k 也可以遍历得到对象obj的属性名",
+        "obj[k] 可以得到对象obj的属性值",
+        "for in 语法一般不用于遍历数组，主要用于遍历对象"
+      ],
+      "correct_answer": "B. obj.k 也可以遍历得到对象obj的属性名",
+      "full_score": 1
+    },
+    {
+      "sort": 33,
+      "type": "单选题",
+      "title": "基于如下代码，能正常访问到obj对象的my-name属性的方式是（）\n\nlet obj = {\n'my-name': 'zhangsan',\nage: 18\n}",
+      "options": [
+        "obj.my-name",
+        "obj['my-name']",
+        "obj('my-name')",
+        "obj[key]"
+      ],
+      "correct_answer": "B. obj['my-name']",
+      "full_score": 1
+    },
+    {
+      "sort": 34,
+      "type": "单选题",
+      "title": "js 数据类型说法错误的是？（）",
+      "options": [
+        "js 数据类型分为基本数据类型和引用数据类型",
+        "简单类型又叫做基本数据类型或者值类型",
+        "复杂类型又叫做引用类型",
+        "简单数据类型存放到堆里面，引用数据类型存放到栈里面"
+      ],
+      "correct_answer": "D. 简单数据类型存放到堆里面，引用数据类型存放到栈里面",
+      "full_score": 1
+    },
+    {
+      "sort": 35,
+      "type": "单选题",
+      "title": "请问输出的结果是什么？（）\n\nlet obj1 = {\n  uname: 'pink'\n}\nlet obj2 = obj1\nobj2.uname = 'red'\nconsole.log(obj1.uname)  // 结果是？",
+      "options": [
+        "'pink'",
+        "'red'",
+        "NaN",
+        "undefined"
+      ],
+      "correct_answer": "B. 'red'",
+      "full_score": 1
+    }
+  ]
+}
